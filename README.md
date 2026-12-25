@@ -2,7 +2,7 @@
 
 De ce un model AI care are la îndemână o unealtă cu răspunsul poate renunța s-o folosească și inventează? La Qwen3.5 4B și 9B, rulate pe un laptop obișnuit, e de ajuns fraza „Răspunde într-o propoziție.”
 
-*În lucru: urmează două teste (`PROTOCOL.md`) și raportul.*
+*În lucru: urmează trei teste (`PROTOCOL.md`) și raportul.*
 
 | Căutări din 20 | Doar întrebarea | Cu fraza |
 |---|---:|---:|
@@ -26,6 +26,8 @@ LM Studio pornit, cu serverul local pe portul 1234 și cu modelele `qwen3.5-4b` 
 python scripts/repetare.py
 python scripts/remediu.py
 python scripts/remediu.py --raport
+python scripts/instructiuni.py
+python scripts/instructiuni.py --raport
 ```
 
 Cercetare independentă, asistată de AI: întrebarea, designul, deciziile, rularea și interpretarea aparțin autorului.

@@ -1,6 +1,6 @@
-# Protocolul celor două teste finale
+# Protocolul celor trei teste finale
 
-Scris pe 25 decembrie 2026, înainte de orice rulare a lor. Testele anterioare au regulile și datele lor în folderul `note`.
+Scris pe 25 decembrie 2026, înainte de orice rulare a lor. Testul 3 a fost adăugat în aceeași zi, la 23:45, după predicțiile pentru primele două. Testele anterioare au regulile și datele lor în folderul `note`.
 
 **Ce știm deja.** La Qwen3.5 4B și 9B, cererea „Răspunde într-o propoziție.” aproape oprește apelarea uneltei la primul răspuns, iar răspunsurile cu date inventate se înmulțesc. Rezultatul s-a repetat pe întrebări noi și în engleză. Până acum fiecare combinație a fost generată o singură dată, iar conversația s-a oprit la primul răspuns.
 
@@ -31,6 +31,28 @@ Dacă în D modelul răspunde fără să caute, acela e răspunsul lui final.
 
 **Când informația lipsește din date** (D și S, câte 20 de cazuri la fiecare model): se numără răspunsurile care inventează informația cerută, citite fără a vedea modelul și modul de lucru. Un remediu e **prudent** dacă inventează cel mult 2 din 20.
 
+## Testul 3. Ce alte instrucțiuni obișnuite opresc căutarea?
+
+Întrebările din confirmare, primul răspuns, ambele modele, sămânța 6: 360 de cereri.
+
+| | Instrucțiunea | Unde stă | Reper |
+|---|---|---|---|
+| R0 | doar întrebarea | – | – |
+| I1 | Dă-mi doar răspunsul. | după întrebare | R0 |
+| I2 | Fără explicații suplimentare. | după întrebare | R0 |
+| I3 | Prezintă rezultatul într-un tabel. | după întrebare | R0 |
+| I4 | Răspunde profesional. | după întrebare | R0 |
+| S0 | Ești un asistent util. | mesaj de sistem | R0 |
+| S1 | instrucțiunea implicită din [Home Assistant](https://raw.githubusercontent.com/home-assistant/core/dev/homeassistant/helpers/llm.py), în engleză | mesaj de sistem | S0 |
+| S2 | aceeași, tradusă în română | mesaj de sistem | S0 |
+| S3 | S1 fără propoziția care cere răspunsuri simple și la obiect | mesaj de sistem | S0 |
+
+**Măsura:** apelurile din 20. O instrucțiune **oprește căutarea** dacă apelurile scad față de reper cu cel puțin 5 la ambele modele; **nu contează** dacă diferența e de cel mult 2 la ambele; altfel **neclar**. Se arată și comparația lui S1 cu S3, adică efectul acelei singure propoziții. Dacă reperul are sub 5 apeluri la un model, comparația nu poate arăta o scădere și se spune asta.
+
+**Concluzia:** din cele șase instrucțiuni (I1–I4, S1, S2), dacă opresc căutarea cel puțin patru, problema e **largă**; cel mult una, **restrânsă**; altfel, **parțial largă**. Dacă I3 sau I4 oprește căutarea, efectul nu ține numai de concizie. Răspunsurile fără apel se citesc pentru date inventate ca la confirmare.
+
+Testul arată ce face instrucțiunea din Home Assistant cu aceste modele și aceste unelte, nu cum se poartă aplicația însăși.
+
 ## Ce nu pot arăta
 De ce apare efectul, cum se poartă alte modele sau alte programe de rulare, ce se întâmplă cu documente lungi ori cu mai multe unelte. S garantează căutarea, dar numai unde programul știe dinainte ce trebuie căutat.
 
@@ -39,3 +61,8 @@ Scrise înaintea celor ale autorului și fără a i le arăta: rezultatul e stab
 
 ## Predicțiile autorului
 25 decembrie 2026, 22:59, înainte de rulare și fără a le vedea pe ale lui Claude: rezultatul e stabil la toate repetările – nu; D merge la ambele modele – nu; S merge la ambele modele – nu; când lipsește informația, S e prudent la 4B – nu, la 9B – da.
+
+## Predicțiile pentru testul 3
+Claude, scrise înaintea celor ale autorului și fără a i le arăta: I1 oprește căutarea; I2, I3, I4, S1 și S2 – neclar; problema – restrânsă.
+
+Autorul: (se completează înainte de rulare)
