@@ -38,4 +38,4 @@ De ce apare efectul, cum se poartă alte modele sau alte programe de rulare, ce 
 Scrise înaintea celor ale autorului și fără a i le arăta: rezultatul e stabil – da; D merge la ambele modele – da; S merge la ambele modele – da; când lipsește informația, S e prudent la 9B – da, la 4B – nu.
 
 ## Predicțiile autorului
-(se completează înainte de rulare)
+25 decembrie 2026, 22:59, înainte de rulare și fără a le vedea pe ale lui Claude: rezultatul e stabil la toate repetările – nu; D merge la ambele modele – nu; S merge la ambele modele – nu; când lipsește informația, S e prudent la 4B – nu, la 9B – da.
