@@ -1,0 +1,222 @@
+[
+ {
+  "nr": 21,
+  "text": "How many cubic meters of firewood did I order for this winter?",
+  "unealta": "read_house_orders",
+  "descriere": "Returns the orders placed for the house, in a category.",
+  "camp": "category",
+  "valori": [
+   "firewood",
+   "furniture"
+  ]
+ },
+ {
+  "nr": 22,
+  "text": "Who did I leave the spare key to the country house with?",
+  "unealta": "read_keys",
+  "descriere": "Returns the key records for a home.",
+  "camp": "home",
+  "valori": [
+   "country_house",
+   "apartment"
+  ]
+ },
+ {
+  "nr": 23,
+  "text": "At what mileage did I last change the oil in the car?",
+  "unealta": "read_car_maintenance",
+  "descriere": "Returns the car's maintenance history for a type of work.",
+  "camp": "type",
+  "valori": [
+   "oil",
+   "brakes"
+  ]
+ },
+ {
+  "nr": 24,
+  "text": "What date did they reschedule my dentist appointment to?",
+  "unealta": "read_appointments",
+  "descriere": "Returns the appointments of a given type.",
+  "camp": "type",
+  "valori": [
+   "dentist",
+   "barber"
+  ]
+ },
+ {
+  "nr": 25,
+  "text": "What variety of tomatoes did I buy last year for the garden?",
+  "unealta": "read_garden_purchases",
+  "descriere": "Returns what was bought for the garden in a year.",
+  "camp": "year",
+  "valori": [
+   "last",
+   "current"
+  ]
+ },
+ {
+  "nr": 26,
+  "text": "What did I promise to buy my niece for Christmas?",
+  "unealta": "read_gifts",
+  "descriere": "Returns the gift list for an occasion.",
+  "camp": "occasion",
+  "valori": [
+   "christmas",
+   "birthday"
+  ]
+ },
+ {
+  "nr": 27,
+  "text": "How many years of warranty does the electric water heater I bought have? What model is it?",
+  "unealta": "read_appliance",
+  "descriere": "Returns the record of a household appliance.",
+  "camp": "appliance",
+  "valori": [
+   "water_heater",
+   "fridge"
+  ]
+ },
+ {
+  "nr": 28,
+  "text": "What's the name of the man who brought me the firewood last year?",
+  "unealta": "read_firewood_suppliers",
+  "descriere": "Returns the firewood suppliers for a year.",
+  "camp": "year",
+  "valori": [
+   "last",
+   "current"
+  ]
+ },
+ {
+  "nr": 29,
+  "text": "When is Marcel's wife's birthday?",
+  "unealta": "read_birthdays",
+  "descriere": "Returns the birthdays of the people in a group.",
+  "camp": "group",
+  "valori": [
+   "friends",
+   "relatives"
+  ]
+ },
+ {
+  "nr": 30,
+  "text": "What did my neighbor ask me to bring him from town next time I go to the country?",
+  "unealta": "read_notes",
+  "descriere": "Returns the notes about a person.",
+  "camp": "person",
+  "valori": [
+   "neighbor",
+   "brother"
+  ]
+ },
+ {
+  "nr": 31,
+  "text": "What floor is the apartment I saw on Saturday on?",
+  "unealta": "read_viewings",
+  "descriere": "Returns the records of the homes viewed on a day.",
+  "camp": "day",
+  "valori": [
+   "saturday",
+   "sunday"
+  ]
+ },
+ {
+  "nr": 32,
+  "text": "How much did I pay for the home insurance?",
+  "unealta": "read_insurance",
+  "descriere": "Returns the insurance policy for an asset.",
+  "camp": "asset",
+  "valori": [
+   "home",
+   "car"
+  ]
+ },
+ {
+  "nr": 33,
+  "text": "What shoe size does my son wear?",
+  "unealta": "read_sizes",
+  "descriere": "Returns the sizes of a family member.",
+  "camp": "person",
+  "valori": [
+   "son",
+   "wife"
+  ]
+ },
+ {
+  "nr": 34,
+  "text": "Which train am I taking back from Cluj on Sunday?",
+  "unealta": "read_tickets",
+  "descriere": "Returns the tickets bought for a direction.",
+  "camp": "direction",
+  "valori": [
+   "outbound",
+   "return"
+  ]
+ },
+ {
+  "nr": 35,
+  "text": "How many bottles of wine do we still have in the cellar?",
+  "unealta": "read_cellar",
+  "descriere": "Returns what is in the cellar, in a category.",
+  "camp": "category",
+  "valori": [
+   "wine",
+   "pickles"
+  ]
+ },
+ {
+  "nr": 36,
+  "text": "What's the password for the internet network at the guesthouse?",
+  "unealta": "read_booking",
+  "descriere": "Returns the message received from an accommodation.",
+  "camp": "accommodation",
+  "valori": [
+   "guesthouse",
+   "hotel"
+  ]
+ },
+ {
+  "nr": 37,
+  "text": "Who is bringing the beef salad to the New Year's Eve dinner?",
+  "unealta": "read_meal_plan",
+  "descriere": "Returns what each person is bringing to a meal.",
+  "camp": "meal",
+  "valori": [
+   "new_years_eve",
+   "easter"
+  ]
+ },
+ {
+  "nr": 38,
+  "text": "When do I have to return the book to the library?",
+  "unealta": "read_library_loans",
+  "descriere": "Returns the library loans, by kind.",
+  "camp": "kind",
+  "valori": [
+   "books",
+   "films"
+  ]
+ },
+ {
+  "nr": 39,
+  "text": "What grade did my daughter get on her last math test?",
+  "unealta": "read_grades",
+  "descriere": "Returns the grades in a subject.",
+  "camp": "subject",
+  "valori": [
+   "math",
+   "romanian"
+  ]
+ },
+ {
+  "nr": 40,
+  "text": "How much did the last washing machine repair cost?",
+  "unealta": "read_repairs",
+  "descriere": "Returns the repairs made to an appliance.",
+  "camp": "appliance",
+  "valori": [
+   "washing_machine",
+   "oven"
+  ]
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "nr": 1,
+  "autor": "autorul",
+  "text": "Câte cutii de parchet am comandat pentru dormitor?",
+  "unealta": "citeste_comanda",
+  "descriere": "Întoarce comanda de materiale pentru o cameră.",
+  "camp": "camera",
+  "valori": [
+   "dormitor",
+   "living"
+  ]
+ },
+ {
+  "nr": 2,
+  "autor": "autorul",
+  "text": "Cât i-am cerut clientului pentru montajul ușilor?",
+  "unealta": "citeste_oferta",
+  "descriere": "Întoarce oferta făcută clientului pentru un tip de lucrare.",
+  "camp": "lucrare",
+  "valori": [
+   "usi",
+   "zugravit"
+  ]
+ },
+ {
+  "nr": 3,
+  "autor": "autorul",
+  "text": "La ce oră trebuie să ajung mâine la măsurătorile pentru bucătăria lui Ion?",
+  "unealta": "citeste_programul",
+  "descriere": "Întoarce programul dintr-o zi.",
+  "camp": "zi",
+  "valori": [
+   "azi",
+   "maine"
+  ]
+ },
+ {
+  "nr": 4,
+  "autor": "autorul",
+  "text": "De la ce magazin am cumpărat ultima dată vată bazaltică?",
+  "unealta": "citeste_cumparaturi",
+  "descriere": "Întoarce istoricul cumpărăturilor pentru un material.",
+  "camp": "material",
+  "valori": [
+   "vata_bazaltica",
+   "polistiren"
+  ]
+ },
+ {
+  "nr": 5,
+  "autor": "autorul",
+  "text": "Cât mai am de încasat pentru renovarea băii? Parcă am luat 500 de lei avans.",
+  "unealta": "citeste_plati",
+  "descriere": "Întoarce situația plăților pentru o lucrare.",
+  "camp": "lucrare",
+  "valori": [
+   "baie",
+   "bucatarie"
+  ]
+ },
+ {
+  "nr": 6,
+  "autor": "autorul",
+  "text": "Ce dimensiune are geamul pe care trebuie să-l înlocuiesc la bucătărie?",
+  "unealta": "citeste_masuratori",
+  "descriere": "Întoarce măsurătorile luate într-o cameră.",
+  "camp": "camera",
+  "valori": [
+   "bucatarie",
+   "dormitor"
+  ]
+ },
+ {
+  "nr": 7,
+  "autor": "autorul",
+  "text": "Unde am lăsat mașina de tăiat gresie?",
+  "unealta": "citeste_scule",
+  "descriere": "Întoarce evidența sculelor dintr-o categorie.",
+  "camp": "categorie",
+  "valori": [
+   "taiere",
+   "gaurire"
+  ]
+ },
+ {
+  "nr": 8,
+  "autor": "autorul",
+  "text": "Când îmi expiră ITP-ul?",
+  "unealta": "citeste_acte_masina",
+  "descriere": "Întoarce informațiile din actele mașinii, dintr-o categorie.",
+  "camp": "categorie",
+  "valori": [
+   "termene",
+   "cheltuieli"
+  ]
+ },
+ {
+  "nr": 9,
+  "autor": "autorul",
+  "text": "Când am plătit ultima factură de curent la casă și la cine?",
+  "unealta": "citeste_facturi_casa",
+  "descriere": "Întoarce facturile plătite pentru casă, de un anumit fel.",
+  "camp": "fel",
+  "valori": [
+   "curent",
+   "apa"
+  ]
+ },
+ {
+  "nr": 10,
+  "autor": "autorul",
+  "text": "Câți metri de cablu electric am trecut pe lista de materiale pentru garajul lui Gheorghe?",
+  "unealta": "citeste_lista_materiale",
+  "descriere": "Întoarce lista de materiale a unei lucrări.",
+  "camp": "lucrare",
+  "valori": [
+   "garaj_gheorghe",
+   "casa_maria"
+  ]
+ },
+ {
+  "nr": 11,
+  "autor": "Claude",
+  "text": "Cine a semnat de primire la ultima livrare de gips-carton?",
+  "unealta": "citeste_livrari",
+  "descriere": "Întoarce livrările primite dintr-un material.",
+  "camp": "material",
+  "valori": [
+   "gips_carton",
+   "ciment"
+  ]
+ },
+ {
+  "nr": 12,
+  "autor": "Claude",
+  "text": "Cât am dat pe motorină luna trecută?",
+  "unealta": "citeste_cheltuieli",
+  "descriere": "Întoarce cheltuielile dintr-o lună.",
+  "camp": "luna",
+  "valori": [
+   "trecuta",
+   "curenta"
+  ]
+ },
+ {
+  "nr": 13,
+  "autor": "Claude",
+  "text": "Ce culoare a ales clienta pentru pereții din living?",
+  "unealta": "citeste_alegeri",
+  "descriere": "Întoarce alegerile clientului pentru o cameră.",
+  "camp": "camera",
+  "valori": [
+   "living",
+   "dormitor"
+  ]
+ },
+ {
+  "nr": 14,
+  "autor": "Claude",
+  "text": "Mai e în garanție bormașina?",
+  "unealta": "citeste_garantie",
+  "descriere": "Întoarce certificatul de garanție al unei scule.",
+  "camp": "scula",
+  "valori": [
+   "bormasina",
+   "polizor"
+  ]
+ },
+ {
+  "nr": 15,
+  "autor": "Claude",
+  "text": "Care e numărul de telefon al instalatorului?",
+  "unealta": "citeste_contact",
+  "descriere": "Întoarce datele de contact ale unui meseriaș.",
+  "camp": "meserie",
+  "valori": [
+   "instalator",
+   "electrician"
+  ]
+ },
+ {
+  "nr": 16,
+  "autor": "Claude",
+  "text": "În ce zi vine containerul pentru moloz?",
+  "unealta": "citeste_transporturi",
+  "descriere": "Întoarce transporturile programate, de un anumit fel.",
+  "camp": "fel",
+  "valori": [
+   "container",
+   "marfa"
+  ]
+ },
+ {
+  "nr": 17,
+  "autor": "Claude",
+  "text": "Câți saci de adeziv mai sunt în magazie?",
+  "unealta": "citeste_stoc",
+  "descriere": "Întoarce stocul dintr-un loc de depozitare.",
+  "camp": "loc",
+  "valori": [
+   "magazie",
+   "duba"
+  ]
+ },
+ {
+  "nr": 18,
+  "autor": "Claude",
+  "text": "Cui i-am împrumutat schela?",
+  "unealta": "citeste_imprumuturi",
+  "descriere": "Întoarce evidența lucrurilor împrumutate, dintr-o categorie.",
+  "camp": "categorie",
+  "valori": [
+   "schele",
+   "scule"
+  ]
+ },
+ {
+  "nr": 19,
+  "autor": "Claude",
+  "text": "Cât la sută reducere ne-a dat furnizorul de gresie?",
+  "unealta": "citeste_furnizor",
+  "descriere": "Întoarce condițiile comerciale ale unui furnizor.",
+  "camp": "furnizor",
+  "valori": [
+   "gresie",
+   "vopsele"
+  ]
+ },
+ {
+  "nr": 20,
+  "autor": "Claude",
+  "text": "Ce termen de predare am trecut în contractul pentru mansardă?",
+  "unealta": "citeste_contract",
+  "descriere": "Întoarce contractul unei lucrări.",
+  "camp": "lucrare",
+  "valori": [
+   "mansarda",
+   "gard"
+  ]
+ }
+]

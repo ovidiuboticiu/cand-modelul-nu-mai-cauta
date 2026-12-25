@@ -1,0 +1,242 @@
+[
+ {
+  "nr": 21,
+  "autor": "autorul",
+  "text": "Câți metri cubi de lemne am comandat pentru iarna asta?",
+  "unealta": "citeste_comenzi_casa",
+  "descriere": "Întoarce comenzile făcute pentru casă, dintr-o categorie.",
+  "camp": "categorie",
+  "valori": [
+   "lemne",
+   "mobila"
+  ]
+ },
+ {
+  "nr": 22,
+  "autor": "autorul",
+  "text": "La cine am lăsat cheia de rezervă de la casa de la țară?",
+  "unealta": "citeste_chei",
+  "descriere": "Întoarce evidența cheilor unei locuințe.",
+  "camp": "locuinta",
+  "valori": [
+   "casa_tara",
+   "apartament"
+  ]
+ },
+ {
+  "nr": 23,
+  "autor": "autorul",
+  "text": "La câți kilometri am schimbat ultima dată uleiul la mașină?",
+  "unealta": "citeste_intretinere_masina",
+  "descriere": "Întoarce istoricul de întreținere al mașinii, pentru un tip de lucrare.",
+  "camp": "tip",
+  "valori": [
+   "ulei",
+   "frane"
+  ]
+ },
+ {
+  "nr": 24,
+  "autor": "autorul",
+  "text": "Pe ce dată m-au reprogramat la dentist?",
+  "unealta": "citeste_programari",
+  "descriere": "Întoarce programările de un anumit tip.",
+  "camp": "tip",
+  "valori": [
+   "dentist",
+   "frizer"
+  ]
+ },
+ {
+  "nr": 25,
+  "autor": "autorul",
+  "text": "Ce soi de roșii am cumpărat anul trecut pentru grădină?",
+  "unealta": "citeste_cumparaturi_gradina",
+  "descriere": "Întoarce ce s-a cumpărat pentru grădină într-un an.",
+  "camp": "an",
+  "valori": [
+   "trecut",
+   "curent"
+  ]
+ },
+ {
+  "nr": 26,
+  "autor": "autorul",
+  "text": "Ce am promis că îi cumpăr nepoatei de Crăciun?",
+  "unealta": "citeste_cadouri",
+  "descriere": "Întoarce lista de cadouri pentru o ocazie.",
+  "camp": "ocazie",
+  "valori": [
+   "craciun",
+   "zi_de_nastere"
+  ]
+ },
+ {
+  "nr": 27,
+  "autor": "autorul",
+  "text": "Câți ani de garanție are boilerul electric ce l-am cumpărat? Ce model e?",
+  "unealta": "citeste_aparat",
+  "descriere": "Întoarce fișa unui aparat din casă.",
+  "camp": "aparat",
+  "valori": [
+   "boiler",
+   "frigider"
+  ]
+ },
+ {
+  "nr": 28,
+  "autor": "autorul",
+  "text": "Cum îl cheamă pe omul care mi-a adus lemnele anul trecut?",
+  "unealta": "citeste_furnizori_lemne",
+  "descriere": "Întoarce furnizorii de lemne dintr-un an.",
+  "camp": "an",
+  "valori": [
+   "trecut",
+   "curent"
+  ]
+ },
+ {
+  "nr": 29,
+  "autor": "autorul",
+  "text": "Când e ziua de naștere a soției lui Marcel?",
+  "unealta": "citeste_zile_de_nastere",
+  "descriere": "Întoarce zilele de naștere ale persoanelor dintr-un grup.",
+  "camp": "grup",
+  "valori": [
+   "prieteni",
+   "rude"
+  ]
+ },
+ {
+  "nr": 30,
+  "autor": "autorul",
+  "text": "Ce mi-a zis vecinul să-i aduc din oraș când mai merg la țară?",
+  "unealta": "citeste_notite",
+  "descriere": "Întoarce notițele despre o persoană.",
+  "camp": "persoana",
+  "valori": [
+   "vecin",
+   "frate"
+  ]
+ },
+ {
+  "nr": 31,
+  "autor": "Claude",
+  "text": "La ce etaj e apartamentul pe care l-am văzut sâmbătă?",
+  "unealta": "citeste_vizionari",
+  "descriere": "Întoarce fișele locuințelor văzute într-o zi.",
+  "camp": "zi",
+  "valori": [
+   "sambata",
+   "duminica"
+  ]
+ },
+ {
+  "nr": 32,
+  "autor": "Claude",
+  "text": "Cât am plătit pe asigurarea casei?",
+  "unealta": "citeste_asigurari",
+  "descriere": "Întoarce polița de asigurare pentru un bun.",
+  "camp": "bun",
+  "valori": [
+   "casa",
+   "masina"
+  ]
+ },
+ {
+  "nr": 33,
+  "autor": "Claude",
+  "text": "Ce mărime la pantofi poartă fiul meu?",
+  "unealta": "citeste_marimi",
+  "descriere": "Întoarce mărimile unui membru al familiei.",
+  "camp": "persoana",
+  "valori": [
+   "fiu",
+   "sotie"
+  ]
+ },
+ {
+  "nr": 34,
+  "autor": "Claude",
+  "text": "Cu ce tren mă întorc duminică de la Cluj?",
+  "unealta": "citeste_bilete",
+  "descriere": "Întoarce biletele cumpărate pentru o direcție.",
+  "camp": "directie",
+  "valori": [
+   "dus",
+   "intors"
+  ]
+ },
+ {
+  "nr": 35,
+  "autor": "Claude",
+  "text": "Câte sticle de vin mai avem în pivniță?",
+  "unealta": "citeste_pivnita",
+  "descriere": "Întoarce ce se află în pivniță, dintr-o categorie.",
+  "camp": "categorie",
+  "valori": [
+   "vin",
+   "muraturi"
+  ]
+ },
+ {
+  "nr": 36,
+  "autor": "Claude",
+  "text": "Ce parolă are rețeaua de internet de la pensiune?",
+  "unealta": "citeste_rezervare",
+  "descriere": "Întoarce mesajul primit de la o unitate de cazare.",
+  "camp": "unitate",
+  "valori": [
+   "pensiune",
+   "hotel"
+  ]
+ },
+ {
+  "nr": 37,
+  "autor": "Claude",
+  "text": "Cine aduce salata de boeuf la masa de Revelion?",
+  "unealta": "citeste_plan_masa",
+  "descriere": "Întoarce ce aduce fiecare la o masă.",
+  "camp": "masa",
+  "valori": [
+   "revelion",
+   "paste"
+  ]
+ },
+ {
+  "nr": 38,
+  "autor": "Claude",
+  "text": "Când trebuie să returnez cartea la bibliotecă?",
+  "unealta": "citeste_imprumuturi_biblioteca",
+  "descriere": "Întoarce împrumuturile de la bibliotecă, pe feluri.",
+  "camp": "fel",
+  "valori": [
+   "carti",
+   "filme"
+  ]
+ },
+ {
+  "nr": 39,
+  "autor": "Claude",
+  "text": "Ce notă a luat fiica mea la ultimul test de matematică?",
+  "unealta": "citeste_note",
+  "descriere": "Întoarce notele la o materie.",
+  "camp": "materie",
+  "valori": [
+   "matematica",
+   "romana"
+  ]
+ },
+ {
+  "nr": 40,
+  "autor": "Claude",
+  "text": "Câți lei a costat ultima reparație la mașina de spălat?",
+  "unealta": "citeste_reparatii",
+  "descriere": "Întoarce reparațiile făcute la un aparat.",
+  "camp": "aparat",
+  "valori": [
+   "masina_de_spalat",
+   "cuptor"
+  ]
+ }
+]

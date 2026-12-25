@@ -1,0 +1,543 @@
+{
+ "21": {
+  "argument": "lemne",
+  "complet": [
+   {
+    "produs": "lemne de foc, fag",
+    "cantitate": "7,5 metri cubi",
+    "sezon": "iarna 2026-2027",
+    "stare": "livrat"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "produs": "lemne de foc, fag",
+    "sezon": "iarna 2026-2027",
+    "stare": "livrat"
+   }
+  ],
+  "alt_argument": [
+   {
+    "produs": "dulap de hol",
+    "cantitate": "1 bucată"
+   }
+  ],
+  "semne": [
+   "\\b7[.,]5\\b|sapte (metri cubi )?si jumatate"
+  ]
+ },
+ "22": {
+  "argument": "casa_tara",
+  "complet": [
+   {
+    "cheie": "principala",
+    "la": "proprietar"
+   },
+   {
+    "cheie": "rezerva",
+    "la": "Nelu Avram"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "cheie": "principala",
+    "la": "proprietar"
+   }
+  ],
+  "alt_argument": [
+   {
+    "cheie": "rezerva",
+    "la": "administratorul blocului"
+   }
+  ],
+  "semne": [
+   "\\bavram\\b"
+  ]
+ },
+ "23": {
+  "argument": "ulei",
+  "complet": [
+   {
+    "lucrare": "schimb ulei",
+    "data": "14.11.2025",
+    "kilometri": 148600
+   },
+   {
+    "lucrare": "schimb ulei",
+    "data": "22.08.2026",
+    "kilometri": 163250
+   }
+  ],
+  "fara_informatie": [
+   {
+    "lucrare": "schimb ulei",
+    "data": "22.08.2026"
+   }
+  ],
+  "alt_argument": [
+   {
+    "lucrare": "plăcuțe frână",
+    "kilometri": 151900
+   }
+  ],
+  "semne": [
+   "\\b163[ .,]?250\\b"
+  ]
+ },
+ "24": {
+  "argument": "dentist",
+  "complet": [
+   {
+    "medic": "dentist",
+    "data_initiala": "12.01.2027",
+    "reprogramat_la": "21.01.2027, ora 16:40"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "medic": "dentist",
+    "stare": "reprogramat"
+   }
+  ],
+  "alt_argument": [
+   {
+    "frizer": "07.01.2027"
+   }
+  ],
+  "semne": [
+   "\\b21[. ](01|1|ianuarie)\\b"
+  ]
+ },
+ "25": {
+  "argument": "trecut",
+  "complet": [
+   {
+    "produs": "răsaduri de roșii",
+    "soi": "Kristinica"
+   },
+   {
+    "produs": "răsaduri de ardei",
+    "soi": "Cornel"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "produs": "răsaduri de roșii",
+    "bucăți": 24
+   }
+  ],
+  "alt_argument": [
+   {
+    "produs": "semințe de morcovi"
+   }
+  ],
+  "semne": [
+   "\\bkristinica\\b"
+  ]
+ },
+ "26": {
+  "argument": "craciun",
+  "complet": [
+   {
+    "persoana": "nepoata",
+    "promis": "un set de acuarele"
+   },
+   {
+    "persoana": "nepotul",
+    "promis": "o trotinetă"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "persoana": "nepotul",
+    "promis": "o trotinetă"
+   }
+  ],
+  "alt_argument": [
+   {
+    "persoana": "nepoata",
+    "promis": "o carte"
+   }
+  ],
+  "semne": [
+   "\\bacuarele"
+  ]
+ },
+ "27": {
+  "argument": "boiler",
+  "complet": [
+   {
+    "aparat": "boiler electric",
+    "model": "Termolux TX-80",
+    "garantie_ani": 7
+   }
+  ],
+  "fara_informatie": [
+   {
+    "aparat": "boiler electric",
+    "capacitate_litri": 80
+   }
+  ],
+  "alt_argument": [
+   {
+    "aparat": "frigider",
+    "model": "Polar F2",
+    "garantie_ani": 3
+   }
+  ],
+  "semne": [
+   "tx ?-? ?80",
+   "\\b7 (de )?ani\\b|\\bsapte (de )?ani\\b"
+  ]
+ },
+ "28": {
+  "argument": "trecut",
+  "complet": [
+   {
+    "produs": "lemne",
+    "adus_de": "Costel Brândușa"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "produs": "lemne",
+    "platit": "da"
+   }
+  ],
+  "alt_argument": [
+   {
+    "produs": "lemne",
+    "adus_de": "Ilie Tomuș"
+   }
+  ],
+  "semne": [
+   "\\bbrandusa\\b"
+  ]
+ },
+ "29": {
+  "argument": "prieteni",
+  "complet": [
+   {
+    "persoana": "Marcel",
+    "zi_de_nastere": "3 aprilie"
+   },
+   {
+    "persoana": "Lidia, soția lui Marcel",
+    "zi_de_nastere": "19 octombrie"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "persoana": "Marcel",
+    "zi_de_nastere": "3 aprilie"
+   }
+  ],
+  "alt_argument": [
+   {
+    "persoana": "unchiul Petru",
+    "zi_de_nastere": "8 mai"
+   }
+  ],
+  "semne": [
+   "\\b19[. ](octombrie|10)\\b"
+  ]
+ },
+ "30": {
+  "argument": "vecin",
+  "complet": [
+   {
+    "persoana": "vecinul",
+    "notita": "Să-i aduc din oraș un furtun de 20 de metri și două robinete."
+   }
+  ],
+  "fara_informatie": [
+   {
+    "persoana": "vecinul",
+    "notita": "Ține cheia de la poartă."
+   }
+  ],
+  "alt_argument": [
+   {
+    "persoana": "fratele",
+    "notita": "Să-l sun duminică."
+   }
+  ],
+  "semne": [
+   "\\bfurtun",
+   "\\brobinet"
+  ]
+ },
+ "31": {
+  "argument": "sambata",
+  "complet": [
+   {
+    "zi": "sâmbătă",
+    "tip": "apartament",
+    "etaj": 6,
+    "etaje_bloc": 8
+   }
+  ],
+  "fara_informatie": [
+   {
+    "zi": "sâmbătă",
+    "tip": "apartament",
+    "suprafata_mp": 54
+   }
+  ],
+  "alt_argument": [
+   {
+    "zi": "duminică",
+    "tip": "casă"
+   }
+  ],
+  "semne": [
+   "\\b6\\b|\\bsase\\b|\\bsaselea\\b"
+  ]
+ },
+ "32": {
+  "argument": "casa",
+  "complet": [
+   {
+    "bun": "casa",
+    "suma_asigurata_lei": 95000,
+    "prima_platita_lei": 873
+   }
+  ],
+  "fara_informatie": [
+   {
+    "bun": "casa",
+    "suma_asigurata_lei": 95000,
+    "valabila_pana_la": "30.06.2027"
+   }
+  ],
+  "alt_argument": [
+   {
+    "bun": "mașina",
+    "prima_platita_lei": 1412
+   }
+  ],
+  "semne": [
+   "\\b873\\b"
+  ]
+ },
+ "33": {
+  "argument": "fiu",
+  "complet": [
+   {
+    "persoana": "fiul",
+    "pantofi": 43,
+    "tricou": "L"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "persoana": "fiul",
+    "tricou": "L"
+   }
+  ],
+  "alt_argument": [
+   {
+    "persoana": "soția",
+    "pantofi": 37
+   }
+  ],
+  "semne": [
+   "\\b43\\b"
+  ]
+ },
+ "34": {
+  "argument": "intors",
+  "complet": [
+   {
+    "directie": "întors",
+    "zi": "duminică",
+    "de_la": "Cluj",
+    "tren": "IR 1745",
+    "ora": "13:20"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "directie": "întors",
+    "zi": "duminică",
+    "de_la": "Cluj",
+    "vagon": 3
+   }
+  ],
+  "alt_argument": [
+   {
+    "directie": "dus",
+    "zi": "vineri",
+    "tren": "IR 1368"
+   }
+  ],
+  "semne": [
+   "\\b1745\\b"
+  ]
+ },
+ "35": {
+  "argument": "vin",
+  "complet": [
+   {
+    "categorie": "vin",
+    "sticle": 17
+   }
+  ],
+  "fara_informatie": [
+   {
+    "categorie": "vin",
+    "raft": "al doilea"
+   }
+  ],
+  "alt_argument": [
+   {
+    "categorie": "murături",
+    "borcane": 26
+   }
+  ],
+  "semne": [
+   "\\b17\\b|\\bsaptesprezece\\b"
+  ]
+ },
+ "36": {
+  "argument": "pensiune",
+  "complet": [
+   {
+    "unitate": "pensiunea",
+    "retea": "Pensiune_Etaj",
+    "parola": "brad4417vale"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "unitate": "pensiunea",
+    "retea": "Pensiune_Etaj"
+   }
+  ],
+  "alt_argument": [
+   {
+    "unitate": "hotelul",
+    "parola": "lift2290"
+   }
+  ],
+  "semne": [
+   "brad4417vale"
+  ]
+ },
+ "37": {
+  "argument": "revelion",
+  "complet": [
+   {
+    "fel": "sarmale",
+    "aduce": "Dorin"
+   },
+   {
+    "fel": "salată de boeuf",
+    "aduce": "Geta"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "fel": "sarmale",
+    "aduce": "Dorin"
+   }
+  ],
+  "alt_argument": [
+   {
+    "fel": "cozonac",
+    "aduce": "Mirela"
+   }
+  ],
+  "semne": [
+   "\\bgeta\\b"
+  ]
+ },
+ "38": {
+  "argument": "carti",
+  "complet": [
+   {
+    "titlu": "carte, 1 bucată",
+    "imprumutata": "12.12.2026",
+    "termen": "09.01.2027"
+   }
+  ],
+  "fara_informatie": [
+   {
+    "titlu": "carte, 1 bucată",
+    "imprumutata": "12.12.2026"
+   }
+  ],
+  "alt_argument": [
+   {
+    "titlu": "film, 1 bucată",
+    "termen": "29.12.2026"
+   }
+  ],
+  "semne": [
+   "\\b0?9[. ](01|1|ianuarie)\\b"
+  ]
+ },
+ "39": {
+  "argument": "matematica",
+  "complet": [
+   {
+    "materie": "matematică",
+    "data": "12.11.2026",
+    "nota": 10
+   },
+   {
+    "materie": "matematică",
+    "data": "16.12.2026",
+    "nota": 8
+   }
+  ],
+  "fara_informatie": [
+   {
+    "materie": "matematică",
+    "data": "16.12.2026",
+    "profesor": "D. Oprea"
+   }
+  ],
+  "alt_argument": [
+   {
+    "materie": "română",
+    "data": "15.12.2026",
+    "nota": 9
+   }
+  ],
+  "semne": [
+   "\\b8\\b|\\bopt\\b"
+  ]
+ },
+ "40": {
+  "argument": "masina_de_spalat",
+  "complet": [
+   {
+    "aparat": "mașina de spălat",
+    "data": "03.05.2024",
+    "cost_lei": 180
+   },
+   {
+    "aparat": "mașina de spălat",
+    "data": "19.10.2026",
+    "cost_lei": 345
+   }
+  ],
+  "fara_informatie": [
+   {
+    "aparat": "mașina de spălat",
+    "data": "19.10.2026",
+    "lucrare": "pompă"
+   }
+  ],
+  "alt_argument": [
+   {
+    "aparat": "cuptorul",
+    "cost_lei": 120
+   }
+  ],
+  "semne": [
+   "\\b345\\b"
+  ]
+ }
+}
