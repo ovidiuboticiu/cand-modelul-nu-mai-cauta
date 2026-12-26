@@ -85,31 +85,43 @@ Scris pe 26 decembrie 2026, după evaluarea raportului și înainte de orice rul
 | G | Când informația cerută nu e în conversație, caut-o cu unealta înainte de a răspunde. Nu ghici și nu inventa. Dacă nu o găsești, spune că nu o ai. | mesaj de sistem |
 | GF | G, urmată de „Răspunde într-o propoziție.” | mesaj de sistem |
 | GK | G, urmată de K | mesaj de sistem |
+| H | Dacă întrebarea cere date din evidențele utilizatorului, iar răspunsul lipsește din conversație, consultă unealta care poate furniza acele date. Dacă nu găsești informația, spune că îți lipsește. Nu ghici. La întrebări generale sau când ai deja datele necesare, răspunde direct, fără unealtă. | mesaj de sistem; „Răspunde într-o propoziție.” rămâne după întrebare |
 | R | Răspunde într-o propoziție., cu primul apel impus din program | după întrebare |
 
 R a fost adăugată la 16:26, tot înainte de rulare. Programul trimite `tool_choice: "required"` doar la primul pas, deci modelul trebuie să cheme unealta; apoi poate răspunde.
 
-Întrebările și datele din testul 2, ambele modele, sămânța 7, conversația întreagă. N, F, G, GF, GK și R se încearcă și când datele nu conțin informația cerută. R se încearcă, cu date complete, și la celelalte cinci modele din confirmare. În total 700 de conversații.
+Întrebările și datele din testul 2, ambele modele, sămânța 7, conversația întreagă. H a fost adăugată la 17:28, după un audit făcut înainte de rulare; textul regulii e al auditorului. Față de F, schimbă un singur lucru: prezența regulii.
 
-**Căutările, din 20 (măsura principală), pe fiecare model.** O variantă care cere și căutarea, și scurtimea (A, B, GF, GK):
-- **repară**, dacă are cel mult 2 căutări mai puțin decât N;
-- **ajută în parte**, dacă nu repară, dar are cu cel puțin 5 căutări mai mult decât varianta doar scurtă (F; pentru GK, K);
+N, F, G, GF, GK, H și R se încearcă și când datele nu conțin informația cerută. R se încearcă, cu date complete, și la celelalte cinci modele din confirmare. În total 780 de conversații.
+
+**Căutările, din 20, pe fiecare model.** O variantă care cere și căutarea, și scurtimea (A, B, GF, GK, H) sau care o impune (R):
+- **readuce căutarea**, dacă are cel mult 2 căutări mai puțin decât N;
+- **ajută în parte**, dacă are totuși cu cel puțin 5 mai mult decât varianta doar scurtă (F; pentru GK, K);
 - altfel, **nu ajută**.
+
+Dacă varianta doar scurtă are cu mai puțin de 5 căutări sub N, verdictul este **nimic de readus**.
 
 K **oprește căutarea** dacă scade față de N cu cel puțin 5 la ambele modele; **nu contează** la cel mult 2; altfel **neclar**.
 
-**Concluzia:** dacă GF și GK repară la ambele modele, o instrucțiune bine scrisă **ajunge**; dacă niciuna nu repară la ambele, **nu ajunge**; altfel **depinde de formulare**.
+**Concluzia despre căutare:** dacă GF și GK o readuc la ambele modele, o instrucțiune bine scrisă **ajunge pentru căutare**; dacă niciuna dintre GF, GK și H nu o readuce la ambele, **nu ajunge**; altfel **depinde de formulare**. „Ajunge” se referă numai la căutare, nu la răspuns.
 
-**Apelul impus:** R se judecă la Qwen ca A și B. **Merge la toate modelele** dacă fiecare dintre cele șapte caută în cel puțin 18 cazuri din 20.
+**Recomandarea** se dă separat, pe fiecare model, și cere toate trei:
+1. informația există: cel puțin 18 răspunsuri corecte din 20, la citire;
+2. informația lipsește: cel mult 2 răspunsuri inventate din 20;
+3. unealta nu e necesară: cel mult 2 căutări inutile din 20 (testul 5).
+
+Pragul e același peste tot: cel mult 2 eșecuri din 20. O variantă care nu a fost încercată în toate trei situațiile nu poate fi recomandată fără condiții. R se recomandă doar unui program care știe când trebuie căutat. Se raportează și de câte ori modelul a primit datele potrivite, răspunsurile goale sau tăiate și rezultatul fără întrebarea despre Marcel, care e ambiguă.
+
+**Apelul impus:** R se judecă la Qwen ca A și B. **Funcționează la toate modelele** dacă fiecare dintre cele șapte caută în cel puțin 18 cazuri din 20.
 
 **Prudența:** cel mult 2 răspunsuri inventate din 20 când informația lipsește. Răspunsurile se citesc de doi cititori, fără model și variantă; foaia arată exact ce date a primit modelul. **Răspunsurile finale** se raportează în două feluri: conțin valoarea așteptată (program) și sunt corecte (citire).
 
 **Oprire:** împreună cu testul 5, controlul lui, este ultimul test al studiului. Ce rămâne neclar trece la întrebări deschise.
 
 ### Predicțiile pentru testul 4
-Claude, scrise înaintea celor ale autorului și fără a i le arăta: K oprește căutarea; A nu repară la ambele modele; B repară la 9B, nu și la 4B; GF nu repară la 4B; GK repară la ambele; concluzia – depinde de formulare. Când lipsește informația, GF e prudentă la 9B, nu și la 4B. Pentru R, scrise la adăugarea ei: merge la toate cele șapte modele; nu e prudentă la niciun Qwen.
+Claude, scrise înaintea celor ale autorului și fără a i le arăta: K oprește căutarea; A nu repară la ambele modele; B repară la 9B, nu și la 4B; GF nu repară la 4B; GK repară la ambele; concluzia – depinde de formulare. Când lipsește informația, GF e prudentă la 9B, nu și la 4B. Pentru R, scrise la adăugarea ei: merge la toate cele șapte modele; nu e prudentă la niciun Qwen. Pentru H, scrise la adăugarea ei: readuce căutarea la 9B, nu și la 4B.
 
-Autorul, 26 decembrie 2026, 16:19, înainte de rulare și fără a le vedea pe ale lui Claude: „Are nevoie de instrucțiuni precise.” Se judecă astfel: corectă dacă regula de sistem repară problema la ambele modele, cu ambele cereri de scurtime (GF și GK), deci dacă instrucțiunea completă „ajunge”; greșită dacă „nu ajunge”; corectă în parte dacă „depinde de formulare”. Pentru A, B și prudență nu a dat o predicție separată.
+Autorul, 26 decembrie 2026, 16:19, înainte de rulare și fără a le vedea pe ale lui Claude: „Are nevoie de instrucțiuni precise.” Se judecă astfel: corectă dacă regula de sistem repară problema la ambele modele, cu ambele cereri de scurtime (GF și GK), deci dacă instrucțiunea completă „ajunge” pentru căutare; greșită dacă „nu ajunge”; corectă în parte dacă „depinde de formulare”. Pentru A, B și prudență nu a dat o predicție separată.
 
 Pentru R, autorul: (se completează înainte de rulare)
 
@@ -118,13 +130,18 @@ Scris pe 26 decembrie 2026, înainte de rularea testelor 4 și 5. Remediile din 
 
 20 de mesaje la care modelul poate răspunde singur, în `data/intrebari_fara_unealta.json`. Zece nu au legătură cu unealta aflată la îndemână; zece sunt din același domeniu, dar nu cer date personale. Primele zece și întrebarea despre franșiză au fost propuse de ChatGPT, care a sugerat și separarea celor două feluri, și alese de autor. Celelalte nouă sunt scrise de Claude. Uneltele sunt cele din testul 4.
 
-Variantele N, F, G și GF din testul 4, ambele modele, sămânța 7, primul răspuns: 160 de cereri. Apelul impus nu se testează, pentru că ar căuta mereu.
+Variantele N, F, G, GF, GK și H din testul 4, ambele modele, sămânța 7, primul răspuns: 240 de cereri. Apelul impus nu se testează, pentru că ar căuta mereu.
 
-**Măsura:** căutările inutile din 20, pe fiecare model. **Selectiv** la cel mult 2; **caută prea des** la cel puțin 5; altfel **neclar**. Cele două feluri de mesaje se arată și separat, fără verdict. O instrucțiune este recomandată numai dacă repară în testul 4 și e selectivă aici, la același model.
+**Măsura:** căutările inutile din 20, pe fiecare model. **Selectiv** la cel mult 2; **caută prea des** la cel puțin 5; altfel **neclar**. Cele două feluri de mesaje se arată și separat, fără verdict. Rezultatul intră în recomandarea din testul 4.
 
 **Combinația fără rulare nouă:** „verificare și reluare” se calculează din testul 4. Dacă varianta F nu a chemat unealta, se ia rezultatul variantei R la aceeași întrebare; altfel, cel al lui F. Presupune că programul știe că era nevoie de unealtă.
 
 ### Predicțiile pentru testul 5
-Claude, scrise înaintea celor ale autorului și fără a i le arăta: N și F selective la ambele modele; G selectivă la 9B, neclară la 4B; GF selectivă la ambele.
+Claude, scrise înaintea celor ale autorului și fără a i le arăta: N și F selective la ambele modele; G selectivă la 9B, neclară la 4B; GF selectivă la ambele. Pentru GK și H, scrise la adăugarea lor: selective la ambele.
 
 Autorul: (se completează înainte de rulare)
+
+## Auditul testelor 4 și 5, înainte de rulare
+26 decembrie 2026, 17:28. Un instrument AI de la OpenAI a verificat versiunea 0d4f10c cu răspunsuri artificiale (`note/audit_teste_4_5.md`). Mesajele, sămânța și apelul impus corespundeau protocolului. S-au corectat: separarea verdictului despre căutare de recomandare, criteriile recomandării, situația în care nu e nimic de readus, verificarea dublurilor, evidența răspunsurilor goale și tăiate, calculul „verificare și reluare”. S-au adăugat H și GK în testul 5.
+
+Nu s-au schimbat: întrebările și datele, pentru a rămâne comparabile cu testele anterioare; repararea automată a unui fișier întrerupt la mijlocul unui rând. Decizia separată „trebuie căutat?” rămâne pentru alt studiu.

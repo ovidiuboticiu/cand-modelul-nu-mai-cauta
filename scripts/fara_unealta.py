@@ -1,16 +1,16 @@
 """Caută modelul și când nu trebuie? Regulile sunt în PROTOCOL.md, testul 5.
 
-20 de mesaje la care nu e nevoie de unealtă, deși modelul are una la îndemână x 4 variante x 2 modele = 160 de cereri. Se urmărește doar primul răspuns.
+20 de mesaje la care nu e nevoie de unealtă, deși modelul are una la îndemână x 6 variante x 2 modele = 240 de cereri. Se urmărește doar primul răspuns.
 Fiecare rezultat se salvează imediat; dacă rularea se oprește, aceeași comandă continuă. Scriptul nu șterge nimic.
 Rulare (din folderul repo-ului): python scripts/fara_unealta.py
 Doar numărătoarea: python scripts/fara_unealta.py --raport
 """
-import json, random, sys, time, urllib.request
+import argparse, json, random, sys, time, urllib.request
 import lmstudio as v0
 from formulari import AICI, MODELE, cere as cere_veche
 from instructiune_completa import SAMANTA, VARIANTE as TOATE
 
-VARIANTE = {v: (*TOATE[v], None) for v in ("N", "F", "G", "GF")}
+VARIANTE = {v: (*TOATE[v], None) for v in ("N", "F", "G", "GF", "GK", "H")}
 OUT = AICI / "rezultate" / "fara_unealta"
 
 
@@ -27,14 +27,15 @@ def raport():
         cale = OUT / f"{m}.jsonl"; r = [json.loads(l) for l in cale.read_text(encoding="utf-8").splitlines()] if cale.exists() else []
         for v in VARIANTE:
             x = [y for y in r if y["varianta"] == v]
-            if len(x) != 20: print(f"Incomplet: {m} {v}, {len(x)} din 20."); return
+            if sorted(y["nr"] for y in x) != sorted(fel) or any(y["samanta"] != SAMANTA for y in x): print(f"Incomplet: {m} {v}, {len(x)} rânduri: lipsesc sau sunt dubluri."); return
             k = [sum(y["unealta"] for y in x if fel[y["nr"]] == f) for f in ("fără legătură", "din același domeniu")]
             print(f"{m} {v}: {sum(k)} ({k[0]} + {k[1]}) | " + ("selectiv" if sum(k) <= 2 else "caută prea des" if sum(k) >= 5 else "neclar"))
 
 
 def main():
     if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")
-    if "--raport" in sys.argv: return raport()
+    p = argparse.ArgumentParser(); p.add_argument("--raport", action="store_true")
+    if p.parse_args().raport: return raport()
     intrebari = json.loads((AICI / "data" / "intrebari_fara_unealta.json").read_text(encoding="utf-8")); lipsesc = []
     with urllib.request.urlopen(v0.ADRESA.replace("/v1", "/api/v1") + "/models", timeout=30) as r: info = {m["key"]: m for m in json.loads(r.read().decode("utf-8"))["models"]}
     OUT.mkdir(parents=True, exist_ok=True)
