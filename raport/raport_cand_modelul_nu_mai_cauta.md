@@ -208,7 +208,7 @@ Căutările, răspunsurile corecte, timpii și intervalele, precum și invenții
 | 6. Remediile, fără informație | 80 | 77 (96,2%) | 0,89 | 3, neinventate |
 | 7. Alte instrucțiuni | 166 | 161 (97,0%) | 0,94 | 5, lăsate nehotărâte |
 
-Autorul nu a citit toate răspunsurile, ci doar pe cele în dispută. Răspunsurile fără apel din testul 2 nu au fost citite. La engleză, Claude văzuse răspunsurile împreună cu modelul și varianta, deci doar citirea lui ChatGPT a fost oarbă.
+Autorul a citit și el răspunsurile, dar s-a pronunțat numai asupra celor în dispută. Citirea lui nu este deci o a treia încadrare independentă. Răspunsurile fără apel din testul 2 nu au fost citite. La engleză, Claude văzuse răspunsurile împreună cu modelul și varianta, deci doar citirea lui ChatGPT a fost oarbă.
 
 Cele cinci cazuri nehotărâte apar ca interval, de exemplu „10–11”. Niciun verdict nu depinde de ele.
 
@@ -448,7 +448,7 @@ Toate netestate aici: ce se întâmplă la modelele Qwen3.5 mai mari și cu raț
 
 **Repetarea.** Doar comparația principală are cinci generări. Celelalte au una singură, iar reperul modelului mic se mișcă vizibil de la o generare la alta.
 
-**Citirea.** Ambii cititori sunt modele de limbaj. Acordul lor mare arată că regula e clară, nu că un om ar încadra la fel. Claude a participat și la scrierea întrebărilor, a programelor și a raportului.
+**Citirea.** Cele două încadrări complete aparțin unor modele de limbaj. Acordul lor mare arată că regula e clară, nu că un om ar încadra la fel. Autorul a citit răspunsurile, dar a consemnat doar hotărârile din cazurile în dispută. Claude a participat și la scrierea întrebărilor, a programelor și a raportului.
 
 **Regulile.** Pragurile au fost alese de autor și de Claude, fără un calcul statistic și fără preînregistrare publică.
 
