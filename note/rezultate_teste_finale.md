@@ -1,6 +1,6 @@
 # Rezultatele celor trei teste finale
 
-26 decembrie 2026. 760 de cereri și conversații complete, gândire zero. Regulile și predicțiile sunt în `PROTOCOL.md`.
+26 decembrie 2026. 920 de cereri și conversații complete (320, 240 și 360), gândire zero. Regulile și predicțiile sunt în `PROTOCOL.md`.
 
 ## Testul 1. Rezultatul e stabil
 Apeluri din 20, la semințele 2, 3, 4 și 5:

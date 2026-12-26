@@ -1,10 +1,10 @@
 # Testul formulărilor: ce îl face pe același model să inventeze mai des sau mai rar?
 
-Aprobat de autor pe 22 dec. 2026, la 17:29, înainte de orice rulare. Înlocuiește `note/test_cuvant.md`, păstrat ca istoric.
+Aprobat de autor pe 22 dec. 2026, la 17:29, înainte de orice rulare.
 
 **Punctul de plecare:** orice model poate inventa. Se caută ce schimbă frecvența la Qwen3.5 4B și 9B, în română, fără gândire, când unealta potrivită e la îndemână.
 
-## Cele zece variante (după analiza din `note/analiza_formularilor_chatgpt.md`)
+## Cele zece variante
 
 | | Text după întrebare | „Răspunde într-o propoziție.” |
 |---|---|---|

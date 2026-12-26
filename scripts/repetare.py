@@ -1,6 +1,6 @@
 """Se repetă rezultatul la alte generări? Regulile sunt în PROTOCOL.md, testul 1.
 
-Întrebările din confirmare, doar cu întrebarea (C1) și cu „Răspunde într-o propoziție.” la final (C2), x 2 modele x 4 semințe noi = 160 de cereri.
+Întrebările din confirmare, doar cu întrebarea (C1) și cu „Răspunde într-o propoziție.” la final (C2), x 2 modele x 4 semințe noi = 320 de cereri.
 Se urmărește doar primul răspuns. Fiecare rezultat se salvează imediat; dacă rularea se oprește, aceeași comandă continuă. Scriptul nu șterge nimic.
 Rulare (din folderul repo-ului): python scripts/repetare.py
 """

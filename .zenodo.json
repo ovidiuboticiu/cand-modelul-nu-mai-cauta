@@ -1,0 +1,23 @@
+{
+  "upload_type": "publication",
+  "publication_type": "report",
+  "language": "ron",
+  "title": "Când modelul nu mai caută. Cum o cerere de răspuns scurt oprește folosirea uneltei și înmulțește datele inventate la Qwen3.5 4B și 9B, pe un laptop fără placă video",
+  "creators": [
+    {
+      "name": "Boticiu, Ovidiu",
+      "affiliation": "Cercetător independent, România"
+    }
+  ],
+  "description": "<p><strong>Background.</strong> An AI assistant may have a tool that holds the answer to a question, such as a list of appointments or an insurance record. It helps only if the model decides to call it.</p><p><strong>Question.</strong> Does an ordinary request about the form of the answer, such as \"Answer in one sentence.\", make the model skip the tool and make up the answer?</p><p><strong>Design.</strong> Qwen3.5 with 4 and 9 billion parameters ran on a laptop without a dedicated graphics card. Each everyday question, in Romanian, came with the tool that could answer it. The same question was asked with and without the form request, and a program counted the tool calls. The effect was then tested on new questions, on five other models, in English, over repeated generations and with other common instructions. Decision rules were written before each test; there was no external audit or human peer review.</p><p><strong>Results.</strong> On 20 new questions, asking for one sentence cut tool calls from 13 to 0 for the smaller model and from 19 to 2 for the larger one: <strong>stops the search</strong>. Answers with made-up data rose from 2 to 17 out of 40. The effect also appeared in English and in all four new generations. \"Give me only the answer.\" and the default instruction of the Home Assistant voice assistant had the same effect; \"No further explanations.\" did not. The effect was not confirmed in the other five models. Asking for the short form only after the data had arrived raised correct answers from 0 to 11 and from 2 to 17 out of 20; having the program fetch the data raised them to 20 and 19: <strong>both remedies work</strong>. When the data lacked the answer, the models still made it up in 3–5 of 20 cases: <strong>neither remedy is cautious enough</strong>.</p><p><strong>Conclusion.</strong> In a similar setup, with a small Qwen3.5 model and a lookup tool, do not ask for a short answer before the data have been fetched. Let the model search first and request the short form in the next step or, if you know in advance what to look up, fetch the data in code. Test separately what happens when the information is missing. The results cover simple questions with a single tool and do not explain why the effect occurs.</p><p>Independent research assisted by AI: the question, design, decisions, execution and interpretation belong to the author. Technical manuscript without human peer review. The report is in Romanian.</p>",
+  "keywords": [
+    "tool calling",
+    "local language models",
+    "conciseness",
+    "fabricated answers",
+    "prompt wording",
+    "Qwen3.5",
+    "Romanian"
+  ],
+  "license": "cc-by-4.0"
+}

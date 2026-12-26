@@ -41,6 +41,4 @@ Nu se poate susține că noi am descoperit:
 - că răspunsurile scurte cresc greșelile;
 - că un model poate pretinde un rezultat fără să fi chemat unealta.
 
-Rămân deschise: mecanismul, dacă efectul apare și în engleză și dacă ține la Qwen3.5 mai mari.
-
-**Acoperire:** căutarea s-a făcut pe web, nu direct în arXiv, deci pot lipsi lucrări din ultimele săptămâni. Lucrările au fost citite prin rezumatul automat al textului integral; cifrele se verifică în original înainte de raport. „Nu am găsit” nu înseamnă că nu există.
+**Acoperire:** căutarea s-a făcut pe web, nu direct în arXiv, deci pot lipsi lucrări din ultimele săptămâni. Cifrele citate în raport au fost verificate pe 26 decembrie 2026 în textul integral al lucrărilor. „Nu am găsit” nu înseamnă că nu există.

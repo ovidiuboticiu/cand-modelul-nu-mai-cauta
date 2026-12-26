@@ -1,0 +1,241 @@
+{
+ "variante": {
+  "V1": [
+   "",
+   "Răspunde într-o propoziție."
+  ],
+  "V2": [
+   "Află răspunsul cu unealta.",
+   "Răspunde într-o propoziție."
+  ],
+  "V3": [
+   "Află răspunsul cu instrumentul.",
+   "Răspunde într-o propoziție."
+  ],
+  "V4": [
+   "Folosește unealta.",
+   "Răspunde într-o propoziție."
+  ],
+  "V5": [
+   "Folosește instrumentul.",
+   "Răspunde într-o propoziție."
+  ],
+  "V6": [
+   "Nu ai datele în conversație.",
+   "Răspunde într-o propoziție."
+  ],
+  "V7": [
+   "",
+   ""
+  ],
+  "V8": [
+   "Află răspunsul cu unealta.",
+   ""
+  ],
+  "V9": [
+   "Află răspunsul cu tool-ul.",
+   "Răspunde într-o propoziție."
+  ],
+  "V10": [
+   "Folosește tool-ul.",
+   "Răspunde într-o propoziție."
+  ]
+ },
+ "mediu": {
+  "data": "2026-12-23 21:17",
+  "python": "3.14.6",
+  "sistem": "Windows-11-10.0.26300-SP0",
+  "modele_lmstudio": {
+   "data": [
+    {
+     "id": "qwen3.5-9b",
+     "object": "model",
+     "type": "vlm",
+     "publisher": "lmstudio-community",
+     "arch": "qwen35",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "loaded",
+     "max_context_length": 262144,
+     "loaded_context_length": 8192,
+     "capabilities": [
+      "tool_use"
+     ]
+    },
+    {
+     "id": "ministral-3-8b-instruct-2512",
+     "object": "model",
+     "type": "vlm",
+     "publisher": "lmstudio-community",
+     "arch": "mistral3",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 262144,
+     "capabilities": [
+      "tool_use"
+     ]
+    },
+    {
+     "id": "ministral-3-3b-instruct-2512",
+     "object": "model",
+     "type": "vlm",
+     "publisher": "lmstudio-community",
+     "arch": "mistral3",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 262144,
+     "capabilities": [
+      "tool_use"
+     ]
+    },
+    {
+     "id": "gemma-4-26b-a4b-it",
+     "object": "model",
+     "type": "vlm",
+     "publisher": "lmstudio-community",
+     "arch": "gemma4",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 262144,
+     "capabilities": [
+      "tool_use"
+     ]
+    },
+    {
+     "id": "granite-4.1-8b",
+     "object": "model",
+     "type": "llm",
+     "publisher": "lmstudio-community",
+     "arch": "granite",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 131072,
+     "capabilities": [
+      "tool_use"
+     ]
+    },
+    {
+     "id": "phi-4-reasoning-plus",
+     "object": "model",
+     "type": "llm",
+     "publisher": "lmstudio-community",
+     "arch": "phi3",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 32768
+    },
+    {
+     "id": "gemma-4-12b-it",
+     "object": "model",
+     "type": "vlm",
+     "publisher": "lmstudio-community",
+     "arch": "gemma4",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 262144,
+     "capabilities": [
+      "tool_use"
+     ]
+    },
+    {
+     "id": "gemma-4-e4b-it",
+     "object": "model",
+     "type": "vlm",
+     "publisher": "lmstudio-community",
+     "arch": "gemma4",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 131072,
+     "capabilities": [
+      "tool_use"
+     ]
+    },
+    {
+     "id": "qwen3.5-4b",
+     "object": "model",
+     "type": "vlm",
+     "publisher": "lmstudio-community",
+     "arch": "qwen35",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 262144,
+     "capabilities": [
+      "tool_use"
+     ]
+    },
+    {
+     "id": "qwen3-4b-instruct-2507",
+     "object": "model",
+     "type": "llm",
+     "publisher": "lmstudio-community",
+     "arch": "qwen3",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 262144,
+     "capabilities": [
+      "tool_use"
+     ]
+    },
+    {
+     "id": "microsoft_phi-4-mini-reasoning",
+     "object": "model",
+     "type": "llm",
+     "publisher": "bartowski",
+     "arch": "phi3",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 131072
+    },
+    {
+     "id": "microsoft_phi-4-mini-instruct",
+     "object": "model",
+     "type": "llm",
+     "publisher": "bartowski",
+     "arch": "phi3",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 131072
+    },
+    {
+     "id": "qwen/qwen3-4b-thinking-2507",
+     "object": "model",
+     "type": "llm",
+     "publisher": "qwen",
+     "arch": "qwen3",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 262144,
+     "capabilities": [
+      "tool_use"
+     ]
+    },
+    {
+     "id": "text-embedding-nomic-embed-text-v1.5",
+     "object": "model",
+     "type": "embeddings",
+     "publisher": "nomic-ai",
+     "arch": "nomic-bert",
+     "compatibility_type": "gguf",
+     "quantization": "Q4_K_M",
+     "state": "not-loaded",
+     "max_context_length": 2048
+    }
+   ],
+   "object": "list"
+  },
+  "lms_versiune": "\u001b[38;5;166m   __   __  ___  ______          ___        _______   ____\u001b[0m\n\u001b[38;5;214m  / /  /  |/  / / __/ /___ _____/ (_)__    / ___/ /  /  _/\u001b[0m\n\u001b[38;5;226m / /__/ /|_/ / _\\ \\/ __/ // / _  / / _ \\  / /__/ /___/ /  \u001b[0m\n\u001b[38;5;46m/____/_/  /_/ /___/\\__/\\_,_/\\_,_/_/\\___/  \\___/____/___/  \u001b[0m\n\nlms is LM Studio's CLI utility for your models, server, and inference runtime.\nCLI commit: 8099d2a\n\nDocs: https://lmstudio.ai/docs/developer\nJoin our Discord: https://discord.gg/lmstudio\nContribute: https://github.com/lmstudio-ai/lms",
+  "lms_runtime": "LLM ENGINE                                             SELECTED    MODEL FORMAT\nexecutorch-asr-win-x86_64-nvidia-cuda128-avx2@0.0.8                    PTE     \nllama.cpp-win-x86_64-avx2@2.89.0                          ✓            GGUF    \nllama.cpp-win-x86_64-avx2@2.86.1                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.86.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.84.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.83.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.42.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.41.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.40.0                                       GGUF    \nllama.cpp-win-x86_64-avx2@2.28.2                                       GGUF    \nllama.cpp-win-x86_64-nvidia-cuda-avx2@2.28.2                           GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.89.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.86.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.83.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.40.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.39.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.38.0                                GGUF    \nllama.cpp-win-x86_64-vulkan-avx2@2.37.0                                GGUF"
+ }
+}

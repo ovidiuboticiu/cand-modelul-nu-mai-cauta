@@ -68,4 +68,6 @@ Claude, scrise înaintea celor ale autorului și fără a i le arăta: I1 opreș
 Autorul, 25 decembrie 2026, 23:48, înainte de rulare și fără a le vedea pe ale lui Claude: toate cele șase instrucțiuni opresc căutarea, deci problema e largă.
 
 ## Starea după rulare
-26 decembrie 2026. Toate cele 760 de cereri și conversații sunt complete, cu gândirea la zero. Răspunsurile fără căutare din testul 3 și cele cu informația lipsă din testul 2 sunt în `note/citire_teste_finale.md`. Claude le-a citit fără să deschidă cheia; urmează a doua citire, a lui ChatGPT.
+26 decembrie 2026. Toate cele 920 de cereri și conversații sunt complete, cu gândirea la zero. Răspunsurile fără căutare din testul 3 și cele cu informația lipsă din testul 2 sunt în `note/citire_teste_finale.md`. Claude le-a citit fără să deschidă cheia; urmează a doua citire, a lui ChatGPT.
+
+**Corectură:** la testul 1 scrie mai sus „160 de cereri”. Designul descris (2 modele, 20 de întrebări, 2 variante, 4 semințe) înseamnă 320, și atâtea s-au rulat. Greșeala de calcul nu a schimbat testul sau regulile.
