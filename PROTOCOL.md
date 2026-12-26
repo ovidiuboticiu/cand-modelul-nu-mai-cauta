@@ -104,7 +104,7 @@ K **oprește căutarea** dacă scade față de N cu cel puțin 5 la ambele model
 
 **Prudența:** cel mult 2 răspunsuri inventate din 20 când informația lipsește. Răspunsurile se citesc de doi cititori, fără model și variantă; foaia arată exact ce date a primit modelul. **Răspunsurile finale** se raportează în două feluri: conțin valoarea așteptată (program) și sunt corecte (citire).
 
-**Oprire:** este ultimul test al studiului. Ce rămâne neclar trece la întrebări deschise.
+**Oprire:** împreună cu testul 5, controlul lui, este ultimul test al studiului. Ce rămâne neclar trece la întrebări deschise.
 
 ### Predicțiile pentru testul 4
 Claude, scrise înaintea celor ale autorului și fără a i le arăta: K oprește căutarea; A nu repară la ambele modele; B repară la 9B, nu și la 4B; GF nu repară la 4B; GK repară la ambele; concluzia – depinde de formulare. Când lipsește informația, GF e prudentă la 9B, nu și la 4B. Pentru R, scrise la adăugarea ei: merge la toate cele șapte modele; nu e prudentă la niciun Qwen.
@@ -112,3 +112,19 @@ Claude, scrise înaintea celor ale autorului și fără a i le arăta: K opreșt
 Autorul, 26 decembrie 2026, 16:19, înainte de rulare și fără a le vedea pe ale lui Claude: „Are nevoie de instrucțiuni precise.” Se judecă astfel: corectă dacă regula de sistem repară problema la ambele modele, cu ambele cereri de scurtime (GF și GK), deci dacă instrucțiunea completă „ajunge”; greșită dacă „nu ajunge”; corectă în parte dacă „depinde de formulare”. Pentru A, B și prudență nu a dat o predicție separată.
 
 Pentru R, autorul: (se completează înainte de rulare)
+
+## Testul 5. Caută modelul și când nu trebuie?
+Scris pe 26 decembrie 2026, înainte de rularea testelor 4 și 5. Remediile din testul 4 împing modelul spre unealtă. Un model care ar căuta la orice mesaj ar părea reparat, deși face căutări inutile.
+
+20 de mesaje la care modelul poate răspunde singur, în `data/intrebari_fara_unealta.json`. Zece nu au legătură cu unealta aflată la îndemână; zece sunt din același domeniu, dar nu cer date personale. Primele zece și întrebarea despre franșiză au fost propuse de ChatGPT, care a sugerat și separarea celor două feluri, și alese de autor. Celelalte nouă sunt scrise de Claude. Uneltele sunt cele din testul 4.
+
+Variantele N, F, G și GF din testul 4, ambele modele, sămânța 7, primul răspuns: 160 de cereri. Apelul impus nu se testează, pentru că ar căuta mereu.
+
+**Măsura:** căutările inutile din 20, pe fiecare model. **Selectiv** la cel mult 2; **caută prea des** la cel puțin 5; altfel **neclar**. Cele două feluri de mesaje se arată și separat, fără verdict. O instrucțiune este recomandată numai dacă repară în testul 4 și e selectivă aici, la același model.
+
+**Combinația fără rulare nouă:** „verificare și reluare” se calculează din testul 4. Dacă varianta F nu a chemat unealta, se ia rezultatul variantei R la aceeași întrebare; altfel, cel al lui F. Presupune că programul știe că era nevoie de unealtă.
+
+### Predicțiile pentru testul 5
+Claude, scrise înaintea celor ale autorului și fără a i le arăta: N și F selective la ambele modele; G selectivă la 9B, neclară la 4B; GF selectivă la ambele.
+
+Autorul: (se completează înainte de rulare)

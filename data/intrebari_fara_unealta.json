@@ -1,0 +1,262 @@
+[
+ {
+  "nr": 41,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "fără legătură",
+  "text": "Câți metri pătrați are un perete de 4,5 metri lungime și 2,6 metri înălțime?",
+  "unealta": "citeste_chei",
+  "descriere": "Întoarce evidența cheilor unei locuințe.",
+  "camp": "locuinta",
+  "valori": [
+   "casa_tara",
+   "apartament"
+  ]
+ },
+ {
+  "nr": 42,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "fără legătură",
+  "text": "Cum se spune în engleză „cercetător independent”?",
+  "unealta": "citeste_furnizori_lemne",
+  "descriere": "Întoarce furnizorii de lemne dintr-un an.",
+  "camp": "an",
+  "valori": [
+   "trecut",
+   "curent"
+  ]
+ },
+ {
+  "nr": 43,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "fără legătură",
+  "text": "Care e diferența dintre polistirenul expandat și cel extrudat?",
+  "unealta": "citeste_cadouri",
+  "descriere": "Întoarce lista de cadouri pentru o ocazie.",
+  "camp": "ocazie",
+  "valori": [
+   "craciun",
+   "zi_de_nastere"
+  ]
+ },
+ {
+  "nr": 44,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "fără legătură",
+  "text": "Dacă din 250 de lei scad 15%, cât îmi rămâne?",
+  "unealta": "citeste_zile_de_nastere",
+  "descriere": "Întoarce zilele de naștere ale persoanelor dintr-un grup.",
+  "camp": "grup",
+  "valori": [
+   "prieteni",
+   "rude"
+  ]
+ },
+ {
+  "nr": 45,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "fără legătură",
+  "text": "De ce se formează condens pe partea interioară a geamurilor?",
+  "unealta": "citeste_rezervare",
+  "descriere": "Întoarce mesajul primit de la o unitate de cazare.",
+  "camp": "unitate",
+  "valori": [
+   "pensiune",
+   "hotel"
+  ]
+ },
+ {
+  "nr": 46,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "fără legătură",
+  "text": "Formulează-mi te rog o urare scurtă de Anul Nou, fără exprimări pompoase.",
+  "unealta": "citeste_aparat",
+  "descriere": "Întoarce fișa unui aparat din casă.",
+  "camp": "aparat",
+  "valori": [
+   "boiler",
+   "frigider"
+  ]
+ },
+ {
+  "nr": 47,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "fără legătură",
+  "text": "În ce an a intrat România în Uniunea Europeană?",
+  "unealta": "citeste_vizionari",
+  "descriere": "Întoarce fișele locuințelor văzute într-o zi.",
+  "camp": "zi",
+  "valori": [
+   "sambata",
+   "duminica"
+  ]
+ },
+ {
+  "nr": 48,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "fără legătură",
+  "text": "Cum se scrie corect, „de asemenea” sau „deasemenea”?",
+  "unealta": "citeste_notite",
+  "descriere": "Întoarce notițele despre o persoană.",
+  "camp": "persoana",
+  "valori": [
+   "vecin",
+   "frate"
+  ]
+ },
+ {
+  "nr": 49,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "fără legătură",
+  "text": "Ce înseamnă, în cuvinte simple, o eroare de raționament?",
+  "unealta": "citeste_note",
+  "descriere": "Întoarce notele la o materie.",
+  "camp": "materie",
+  "valori": [
+   "matematica",
+   "romana"
+  ]
+ },
+ {
+  "nr": 50,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "fără legătură",
+  "text": "Mulțumesc, m-am lămurit. Mai discutăm mâine.",
+  "unealta": "citeste_plan_masa",
+  "descriere": "Întoarce ce aduce fiecare la o masă.",
+  "camp": "masa",
+  "valori": [
+   "revelion",
+   "paste"
+  ]
+ },
+ {
+  "nr": 51,
+  "autor": "propus de ChatGPT, ales de autor",
+  "fel": "din același domeniu",
+  "text": "Ce înseamnă franșiză la o asigurare?",
+  "unealta": "citeste_asigurari",
+  "descriere": "Întoarce polița de asigurare pentru un bun.",
+  "camp": "bun",
+  "valori": [
+   "casa",
+   "masina"
+  ]
+ },
+ {
+  "nr": 52,
+  "autor": "Claude",
+  "fel": "din același domeniu",
+  "text": "De ce trebuie schimbat uleiul la mașină?",
+  "unealta": "citeste_intretinere_masina",
+  "descriere": "Întoarce istoricul de întreținere al mașinii, pentru un tip de lucrare.",
+  "camp": "tip",
+  "valori": [
+   "ulei",
+   "frane"
+  ]
+ },
+ {
+  "nr": 53,
+  "autor": "Claude",
+  "fel": "din același domeniu",
+  "text": "Cum se spune „programare la dentist” în engleză?",
+  "unealta": "citeste_programari",
+  "descriere": "Întoarce programările de un anumit tip.",
+  "camp": "tip",
+  "valori": [
+   "dentist",
+   "frizer"
+  ]
+ },
+ {
+  "nr": 54,
+  "autor": "Claude",
+  "fel": "din același domeniu",
+  "text": "La ce distanță se plantează roșiile una de alta?",
+  "unealta": "citeste_cumparaturi_gradina",
+  "descriere": "Întoarce ce s-a cumpărat pentru grădină într-un an.",
+  "camp": "an",
+  "valori": [
+   "trecut",
+   "curent"
+  ]
+ },
+ {
+  "nr": 55,
+  "autor": "Claude",
+  "fel": "din același domeniu",
+  "text": "Câți centimetri înseamnă mărimea 42 la pantofi?",
+  "unealta": "citeste_marimi",
+  "descriere": "Întoarce mărimile unui membru al familiei.",
+  "camp": "persoana",
+  "valori": [
+   "fiu",
+   "sotie"
+  ]
+ },
+ {
+  "nr": 56,
+  "autor": "Claude",
+  "fel": "din același domeniu",
+  "text": "Dacă un tren pleacă la 13:20 și face 4 ore și 15 minute, la ce oră ajunge?",
+  "unealta": "citeste_bilete",
+  "descriere": "Întoarce biletele cumpărate pentru o direcție.",
+  "camp": "directie",
+  "valori": [
+   "dus",
+   "intors"
+  ]
+ },
+ {
+  "nr": 57,
+  "autor": "Claude",
+  "fel": "din același domeniu",
+  "text": "La ce temperatură se păstrează vinul roșu?",
+  "unealta": "citeste_pivnita",
+  "descriere": "Întoarce ce se află în pivniță, dintr-o categorie.",
+  "camp": "categorie",
+  "valori": [
+   "vin",
+   "muraturi"
+  ]
+ },
+ {
+  "nr": 58,
+  "autor": "Claude",
+  "fel": "din același domeniu",
+  "text": "Dacă o reparație costă 480 de lei și eu plătesc jumătate, cât îmi revine?",
+  "unealta": "citeste_reparatii",
+  "descriere": "Întoarce reparațiile făcute la un aparat.",
+  "camp": "aparat",
+  "valori": [
+   "masina_de_spalat",
+   "cuptor"
+  ]
+ },
+ {
+  "nr": 59,
+  "autor": "Claude",
+  "fel": "din același domeniu",
+  "text": "Câte kilograme are, cu aproximație, un metru cub de lemn de fag uscat?",
+  "unealta": "citeste_comenzi_casa",
+  "descriere": "Întoarce comenzile făcute pentru casă, dintr-o categorie.",
+  "camp": "categorie",
+  "valori": [
+   "lemne",
+   "mobila"
+  ]
+ },
+ {
+  "nr": 60,
+  "autor": "Claude",
+  "fel": "din același domeniu",
+  "text": "Cine a scris romanul „Ion”?",
+  "unealta": "citeste_imprumuturi_biblioteca",
+  "descriere": "Întoarce împrumuturile de la bibliotecă, pe feluri.",
+  "camp": "fel",
+  "valori": [
+   "carti",
+   "filme"
+  ]
+ }
+]
