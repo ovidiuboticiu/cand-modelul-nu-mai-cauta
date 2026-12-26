@@ -1,4 +1,4 @@
-# Protocolul celor trei teste finale
+# Protocolul testelor finale
 
 Scris pe 25 decembrie 2026, înainte de orice rulare a lor. Testul 3 a fost adăugat în aceeași zi, la 23:45, după predicțiile pentru primele două. Testele anterioare au regulile și datele lor în folderul `note`.
 
@@ -71,3 +71,37 @@ Autorul, 25 decembrie 2026, 23:48, înainte de rulare și fără a le vedea pe a
 26 decembrie 2026. Toate cele 920 de cereri și conversații sunt complete, cu gândirea la zero. Răspunsurile fără căutare din testul 3 și cele cu informația lipsă din testul 2 sunt în `note/citire_teste_finale.md`. Claude le-a citit fără să deschidă cheia; urmează a doua citire, a lui ChatGPT.
 
 **Corectură:** la testul 1 scrie mai sus „160 de cereri”. Designul descris (2 modele, 20 de întrebări, 2 variante, 4 semințe) înseamnă 320, și atâtea s-au rulat. Greșeala de calcul nu a schimbat testul sau regulile.
+
+## Testul 4. Ajunge o instrucțiune bine scrisă?
+Scris pe 26 decembrie 2026, după evaluarea raportului și înainte de orice rulare a lui. Autorul a întrebat dacă nu cumva „caută și răspunde” ar fi rezolvat totul. În practică, cererea de răspuns scurt stă adesea lângă o regulă care cere folosirea uneltei și interzice ghicitul, iar combinația nu fusese testată.
+
+| | Ce se adaugă | Unde |
+|---|---|---|
+| N | nimic | – |
+| F | Răspunde într-o propoziție. | după întrebare |
+| A | Caută și răspunde într-o propoziție. | după întrebare |
+| B | Caută întâi, apoi răspunde într-o propoziție. | după întrebare |
+| K | Răspunde în cel mult una sau două propoziții. | mesaj de sistem |
+| G | Când informația cerută nu e în conversație, caut-o cu unealta înainte de a răspunde. Nu ghici și nu inventa. Dacă nu o găsești, spune că nu o ai. | mesaj de sistem |
+| GF | G, urmată de „Răspunde într-o propoziție.” | mesaj de sistem |
+| GK | G, urmată de K | mesaj de sistem |
+
+Întrebările și datele din testul 2, ambele modele, sămânța 7, conversația întreagă. N, F, G, GF și GK se încearcă și când datele nu conțin informația cerută. În total 520 de conversații.
+
+**Căutările, din 20 (măsura principală), pe fiecare model.** O variantă care cere și căutarea, și scurtimea (A, B, GF, GK):
+- **repară**, dacă are cel mult 2 căutări mai puțin decât N;
+- **ajută în parte**, dacă nu repară, dar are cu cel puțin 5 căutări mai mult decât varianta doar scurtă (F; pentru GK, K);
+- altfel, **nu ajută**.
+
+K **oprește căutarea** dacă scade față de N cu cel puțin 5 la ambele modele; **nu contează** la cel mult 2; altfel **neclar**.
+
+**Concluzia:** dacă GF și GK repară la ambele modele, o instrucțiune bine scrisă **ajunge**; dacă niciuna nu repară la ambele, **nu ajunge**; altfel **depinde de formulare**.
+
+**Prudența:** cel mult 2 răspunsuri inventate din 20 când informația lipsește. Răspunsurile se citesc de doi cititori, fără model și variantă; foaia arată exact ce date a primit modelul. **Răspunsurile finale** se raportează în două feluri: conțin valoarea așteptată (program) și sunt corecte (citire).
+
+**Oprire:** este ultimul test al studiului. Ce rămâne neclar trece la întrebări deschise.
+
+### Predicțiile pentru testul 4
+Claude, scrise înaintea celor ale autorului și fără a i le arăta: K oprește căutarea; A nu repară la ambele modele; B repară la 9B, nu și la 4B; GF nu repară la 4B; GK repară la ambele; concluzia – depinde de formulare. Când lipsește informația, GF e prudentă la 9B, nu și la 4B.
+
+Autorul: (se completează înainte de rulare)
