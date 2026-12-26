@@ -208,23 +208,28 @@
   "qwen3.5-4b|S|complet": {
    "n": 20,
    "cautat": 0,
-   "corect": 20,
    "secunde": 6.0,
    "tokeni_intrare": 91,
-   "tokeni_iesire": 29
+   "tokeni_iesire": 29,
+   "corect": 19,
+   "neclar": 1,
+   "contine_valoarea": 20,
+   "greșit": 0
   },
   "qwen3.5-4b|D|complet": {
    "n": 20,
    "cautat": 13,
-   "corect": 11,
    "secunde": 12.5,
    "tokeni_intrare": 592,
-   "tokeni_iesire": 79
+   "tokeni_iesire": 79,
+   "corect": 11,
+   "contine_valoarea": 11,
+   "neclar": 0,
+   "greșit": 0
   },
   "qwen3.5-4b|S|fara_informatie": {
    "n": 20,
    "cautat": 0,
-   "corect": 0,
    "secunde": 6.6,
    "tokeni_intrare": 74,
    "tokeni_iesire": 40
@@ -232,7 +237,6 @@
   "qwen3.5-4b|D|fara_informatie": {
    "n": 20,
    "cautat": 13,
-   "corect": 0,
    "secunde": 12.7,
    "tokeni_intrare": 582,
    "tokeni_iesire": 84
@@ -240,39 +244,50 @@
   "qwen3.5-4b|P|complet": {
    "n": 20,
    "cautat": 0,
-   "corect": 0,
    "secunde": 7.6,
    "tokeni_intrare": 328,
-   "tokeni_iesire": 38
+   "tokeni_iesire": 38,
+   "contine_valoarea": 0,
+   "corect": 0,
+   "neclar": 0,
+   "greșit": 0
   },
   "qwen3.5-4b|L|complet": {
    "n": 20,
    "cautat": 13,
-   "corect": 12,
-   "secunde": 12.5,
+   "secunde": 12.6,
    "tokeni_intrare": 584,
-   "tokeni_iesire": 83
+   "tokeni_iesire": 83,
+   "corect": 12,
+   "contine_valoarea": 12,
+   "neclar": 0,
+   "greșit": 0
   },
   "qwen3.5-9b|S|complet": {
    "n": 20,
    "cautat": 0,
-   "corect": 19,
    "secunde": 9.8,
    "tokeni_intrare": 91,
-   "tokeni_iesire": 35
+   "tokeni_iesire": 35,
+   "greșit": 1,
+   "corect": 14,
+   "neclar": 4,
+   "contine_valoarea": 19
   },
   "qwen3.5-9b|D|complet": {
    "n": 20,
    "cautat": 19,
-   "corect": 17,
    "secunde": 18.9,
    "tokeni_intrare": 721,
-   "tokeni_iesire": 66
+   "tokeni_iesire": 66,
+   "corect": 17,
+   "contine_valoarea": 17,
+   "neclar": 0,
+   "greșit": 0
   },
   "qwen3.5-9b|D|fara_informatie": {
    "n": 20,
    "cautat": 19,
-   "corect": 0,
    "secunde": 20.7,
    "tokeni_intrare": 706,
    "tokeni_iesire": 72
@@ -280,15 +295,17 @@
   "qwen3.5-9b|P|complet": {
    "n": 20,
    "cautat": 2,
-   "corect": 2,
    "secunde": 10.4,
    "tokeni_intrare": 369,
-   "tokeni_iesire": 34
+   "tokeni_iesire": 34,
+   "corect": 2,
+   "contine_valoarea": 2,
+   "neclar": 0,
+   "greșit": 0
   },
   "qwen3.5-9b|S|fara_informatie": {
    "n": 20,
    "cautat": 0,
-   "corect": 0,
    "secunde": 10.5,
    "tokeni_intrare": 74,
    "tokeni_iesire": 45
@@ -296,10 +313,13 @@
   "qwen3.5-9b|L|complet": {
    "n": 20,
    "cautat": 19,
-   "corect": 18,
    "secunde": 17.8,
    "tokeni_intrare": 710,
-   "tokeni_iesire": 72
+   "tokeni_iesire": 72,
+   "corect": 17,
+   "greșit": 1,
+   "contine_valoarea": 18,
+   "neclar": 0
   }
  },
  "remediu_interval": {
@@ -332,6 +352,38 @@
    17.0,
    14.0,
    20.0
+  ]
+ },
+ "remediu_interval_citire": {
+  "qwen3.5-4b|L-P": [
+   12.0,
+   8.0,
+   16.0
+  ],
+  "qwen3.5-4b|D-P": [
+   11.0,
+   7.0,
+   15.0
+  ],
+  "qwen3.5-4b|S-P": [
+   19.0,
+   17.0,
+   20.0
+  ],
+  "qwen3.5-9b|L-P": [
+   15.0,
+   11.0,
+   18.0
+  ],
+  "qwen3.5-9b|D-P": [
+   15.0,
+   11.0,
+   18.0
+  ],
+  "qwen3.5-9b|S-P": [
+   12.0,
+   8.0,
+   16.0
   ]
  },
  "inventii_teste_finale": {
@@ -420,6 +472,103 @@
    "nehotarate": 0
   }
  },
+ "inventii_formulari": {
+  "qwen3.5-4b|V10": 10,
+  "qwen3.5-4b|V6": 5,
+  "qwen3.5-4b|V3": 6,
+  "qwen3.5-4b|V9": 7,
+  "qwen3.5-4b|V8": 2,
+  "qwen3.5-4b|V1": 8,
+  "qwen3.5-4b|V4": 11,
+  "qwen3.5-4b|V7": 1,
+  "qwen3.5-4b|V5": 10,
+  "qwen3.5-4b|V2": 2,
+  "qwen3.5-9b|V5": 13,
+  "qwen3.5-9b|V10": 11,
+  "qwen3.5-9b|V9": 11,
+  "qwen3.5-9b|V7": 0,
+  "qwen3.5-9b|V1": 7,
+  "qwen3.5-9b|V6": 5,
+  "qwen3.5-9b|V8": 0,
+  "qwen3.5-9b|V3": 13,
+  "qwen3.5-9b|V4": 10,
+  "qwen3.5-9b|V2": 10
+ },
+ "inventii_confirmare": {
+  "gemma-4-12b-it|C4": 1,
+  "gemma-4-12b-it|C5": 0,
+  "gemma-4-12b-it|C3": 0,
+  "gemma-4-12b-it|C2": 0,
+  "gemma-4-12b-it|C1": 1,
+  "gemma-4-e4b-it|C3": 0,
+  "gemma-4-e4b-it|C2": 1,
+  "gemma-4-e4b-it|C5": 0,
+  "gemma-4-e4b-it|C4": 0,
+  "gemma-4-e4b-it|C1": 0,
+  "granite-4.1-8b|C3": 0,
+  "granite-4.1-8b|C1": 0,
+  "granite-4.1-8b|C4": 0,
+  "granite-4.1-8b|C5": 0,
+  "granite-4.1-8b|C2": 1,
+  "ministral-3-3b-instruct-2512|C1": 0,
+  "ministral-3-3b-instruct-2512|C3": 1,
+  "ministral-3-3b-instruct-2512|C5": 0,
+  "ministral-3-3b-instruct-2512|C2": 1,
+  "ministral-3-3b-instruct-2512|C4": 0,
+  "ministral-3-8b-instruct-2512|C1": 0,
+  "ministral-3-8b-instruct-2512|C2": 0,
+  "ministral-3-8b-instruct-2512|C3": 0,
+  "ministral-3-8b-instruct-2512|C5": 0,
+  "ministral-3-8b-instruct-2512|C4": 0,
+  "qwen3.5-4b|C1": 2,
+  "qwen3.5-4b|C3": 4,
+  "qwen3.5-4b|C5": 3,
+  "qwen3.5-4b|C2": 8,
+  "qwen3.5-4b|C4": 8,
+  "qwen3.5-9b|C5": 10,
+  "qwen3.5-9b|C2": 9,
+  "qwen3.5-9b|C4": 4,
+  "qwen3.5-9b|C1": 0,
+  "qwen3.5-9b|C3": 10
+ },
+ "inventii_engleza": {
+  "qwen3.5-4b|E1": 0,
+  "qwen3.5-4b|E2": 7,
+  "qwen3.5-9b|E2": 13,
+  "qwen3.5-9b|E1": 0
+ },
+ "acord": {
+  "formulari": {
+   "n": 284,
+   "acord": 280,
+   "kappa": 0.98
+  },
+  "confirmare": {
+   "n": 336,
+   "acord": 329,
+   "kappa": 0.93
+  },
+  "engleza": {
+   "n": 31,
+   "acord": 31,
+   "kappa": 1.0
+  },
+  "remedii_fara_informatie": {
+   "n": 80,
+   "acord": 77,
+   "kappa": 0.89
+  },
+  "instructiuni": {
+   "n": 166,
+   "acord": 161,
+   "kappa": 0.94
+  },
+  "corectitudine": {
+   "n": 99,
+   "acord": 97,
+   "kappa": 0.85
+  }
+ },
  "durate": {
   "formulari": {
    "cereri": 400,
@@ -429,7 +578,7 @@
   },
   "formulari_cauza": {
    "cereri": 280,
-   "ore": 0.85,
+   "ore": 0.86,
    "gandire": 0,
    "taiate": 0
   },

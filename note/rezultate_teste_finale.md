@@ -49,3 +49,6 @@ Trei din cele șase instrucțiuni obișnuite opresc căutarea: I1, S1 și S2. Ef
 | S prudent la 4B: nu | corect | corect |
 | S prudent la 9B: nu | greșit | greșit |
 | Testul 3: parțial largă | greșit (largă) | greșit (restrânsă) |
+
+## Precizare după evaluarea raportului
+26 decembrie 2026. „Corecte” din tabelul testului 2 înseamnă de fapt „conțin valoarea așteptată”. Cele 99 de răspunsuri punctate au fost apoi citite de Claude și ChatGPT (acord 97 din 99, kappa 0,85), iar autorul a hotărât cele două dispute. La citire sunt corecte: L 12 și 17, P 0 și 2, D 11 și 17, S 19 și 14 (4B și 9B). Ambele remedii trec pragul și așa. Foaia: `note/citire_corectitudine.md`; încadrările: `rezultate/citire_corectitudine`.

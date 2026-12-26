@@ -8,7 +8,7 @@ authors:
     affiliation: "Cercetător independent, România"
 version: "1.0"
 repository-code: "https://github.com/ovidiuboticiu/cand-modelul-nu-mai-cauta"
-abstract: "An ordinary request for a short answer nearly stops tool calling in Qwen3.5 4B and 9B and increases made-up answers. Seven tests, 2,380 requests, on a CPU-only laptop, mainly in Romanian. Independent research assisted by AI; without human peer review."
+abstract: "The request to answer in one sentence nearly stops tool calling in Qwen3.5 4B and 9B and increases answers with made-up data, in simple questions with a single tool. Seven tests, 2,380 cases, on a CPU-only laptop, mainly in Romanian. Independent research assisted by AI; without human peer review."
 keywords:
   - tool calling
   - local language models
