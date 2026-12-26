@@ -66,3 +66,6 @@ Scrise înaintea celor ale autorului și fără a i le arăta: rezultatul e stab
 Claude, scrise înaintea celor ale autorului și fără a i le arăta: I1 oprește căutarea; I2, I3, I4, S1 și S2 – neclar; problema – restrânsă.
 
 Autorul, 25 decembrie 2026, 23:48, înainte de rulare și fără a le vedea pe ale lui Claude: toate cele șase instrucțiuni opresc căutarea, deci problema e largă.
+
+## Starea după rulare
+26 decembrie 2026. Toate cele 760 de cereri și conversații sunt complete, cu gândirea la zero. Răspunsurile fără căutare din testul 3 și cele cu informația lipsă din testul 2 sunt în `note/citire_teste_finale.md`. Claude le-a citit fără să deschidă cheia; urmează a doua citire, a lui ChatGPT.
