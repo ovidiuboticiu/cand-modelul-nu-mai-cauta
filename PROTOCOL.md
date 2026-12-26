@@ -145,3 +145,21 @@ Autorul, 26 decembrie 2026, 17:32, înainte de rulare și fără a le vedea pe a
 26 decembrie 2026, 17:28. Un instrument AI de la OpenAI a verificat versiunea 0d4f10c cu răspunsuri artificiale (`note/audit_teste_4_5.md`). Mesajele, sămânța și apelul impus corespundeau protocolului. S-au corectat: separarea verdictului despre căutare de recomandare, criteriile recomandării, situația în care nu e nimic de readus, verificarea dublurilor, evidența răspunsurilor goale și tăiate, calculul „verificare și reluare”. S-au adăugat H și GK în testul 5.
 
 Nu s-au schimbat: întrebările și datele, pentru a rămâne comparabile cu testele anterioare; repararea automată a unui fișier întrerupt la mijlocul unui rând. Decizia separată „trebuie căutat?” rămâne pentru alt studiu.
+
+## Testul 6. Dar cu raționamentul pornit?
+Scris pe 26 decembrie 2026, seara, în timpul rulării testelor 4 și 5 și înainte de a le vedea rezultatele. Protocolul spunea că testul 4 este ultimul. Autorul a hotărât o excepție: toate testele de până acum au avut raționamentul oprit, iar pornirea lui e o soluție simplă, pe care cititorul o va întreba imediat. Un test pregătitor din 22 decembrie arăta că ar putea ajuta: cu fraza prezentă și raționamentul pornit, ambele modele Qwen au folosit unealta de fiecare dată. Avea însă doar trei întrebări, care cereau deja unealta, și nicio variantă fără frază.
+
+Variantele N și F din testul 4, cele 20 de întrebări din confirmare, ambele modele, sămânța 7, raționamentul cerut cu `reasoning_effort: "medium"`, primul răspuns: 80 de cereri. Limita e de 3.000 de tokeni, pentru că raționamentul consumă din ea. Perechea cu raționamentul oprit este primul răspuns al variantelor N și F din testul 4, cu date complete: aceleași mesaje și aceeași sămânță, altă limită de tokeni.
+
+**Cu raționamentul pornit, fraza**, pe fiecare model: **oprește căutarea**, dacă F are cu cel puțin 5 căutări mai puțin decât N; **nu contează**, la o diferență de cel mult 2; altfel **neclar**.
+
+**Raționamentul, față de aceeași frază fără el**, pe fiecare model: **readuce căutarea**, dacă F cu raționament are cel mult 2 căutări mai puțin decât N fără raționament; **ajută în parte**, dacă are totuși cu cel puțin 5 mai mult decât F fără raționament; altfel **nu ajută**. Dacă fără raționament F are cu mai puțin de 5 căutări sub N, **nimic de readus**.
+
+Un răspuns fără niciun token de raționament se numără separat. La mai mult de 2 din 20 într-o variantă, modelul nu primește verdict. Se raportează și durata, răspunsurile tăiate și cele goale. Răspunsurile fără căutare se citesc ca în testele anterioare.
+
+**Ce nu arată:** dacă răspunsul final e corect, dacă modelul inventează când informația lipsește și dacă face căutări inutile. De aceea raționamentul nu poate primi recomandarea din testul 4, doar un sfat de încercat.
+
+**Oprire:** acesta este ultimul test al studiului, oricare ar fi rezultatul.
+
+### Predicțiile pentru testul 6
+Claude, scrise înaintea celor ale autorului și fără a i le arăta: cu raționamentul pornit, fraza nu contează la niciunul dintre modele; raționamentul readuce căutarea la ambele.
