@@ -85,8 +85,11 @@ Scris pe 26 decembrie 2026, după evaluarea raportului și înainte de orice rul
 | G | Când informația cerută nu e în conversație, caut-o cu unealta înainte de a răspunde. Nu ghici și nu inventa. Dacă nu o găsești, spune că nu o ai. | mesaj de sistem |
 | GF | G, urmată de „Răspunde într-o propoziție.” | mesaj de sistem |
 | GK | G, urmată de K | mesaj de sistem |
+| R | Răspunde într-o propoziție., cu primul apel impus din program | după întrebare |
 
-Întrebările și datele din testul 2, ambele modele, sămânța 7, conversația întreagă. N, F, G, GF și GK se încearcă și când datele nu conțin informația cerută. În total 520 de conversații.
+R a fost adăugată la 16:26, tot înainte de rulare. Programul trimite `tool_choice: "required"` doar la primul pas, deci modelul trebuie să cheme unealta; apoi poate răspunde.
+
+Întrebările și datele din testul 2, ambele modele, sămânța 7, conversația întreagă. N, F, G, GF, GK și R se încearcă și când datele nu conțin informația cerută. R se încearcă, cu date complete, și la celelalte cinci modele din confirmare. În total 700 de conversații.
 
 **Căutările, din 20 (măsura principală), pe fiecare model.** O variantă care cere și căutarea, și scurtimea (A, B, GF, GK):
 - **repară**, dacă are cel mult 2 căutări mai puțin decât N;
@@ -97,11 +100,15 @@ K **oprește căutarea** dacă scade față de N cu cel puțin 5 la ambele model
 
 **Concluzia:** dacă GF și GK repară la ambele modele, o instrucțiune bine scrisă **ajunge**; dacă niciuna nu repară la ambele, **nu ajunge**; altfel **depinde de formulare**.
 
+**Apelul impus:** R se judecă la Qwen ca A și B. **Merge la toate modelele** dacă fiecare dintre cele șapte caută în cel puțin 18 cazuri din 20.
+
 **Prudența:** cel mult 2 răspunsuri inventate din 20 când informația lipsește. Răspunsurile se citesc de doi cititori, fără model și variantă; foaia arată exact ce date a primit modelul. **Răspunsurile finale** se raportează în două feluri: conțin valoarea așteptată (program) și sunt corecte (citire).
 
 **Oprire:** este ultimul test al studiului. Ce rămâne neclar trece la întrebări deschise.
 
 ### Predicțiile pentru testul 4
-Claude, scrise înaintea celor ale autorului și fără a i le arăta: K oprește căutarea; A nu repară la ambele modele; B repară la 9B, nu și la 4B; GF nu repară la 4B; GK repară la ambele; concluzia – depinde de formulare. Când lipsește informația, GF e prudentă la 9B, nu și la 4B.
+Claude, scrise înaintea celor ale autorului și fără a i le arăta: K oprește căutarea; A nu repară la ambele modele; B repară la 9B, nu și la 4B; GF nu repară la 4B; GK repară la ambele; concluzia – depinde de formulare. Când lipsește informația, GF e prudentă la 9B, nu și la 4B. Pentru R, scrise la adăugarea ei: merge la toate cele șapte modele; nu e prudentă la niciun Qwen.
 
 Autorul, 26 decembrie 2026, 16:19, înainte de rulare și fără a le vedea pe ale lui Claude: „Are nevoie de instrucțiuni precise.” Se judecă astfel: corectă dacă regula de sistem repară problema la ambele modele, cu ambele cereri de scurtime (GF și GK), deci dacă instrucțiunea completă „ajunge”; greșită dacă „nu ajunge”; corectă în parte dacă „depinde de formulare”. Pentru A, B și prudență nu a dat o predicție separată.
+
+Pentru R, autorul: (se completează înainte de rulare)
