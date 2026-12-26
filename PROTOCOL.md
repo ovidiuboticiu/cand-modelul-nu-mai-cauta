@@ -163,3 +163,5 @@ Un răspuns fără niciun token de raționament se numără separat. La mai mult
 
 ### Predicțiile pentru testul 6
 Claude, scrise înaintea celor ale autorului și fără a i le arăta: cu raționamentul pornit, fraza nu contează la niciunul dintre modele; raționamentul readuce căutarea la ambele.
+
+Autorul, 26 decembrie 2026, 20:00, înainte de rulare și fără a le vedea pe ale lui Claude: cu raționamentul pornit, fraza mai oprește căutarea la 4B – da; la 9B – nu. Prima e corectă dacă verdictul este „oprește căutarea”, a doua dacă este „nu contează”; „neclar” nu confirmă niciuna.
