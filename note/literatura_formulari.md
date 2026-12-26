@@ -28,6 +28,8 @@ Separarea celor două comportamente nu e o noutate. [Gurram 2026](https://doi.or
 
 [Soni 2026](https://doi.org/10.48550/arXiv.2607.04686) (atelier ICML 2026) numără separat uneltele sărite: Qwen3.5 9B le sare în 26,5% din sarcinile care le cer. Formularea a fost aceeași peste tot, iar ce scrie modelul când sare unealta nu e numărat ca invenție.
 
+Un model poate greși și după ce a căutat. [Malkani 2026](https://doi.org/10.48550/arXiv.2612.26750) (preprint, un singur autor) a schimbat doar ce întoarce unealta de căutare, la 150 de întrebări și opt configurații, între care Qwen3.5 4B și 9B locale. Când dovada lipsea, dar unealta întorcea texte care păreau normale, 4B a răspuns totuși în 30,0% din cazuri, iar 9B în 36,0%; la o eroare vizibilă, în 0,7% și 4,7%. Cu raționamentul pornit, 9B găzduit în cloud a scăzut de la 52,0% la 12,7%. Verificarea automată că răspunsul apare în textele primite a lăsat să treacă 42,0% dintre aceste cazuri. Instrucțiunea lui cerea mereu și căutarea, și doar răspunsul, fără altceva; nu a încercat-o fără cererea de scurtime și nu spune de câte ori modelele au sărit unealta în total. De aceea susține testul nostru cu informația lipsă, dar nu răspunde la întrebarea despre concizie.
+
 Efectul poate merge și invers: la [Paturi și colab. 2026](https://doi.org/10.48550/arXiv.2609.14157) (preprint), simpla prezență a unei unelte inutile face modelele să refuze întrebări la care știau răspunsul.
 
 ## Ce rămâne al nostru
