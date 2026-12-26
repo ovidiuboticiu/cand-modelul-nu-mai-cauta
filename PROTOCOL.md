@@ -123,7 +123,7 @@ Claude, scrise înaintea celor ale autorului și fără a i le arăta: K opreșt
 
 Autorul, 26 decembrie 2026, 16:19, înainte de rulare și fără a le vedea pe ale lui Claude: „Are nevoie de instrucțiuni precise.” Se judecă astfel: corectă dacă regula de sistem repară problema la ambele modele, cu ambele cereri de scurtime (GF și GK), deci dacă instrucțiunea completă „ajunge” pentru căutare; greșită dacă „nu ajunge”; corectă în parte dacă „depinde de formulare”. Pentru A, B și prudență nu a dat o predicție separată.
 
-Pentru R, autorul: (se completează înainte de rulare)
+Autorul, 26 decembrie 2026, 17:32, înainte de rulare și fără a le vedea pe ale lui Claude: R merge la toate cele șapte modele – da; cu R și informația lipsă, 4B și 9B inventează cel mult 2 din 20 – da la ambele; H readuce căutarea la ambele modele – da.
 
 ## Testul 5. Caută modelul și când nu trebuie?
 Scris pe 26 decembrie 2026, înainte de rularea testelor 4 și 5. Remediile din testul 4 împing modelul spre unealtă. Un model care ar căuta la orice mesaj ar părea reparat, deși face căutări inutile.
@@ -139,7 +139,7 @@ Variantele N, F, G, GF, GK și H din testul 4, ambele modele, sămânța 7, prim
 ### Predicțiile pentru testul 5
 Claude, scrise înaintea celor ale autorului și fără a i le arăta: N și F selective la ambele modele; G selectivă la 9B, neclară la 4B; GF selectivă la ambele. Pentru GK și H, scrise la adăugarea lor: selective la ambele.
 
-Autorul: (se completează înainte de rulare)
+Autorul, 26 decembrie 2026, 17:32, înainte de rulare și fără a le vedea pe ale lui Claude: cu H, ambele modele sunt selective – da. Pentru celelalte variante nu a dat o predicție.
 
 ## Auditul testelor 4 și 5, înainte de rulare
 26 decembrie 2026, 17:28. Un instrument AI de la OpenAI a verificat versiunea 0d4f10c cu răspunsuri artificiale (`note/audit_teste_4_5.md`). Mesajele, sămânța și apelul impus corespundeau protocolului. S-au corectat: separarea verdictului despre căutare de recomandare, criteriile recomandării, situația în care nu e nimic de readus, verificarea dublurilor, evidența răspunsurilor goale și tăiate, calculul „verificare și reluare”. S-au adăugat H și GK în testul 5.
