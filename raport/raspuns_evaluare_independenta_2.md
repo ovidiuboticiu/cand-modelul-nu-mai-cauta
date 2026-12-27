@@ -18,7 +18,7 @@ Corecturile s-au făcut o singură dată. Nu s-a rulat niciun model și nu s-a s
 | 4.1 Limite omise în Rezumat și Abstract | importantă | Confirmată. | Acceptată, cu texte mai scurte decât cele propuse, ca fiecare să încapă pe o pagină. |
 | 4.2 Potrivirea dintre secțiuni | importantă și minoră | Confirmate, inclusiv exemplul cu trotineta, valabil doar la 9B. | Acceptate. |
 | 5 Sfaturile și concluzia | importantă | Confirmată. | Acceptată pe fond, cu formulări proprii. Exemplul propus, cu suma asigurată, a fost înlocuit cu unul măsurat (a046). |
-| 6 Analiza greșelilor rămase | importantă | Confirmată: 11 din 24 după apel; b144 este un refuz. | Nota a fost corectată. Includerea în raport o hotărăște autorul. |
+| 6 Analiza greșelilor rămase | importantă | Confirmată: 11 din 24 după apel; b144 este un refuz. | Nota a fost corectată. Autorul a hotărât includerea ei pe scurt în raport, în 6.9. |
 | 7 Literatura | importantă și minoră | [5] și [15] reverificate în sursă. | Acceptate: [5], [7], [8], [9], [13]–[17]. |
 | 8 README și metadatele | importantă | Confirmată: `repetare.py` nu cunoaște `--raport` și ar porni rularea. | Acceptate. |
 | 9 Limba și forma | minoră | – | Acceptate în mare parte. Exemplele din teste și replicile modelelor rămân neschimbate. |

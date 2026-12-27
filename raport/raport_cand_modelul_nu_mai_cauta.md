@@ -474,6 +474,8 @@ Rezultatul are totuși o urmare practică: nu e de ajuns ca programul să ceară
 
 **Verificare și reluare.** Dacă programul ar observa că modelul nu a căutat și ar relua cu apelul cerut, rezultatele calculate din aceleași conversații ar fi 9 și 16 răspunsuri corecte, cu 12 și 9 inventate când informația lipsește. Aici, metoda nu ar fi rezolvat problema.
 
+**Ce greșeli rămân.** Într-o analiză exploratorie a acestei variante, din 180 de conversații au rămas 64 fără răspuns corect sau cu date inventate. O verificare simplă (s-a chemat unealta? există un răspuns? apar numerele din el în date?) ar fi semnalat 51, dar în 40 dintre ele lipsea chiar apelul. Dintre cele 24 de greșeli apărute după căutare, ar fi semnalat numai 11. Celelalte foloseau de obicei o valoare adevărată, dar pentru altceva, de exemplu nota veche în locul celei noi. Verificarea nu a fost încercată pe alte întrebări. Lista cazurilor este în `note/analiza_erori_ramase.md`.
+
 \Needspace{16\baselineskip}
 
 ### 6.10 Cu raționamentul pornit
