@@ -46,7 +46,7 @@ Among the wordings tested with reasoning off, none that also asked for brevity r
 
 ## 1. Introducere
 
-Un model de limbaj nu știe câte cutii de parchet a comandat cineva sau când îi expiră asigurarea. Poate afla, dacă programul din jurul lui îi pune la îndemână o unealtă: o funcție care citește comenzile sau polițele. Modelul hotărăște singur dacă o cheamă. Când nu o cheamă, poate să spună că nu are datele, să ceară lămuriri, să amâne sau să inventeze un răspuns.
+Un model de limbaj nu știe câte cutii de parchet a comandat cineva sau când îi expiră asigurarea. Poate afla, dacă programul din jurul lui îi pune la îndemână o unealtă (*tool*): o funcție care citește comenzile sau polițele. Modelul hotărăște singur dacă o cheamă. Când nu o cheamă, poate să spună că nu are datele, să ceară lămuriri, să amâne sau să inventeze un răspuns.
 
 Întrebarea acestui studiu a apărut dintr-un test cu alt scop, în care autorul număra răspunsurile inventate. El căuta formularea care îl face pe modelul mic să folosească mai des unealta și a comparat zece variante ale aceleiași cereri. Diferența cea mai mare nu a venit din felul în care era pomenită unealta, ci dintr-o frază pusă la final numai pentru a face răspunsurile ușor de citit: „Răspunde într-o propoziție.” Cu ea, modelele aproape nu mai căutau.
 
@@ -155,15 +155,15 @@ O instrucțiune a fost preluată din practică: cea implicită din codul public 
 
 | Element | Valoare | Sursa |
 |--------------------|----------------------------------------------------|------------------------|
-| Modelele principale | `qwen3.5-4b`, `qwen3.5-9b`, publicate de lmstudio-community, cuantizare Q4_K_M | citite prin program |
+| Modelele principale | `qwen3.5-4b`, `qwen3.5-9b`, publicate de lmstudio-community, cuantizare (*quantization*) Q4_K_M | citite prin program |
 | Celelalte modele | `ministral-3-3b-instruct-2512`, `ministral-3-8b-instruct-2512`, `granite-4.1-8b`, `gemma-4-e4b-it`, `gemma-4-12b-it`, aceeași sursă și cuantizare | citite prin program |
 | Aplicația | LM Studio 0.4.32 | declarată de autor |
 | Motorul | llama.cpp 2.89.0, varianta pentru procesor (AVX2) | citit prin program |
-| Raționament | oprit în testele 1–9; pornit în testul 10 (`reasoning_effort: "medium"`) | fixat în program, verificat în răspunsuri |
-| Eșantionare | temperatură 0,7; top_p 0,8; restul, la valorile implicite | fixate în program |
-| Sămânța | 1 la testele 1–4 și 6; 2–5 la testul 5; 6 la testul 7; 7 la testele 8–10 | fixată în program |
-| Limita de răspuns | 600 de tokeni; 3.000 la testul 10, pentru că raționamentul consumă din ea | fixată în program |
-| Context încărcat | 8.192 de tokeni la Qwen3.5 9B, la începutul testelor 1, 2, 6 și 7; în rest, neconsemnat | citit prin program |
+| Raționament (*reasoning*) | oprit în testele 1–9; pornit în testul 10 (`reasoning_effort: "medium"`) | fixat în program, verificat în răspunsuri |
+| Eșantionare (*sampling*) | temperatură 0,7; top_p 0,8; restul, la valorile implicite | fixate în program |
+| Sămânța (*seed*) | numărul de la care pornește partea de întâmplare a generării: 1 la testele 1–4 și 6; 2–5 la testul 5; 6 la testul 7; 7 la testele 8–10 | fixată în program |
+| Limita de răspuns (*max tokens*) | 600 de tokeni; 3.000 la testul 10, pentru că raționamentul consumă din ea | fixată în program |
+| Context încărcat (*context length*) | 8.192 de tokeni la Qwen3.5 9B, la începutul testelor 1, 2, 6 și 7; în rest, neconsemnat | citit prin program |
 | Calculatorul | laptop cu procesor Ryzen 7 și 32 GB de memorie, fără placă video dedicată; Windows 11; Python 3.14.6 | declarat de autor; sistemul și Python, citite prin program |
 
 ### 4.7 Regulile de decizie
@@ -740,7 +740,7 @@ Câte căutări din cinci generări (confirmarea și repetarea), fără frază �
 | Mediul | LM Studio 0.4.32, llama.cpp 2.89.0 pe procesor, Windows 11, Python 3.14.6 |
 | Eșantionare | temperatură 0,7; top_p 0,8; cel mult 600 de tokeni; raționament oprit; la testul 10, pornit, cu 3.000 de tokeni |
 | Răspunsurile finale | valoarea așteptată, căutată de program, apoi citire |
-| Semințe | 1 (testele 1–4 și 6), 2–5 (testul 5), 6 (testul 7), 7 (testele 8–10) |
+| Semințe (*seeds*) | 1 (testele 1–4 și 6), 2–5 (testul 5), 6 (testul 7), 7 (testele 8–10) |
 | Ordinea cererilor | amestecată, cu o sămânță fixată pentru fiecare model |
 | Măsura principală | numărul de apeluri din 20, numărat de program; la testul 1, răspunsurile inventate, iar la testul 6, răspunsurile finale |
 | Datele inventate | doi cititori, cu modelul și varianta ascunse, cu excepțiile din secțiunea 5.6; disputele, hotărâte de autor |
