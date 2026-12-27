@@ -631,7 +631,7 @@ Toate netestate aici:
 
 ## 9. Transparență, reproducere și rolul instrumentelor AI
 
-**Disponibilitate.** Întrebările, programele, regulile, predicțiile, toate răspunsurile modelelor și încadrările lor sunt în repozitoriul studiului: https://github.com/ovidiuboticiu/cand-modelul-nu-mai-cauta. Codul are licența MIT, iar textele și datele, CC BY 4.0.
+**Disponibilitate.** Întrebările, programele, regulile, predicțiile, toate răspunsurile modelelor și încadrările lor sunt în repozitoriul studiului: https://github.com/ovidiuboticiu/cand-modelul-nu-mai-cauta. Versiunea arhivată pe Zenodo are DOI-ul [10.5281/zenodo.25695114](https://doi.org/10.5281/zenodo.25695114). Codul are licența MIT, iar textele și datele, CC BY 4.0.
 
 **Reproducere.** Fișierul `README.md` descrie separat refacerea cifrelor, care nu cere niciun model, și o rulare nouă, care cere LM Studio și modelele instalate. Pe alt calculator sau cu altă versiune a motorului, textele generate pot diferi. O rulare nouă cere și o nouă citire a răspunsurilor.
 

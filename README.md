@@ -1,5 +1,7 @@
 # Când modelul nu mai caută
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25695114.svg)](https://doi.org/10.5281/zenodo.25695114)
+
 **Summary (English, AI-assisted translation; the Romanian text is authoritative).** *Does the request "Answer in one sentence." make a model skip its tool and make up the answer, and what helps?* Qwen3.5 4B and 9B (LM Studio, CPU only, reasoning off unless stated) received everyday questions in Romanian, each with the tool that could answer it. Decision rules were written before each test. Two of the ten tests were audited by a separate AI tool before running; there was no public preregistration and no human peer review.
 
 - On 20 new questions, the phrase cut tool calls from 13 to 0 (4B) and from 19 to 2 (9B): **stops the search**. Out of 40 requests per condition, answers with made-up data and no tool call rose from 2 to 17. The drop recurred in English and in five additional runs with different seeds; it was not confirmed in five other models.
@@ -94,5 +96,7 @@ python scripts/cu_rationament.py
 Pe alt calculator sau cu altă versiune a motorului, textele pot ieși diferit. Nu au fost salvate amprentele fișierelor de model, șablonul de conversație și valorile implicite ale eșantionării.
 
 **Licențe:** codul, MIT; textele și datele, CC BY 4.0. Detalii în [LICENSES.md](LICENSES.md).
+
+**Citare:** Boticiu, O. (2026). *Când modelul nu mai caută. Cum influențează cererea unui răspuns scurt folosirea uneltei și răspunsurile inventate la Qwen3.5 4B și 9B* (v1.0-raport-final) [Raport tehnic]. Zenodo. https://doi.org/10.5281/zenodo.25695114
 
 Cercetare independentă, asistată de AI: întrebarea, designul, deciziile, rularea și interpretarea aparțin autorului.
