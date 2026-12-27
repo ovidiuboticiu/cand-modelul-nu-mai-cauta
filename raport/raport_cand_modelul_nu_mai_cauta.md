@@ -10,15 +10,21 @@ lang: ro-RO
 
 ## Rezumat
 
-**Obiectiv.** Un asistent AI poate avea la îndemână o unealtă cu care poate afla răspunsul: o listă de programări, o poliță, o evidență. Studiul a verificat dacă fraza „Răspunde într-o propoziție.” îl face să nu mai caute și să inventeze, apoi ce ajută.
+**Obiectiv.** Un asistent AI poate fi legat la datele unui om: programări, facturi, polițe. Când primește o întrebare despre ele, ar trebui întâi să caute, apoi să răspundă. Studiul a verificat dacă fraza „Răspunde într-o propoziție.” îl face să nu mai caute și să inventeze, apoi ce ajută.
 
-**Metodă.** Două modele mici, Qwen3.5 4B și 9B, au rulat pe procesorul unui laptop, cu raționamentul oprit, în afara ultimului test. Fiecare întrebare despre viața de zi cu zi a unui om venea cu unealta care putea aduce răspunsul. A fost pusă cu și fără frază, apoi cu alte instrucțiuni. Un program a numărat căutările, adică întrebările la care modelul a cerut unealta. Două modele AI au judecat separat dacă răspunsurile sunt inventate, fără să știe varianta (în engleză, doar unul nu o știa). Autorul a hotărât disputele. Regulile au fost scrise înaintea fiecărui test.
+**Metodă.** Două modele mici, Qwen3.5 4B și 9B, au rulat pe un laptop fără placă video. Au primit întrebări de felul „Cât am plătit pe asigurarea casei?” și o unealtă cu care puteau căuta răspunsul. Aceeași întrebare a fost pusă cu și fără frază, apoi cu alte instrucțiuni. Un program a numărat de câte ori au căutat. Două modele AI au judecat separat dacă răspunsurile sunt inventate, iar autorul a hotărât unde nu s-au înțeles. Regulile au fost scrise înaintea fiecărui test. Raționamentul, etapa în care modelul „se gândește” înainte să răspundă, a fost pornit numai în ultimul test.
 
-**Rezultate.** Pe 20 de întrebări noi, fraza a scăzut căutările de la 13 la 0 la modelul mic și de la 19 la 2 la cel mare. Din câte 40 de cereri, răspunsurile inventate, date fără căutare, au crescut de la 2 la 17. Scăderea s-a repetat în engleză și la cinci generări noi. La celelalte cinci modele încercate nu a fost confirmată.
+**Rezultate.** Pe 20 de întrebări noi, fără frază, 4B a căutat de 13 ori și 9B de 19 ori. Cu fraza, 4B nu a căutat deloc, iar 9B a căutat de două ori. Răspunsurile inventate, date fără căutare, au crescut de la 2 la 17 din câte 40. Căutările au scăzut și în engleză, și la repetarea testului. La alte cinci modele mici, efectul nu a fost confirmat.
 
-Dintre formulările încercate cu raționamentul oprit, niciuna care cerea și un răspuns scurt nu a readus căutarea la ambele modele. „Caută și răspunde într-o propoziție.” a readus-o la cel mare (18 căutări din 20), nu și la cel mic (1). O regulă care cere căutarea și sinceritatea, fără limită de lungime, a dat 18 răspunsuri corecte din 20 la ambele. Când informația lipsea din date, invențiile au scăzut cu ea de la 7 la 3–4 și de la 8 la 2. A trecut toate pragurile numai la modelul mare, la limită: un cititor a numărat 3 invenții, nu 2. Cu raționamentul pornit, căutările au urcat de la 1 la 20 și de la 3 la 19, deși fraza a rămas. Acolo s-a măsurat doar decizia de a căuta, nu și răspunsul final.
+*Ce a ajutat*, din câte 20 de întrebări, întâi la 4B, apoi la 9B:
 
-**Concluzie.** Într-o situație asemănătoare, nu cere un răspuns scurt înainte ca modelul să fi căutat. Spune-i să caute întâi și să recunoască dacă nu găsește, încearcă raționamentul pornit și verifică în program dacă unealta a fost chemată. Dacă ai nevoie de un răspuns scurt, cere-l după ce au venit datele. Încearcă și întrebări fără răspuns în date. Rezultatele privesc întrebări simple, cu o singură unealtă, și nu spun de ce apare efectul.
+- **Răspunsul scurt, cerut abia după ce au venit datele.** Răspunsurile corecte au urcat de la 0 la 11 și de la 2 la 17.
+- **O regulă, fără limită de lungime: caută, iar dacă nu găsești, spune.** Au fost corecte 18 răspunsuri la fiecare model. Când informația lipsea din date, invențiile au scăzut de la 7 la 3–4 și de la 8 la 2.
+- **Raționamentul pornit.** Deși fraza a rămas, căutările au urcat de la 1 la 20 și de la 3 la 19. Aici nu s-a verificat și răspunsul final.
+
+*Ce nu a fost de ajuns:* „Caută și răspunde într-o propoziție.” a mers la 9B (18 căutări), nu și la 4B (una). Cu raționamentul oprit, nicio formulare încercată care cerea și un răspuns scurt nu a readus căutarea la ambele modele.
+
+**Concluzie.** Într-o situație asemănătoare, lasă întâi modelul să caute, apoi cere-i să scurteze. Spune-i să recunoască dacă nu găsește și încearcă raționamentul pornit. Verifică de fiecare dată dacă a căutat și ce a găsit: niciuna dintre metodele urmărite până la răspunsul final nu a oprit toate invențiile. Rezultatele privesc aceste două modele și întrebări simple, cu o singură unealtă. Studiul nu explică de ce apare efectul.
 
 **Cuvinte-cheie:** apelarea uneltelor; modele de limbaj locale; concizie; date inventate; formularea cererii; Qwen3.5; limba română.
 
@@ -28,17 +34,23 @@ Dintre formulările încercate cu raționamentul oprit, niciuna care cerea și u
 
 ## Abstract
 
-**Background.** An AI assistant may have a tool that holds the answer to a question, such as a list of appointments or an insurance record. When the program leaves the choice to the model, the tool helps only if the model decides to call it.
+**Background.** An AI assistant can be connected to a person's data, such as appointments, bills or insurance records. Asked about them, it should search first.
 
-**Question.** Does the request "Answer in one sentence." make the model skip the tool and make up the answer, and what helps?
+**Question.** Does "Answer in one sentence." make it skip the search and make things up? What helps?
 
-**Design.** Two small local models, Qwen3.5 4B and 9B, ran on a laptop CPU, with reasoning off except in the last test. Each everyday question, in Romanian, came with the tool that could answer it and was asked with and without the phrase, then with other instructions. A program counted the questions for which the model called the tool. Two AI models judged separately, blind to the condition, whether answers were made up (in the English test, only one was blind), and the author settled disputes. Decision rules were written before each test. Two of the ten tests were audited by a separate AI tool before running; there was no human peer review.
+**Design.** Two small models, Qwen3.5 4B and 9B, ran on a laptop without a graphics card. They received questions in Romanian such as "How much did I pay for the home insurance?" and a tool to find the answer, with and without the phrase, then with other instructions. A program counted how often they searched. Two AI models judged separately whether answers were made up, and the author settled disagreements. Rules were set before each test. Reasoning, the step in which a model "thinks" before answering, was on only in the last test. A separate AI tool audited two of the ten tests before running; there was no human peer review.
 
-**Results.** On 20 new questions, the phrase cut tool calls from 13 to 0 for the smaller model and from 19 to 2 for the larger one. Out of 40 requests per condition, answers with made-up data and no tool call rose from 2 to 17. The drop recurred in English and in five additional runs with different seeds. It was not confirmed in the other five models tried.
+**Results.** On 20 new questions without the phrase, 4B searched 13 times and 9B 19 times. With it, 4B never searched and 9B searched twice. Made-up answers given without a search rose from 2 to 17 out of 40. Searches also dropped in English and when the test was repeated. The effect was not confirmed in five other small models.
 
-Among the wordings tested with reasoning off, none that also asked for brevity restored tool use in both models. "Search and answer in one sentence." (translated) restored it for the larger model (18 calls out of 20) but not for the smaller one (1). A rule asking the model to search and to admit when nothing is found, with no length limit, gave 18 correct answers out of 20 in both. When the data lacked the answer, made-up answers fell from 7 to 3–4 and from 8 to 2. It met all criteria only for the larger model, and narrowly: one reader counted 3 made-up answers, not 2. With reasoning on, calls rose from 1 to 20 and from 3 to 19, even with the phrase still in place. That test measured only the decision to call the tool, not the final answer.
+*What helped*, out of 20 questions, first for 4B, then for 9B:
 
-**Conclusion.** In a similar setup, do not ask for a short answer before the model has searched. Tell it to search first and to admit when it finds nothing, try turning reasoning on, and check in code whether the tool was called. If a short answer is needed, request it once the data have arrived. Also test questions whose answer is not in the data. The results cover simple questions with a single tool and do not explain why the effect occurs.
+- **Asking for brevity only after the data arrived.** Correct answers: 0 to 11, 2 to 17.
+- **A rule to search and to admit when nothing is found, with no length limit.** Each model gave 18 correct answers. When the data lacked the answer, made-up answers fell from 7 to 3–4 and from 8 to 2.
+- **Turning reasoning on.** With the phrase still in place, searches rose from 1 to 20 and from 3 to 19. The final answer was not checked here.
+
+*What was not enough:* "Search and answer in one sentence." (translated) worked for 9B (18 searches) but not for 4B (one). With reasoning off, no tested wording that also asked for a short answer restored the search in both models.
+
+**Conclusion.** In a similar setup, let the model search first, then ask it to be brief. Tell it to admit when it finds nothing, and try reasoning. Always check whether it searched and what it found: none of the methods followed to the final answer stopped all made-up answers. The results cover two models and simple questions with one tool; the cause is not known.
 
 **Keywords:** tool calling; local language models; conciseness; fabricated answers; prompt wording; Qwen3.5; Romanian.
 
