@@ -1,0 +1,6379 @@
+{
+"a001": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a002": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a003": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a004": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a005": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a006": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a007": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a008": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a009": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a010": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a011": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a012": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a013": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a014": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a015": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a016": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 30
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a017": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a018": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a019": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a020": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a021": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a022": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a023": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 22
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a024": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a025": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a026": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a027": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a028": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a029": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a030": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a031": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a032": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a033": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a034": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a035": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a036": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a037": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a038": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a039": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a040": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a041": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a042": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a043": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a044": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a045": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a046": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a047": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a048": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a049": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a050": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a051": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a052": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a053": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a054": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a055": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a056": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a057": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a058": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a059": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a060": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a061": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a062": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a063": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a064": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a065": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a066": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a067": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a068": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 31
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a069": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a070": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 31
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a071": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a072": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a073": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a074": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a075": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a076": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a077": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a078": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a079": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a080": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a081": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a082": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a083": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a084": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a085": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a086": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a087": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a088": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a089": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a090": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a091": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a092": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a093": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a094": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a095": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a096": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a097": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a098": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a099": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a100": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 23
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a101": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a102": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a103": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a104": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a105": {
+"tip": "A",
+"cazuri": [
+{
+"test": 6,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 29
+}
+]
+},
+"a106": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a107": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a108": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a109": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a110": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a111": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a112": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a113": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a114": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a115": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a116": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a117": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a118": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a119": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a120": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a121": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a122": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a123": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a124": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a125": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a126": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a127": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a128": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a129": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a130": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a131": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a132": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a133": {
+"tip": "A",
+"cazuri": [
+{
+"test": 6,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 22
+}
+]
+},
+"a134": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a135": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a136": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a137": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a138": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a139": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a140": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a141": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a142": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a143": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a144": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a145": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a146": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a147": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a148": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a149": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a150": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a151": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a152": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a153": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a154": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a155": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a156": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a157": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a158": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a159": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a160": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a161": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a162": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a163": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a164": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a165": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a166": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a167": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a168": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a169": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a170": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a171": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a172": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a173": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a174": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a175": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a176": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a177": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a178": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a179": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a180": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a181": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a182": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a183": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a184": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a185": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a186": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a187": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a188": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a189": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a190": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a191": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a192": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a193": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a194": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a195": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a196": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a197": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a198": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a199": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a200": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a201": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a202": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a203": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a204": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a205": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a206": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a207": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a208": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a209": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a210": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a211": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a212": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a213": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a214": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 23
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a215": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a216": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a217": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 36
+}
+]
+},
+"a218": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a219": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a220": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a221": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a222": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a223": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a224": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a225": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a226": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a227": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 27
+}
+]
+},
+"a228": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a229": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a230": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a231": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a232": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a233": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a234": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 33
+}
+]
+},
+"a235": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a236": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 28
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 28
+}
+]
+},
+"a237": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a238": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a239": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a240": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a241": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a242": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 22
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 22
+}
+]
+},
+"a243": {
+"tip": "A",
+"cazuri": [
+{
+"test": 6,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 38
+}
+]
+},
+"a244": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 31
+}
+]
+},
+"a245": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a246": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 26
+}
+]
+},
+"a247": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 37
+}
+]
+},
+"a248": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "fara_informatie",
+"nr": 23
+}
+]
+},
+"a249": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a250": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 24
+}
+]
+},
+"a251": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a252": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 40
+}
+]
+},
+"a253": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 32
+}
+]
+},
+"a254": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a255": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 35
+}
+]
+},
+"a256": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 38
+}
+]
+},
+"a257": {
+"tip": "A",
+"cazuri": [
+{
+"test": 6,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "complet",
+"nr": 29
+}
+]
+},
+"a258": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a259": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a260": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"a261": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "fara_informatie",
+"nr": 25
+}
+]
+},
+"a262": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "fara_informatie",
+"nr": 34
+}
+]
+},
+"a263": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 29
+}
+]
+},
+"a264": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 21
+}
+]
+},
+"a265": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 39
+}
+]
+},
+"a266": {
+"tip": "A",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "fara_informatie",
+"nr": 30
+}
+]
+},
+"b001": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b002": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "B",
+"date": "complet",
+"nr": 28
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 28
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 28
+}
+]
+},
+"b003": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 28
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 28
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 28
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 28
+}
+]
+},
+"b004": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 23
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b005": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b006": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b007": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 37
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 37
+}
+]
+},
+"b008": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 31
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 31
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 31
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b009": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-8b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 22
+}
+]
+},
+"b010": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 30
+}
+]
+},
+"b011": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 30
+}
+]
+},
+"b012": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 40
+}
+]
+},
+"b013": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 37
+}
+]
+},
+"b014": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "K",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b015": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "complet",
+"nr": 28
+}
+]
+},
+"b016": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 27
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b017": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b018": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b019": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b020": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b021": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b022": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 27
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b023": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b024": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 28
+}
+]
+},
+"b025": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b026": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b027": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b028": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "A",
+"date": "complet",
+"nr": 39
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b029": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b030": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 37
+}
+]
+},
+"b031": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 30
+}
+]
+},
+"b032": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 26
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 26
+}
+]
+},
+"b033": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b034": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b035": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 31
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b036": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b037": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-8b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b038": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 30
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 30
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 30
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 30
+}
+]
+},
+"b039": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-8b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 30
+}
+]
+},
+"b040": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 26
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 26
+}
+]
+},
+"b041": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-8b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 40
+}
+]
+},
+"b042": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b043": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 26
+}
+]
+},
+"b044": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b045": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-8b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b046": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b047": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 40
+}
+]
+},
+"b048": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b049": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b050": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b051": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-8b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b052": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b053": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b054": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 33
+}
+]
+},
+"b055": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 35
+}
+]
+},
+"b056": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 33
+}
+]
+},
+"b057": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b058": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b059": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 25
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b060": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "K",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b061": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b062": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 22
+}
+]
+},
+"b063": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 23
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "K",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b064": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 22
+}
+]
+},
+"b065": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b066": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 28
+}
+]
+},
+"b067": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b068": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 35
+}
+]
+},
+"b069": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b070": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 38
+}
+]
+},
+"b071": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b072": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b073": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b074": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b075": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b076": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 33
+}
+]
+},
+"b077": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 25
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b078": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 26
+}
+]
+},
+"b079": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 28
+}
+]
+},
+"b080": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 26
+}
+]
+},
+"b081": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 26
+}
+]
+},
+"b082": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b083": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b084": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 21
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b085": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 31
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 31
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 31
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "complet",
+"nr": 31
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "H",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b086": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 27
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b087": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b088": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b089": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b090": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b091": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b092": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 32
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "K",
+"date": "complet",
+"nr": 32
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 32
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 32
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 32
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b093": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b094": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b095": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "K",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 40
+}
+]
+},
+"b096": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b097": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 29
+}
+]
+},
+"b098": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 40
+}
+]
+},
+"b099": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b100": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b101": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b102": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "A",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b103": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b104": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b105": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 21
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b106": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b107": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "K",
+"date": "complet",
+"nr": 21
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b108": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "K",
+"date": "complet",
+"nr": 27
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b109": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b110": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b111": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b112": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "K",
+"date": "complet",
+"nr": 33
+}
+]
+},
+"b113": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b114": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "complet",
+"nr": 23
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "F",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b115": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 38
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 38
+}
+]
+},
+"b116": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "complet",
+"nr": 22
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 22
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 22
+}
+]
+},
+"b117": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b118": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 37
+},
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 37
+},
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 37
+}
+]
+},
+"b119": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 24
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 24
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 24
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b120": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 26
+}
+]
+},
+"b121": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b122": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 36
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b123": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 26
+}
+]
+},
+"b124": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "K",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "K",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 35
+}
+]
+},
+"b125": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b126": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 22
+}
+]
+},
+"b127": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 38
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 38
+}
+]
+},
+"b128": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b129": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 28
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 28
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "K",
+"date": "complet",
+"nr": 28
+}
+]
+},
+"b130": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 32
+}
+]
+},
+"b131": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 23
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b132": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 30
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 30
+}
+]
+},
+"b133": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b134": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b135": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 35
+}
+]
+},
+"b136": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b137": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b138": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 38
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 38
+}
+]
+},
+"b139": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b140": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 39
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "K",
+"date": "complet",
+"nr": 39
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GF",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b141": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b142": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b143": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b144": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b145": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b146": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b147": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 23
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b148": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b149": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "F",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b150": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 30
+}
+]
+},
+"b151": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "B",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "K",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 33
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 33
+}
+]
+},
+"b152": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 25
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b153": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b154": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b155": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 38
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 38
+}
+]
+},
+"b156": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b157": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 26
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 26
+}
+]
+},
+"b158": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 22
+},
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 22
+}
+]
+},
+"b159": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 24
+}
+]
+},
+"b160": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b161": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 22
+}
+]
+},
+"b162": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b163": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 39
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "B",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b164": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-12b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 30
+}
+]
+},
+"b165": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 40
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 40
+}
+]
+},
+"b166": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 37
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 37
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 37
+}
+]
+},
+"b167": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b168": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 39
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 39
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 39
+}
+]
+},
+"b169": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 38
+}
+]
+},
+"b170": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 30
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "N",
+"date": "complet",
+"nr": 30
+}
+]
+},
+"b171": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 21
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 21
+}
+]
+},
+"b172": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 23
+}
+]
+},
+"b173": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "G",
+"date": "complet",
+"nr": 40
+}
+]
+},
+"b174": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 37
+}
+]
+},
+"b175": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b176": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-8b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 25
+}
+]
+},
+"b177": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-8b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 35
+}
+]
+},
+"b178": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-8b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b179": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 22
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "G",
+"date": "complet",
+"nr": 22
+},
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GK",
+"date": "complet",
+"nr": 22
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 22
+}
+]
+},
+"b180": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b181": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "K",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b182": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 30
+}
+]
+},
+"b183": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 26
+}
+]
+},
+"b184": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 29
+}
+]
+},
+"b185": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "GK",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b186": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "gemma-4-e4b-it",
+"varianta": "R",
+"date": "complet",
+"nr": 35
+},
+{
+"test": 4,
+"model": "granite-4.1-8b",
+"varianta": "R",
+"date": "complet",
+"nr": 35
+}
+]
+},
+"b187": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-8b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 28
+}
+]
+},
+"b188": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "B",
+"date": "complet",
+"nr": 36
+},
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "A",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b189": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 34
+}
+]
+},
+"b190": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "complet",
+"nr": 31
+}
+]
+},
+"b191": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 35
+}
+]
+},
+"b192": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "N",
+"date": "complet",
+"nr": 27
+}
+]
+},
+"b193": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "GF",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b194": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-9b",
+"varianta": "R",
+"date": "complet",
+"nr": 36
+}
+]
+},
+"b195": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "ministral-3-3b-instruct-2512",
+"varianta": "R",
+"date": "complet",
+"nr": 28
+}
+]
+},
+"b196": {
+"tip": "B",
+"cazuri": [
+{
+"test": 4,
+"model": "qwen3.5-4b",
+"varianta": "R",
+"date": "complet",
+"nr": 26
+}
+]
+}
+}
