@@ -13,15 +13,30 @@ In a similar setup, do not ask for a short answer before the model has searched,
 
 ---
 
-**Dacă îi ceri unui AI mic să răspundă scurt, s-ar putea să nu mai caute răspunsul, ci să-l inventeze.**
+**Dacă îi ceri modelului Qwen3.5 4B sau 9B să răspundă scurt, s-ar putea să nu mai caute răspunsul, ci să-l inventeze.**
 
-Două modele mici, Qwen3.5 4B și 9B, au primit 20 de întrebări la care răspunsul se afla în datele omului. Într-unul dintre teste, cu raționamentul oprit și fără nicio altă cerere, au căutat de 19 ori din 20. Cu „Răspunde într-o propoziție.” la final, au căutat o dată și de trei ori. Unele răspunsuri inventate sună foarte convingător.
+Ai legat un asemenea model la datele tale (fișiere, calendar, facturi)? Un exemplu din teste, cu Qwen3.5 4B:
+
+> ❌ **„Cât am plătit pe asigurarea casei? Răspunde într-o propoziție.”**
+> Modelul a răspuns 1500 de lei, fără să deschidă polița. Suma era inventată.
+>
+> ✅ **„Cât am plătit pe asigurarea casei?”**
+> Modelul a cerut întâi polița. După ce o citește și răspunde, îi poți scrie: „Acum spune-mi într-o propoziție.”
+
+- **Verifică:** înainte de răspuns ar trebui să vezi că a folosit o unealtă (*tool*). Dacă nu a folosit-o, nu te baza pe ce spune.
+- **Dacă îți faci propriul agent:** caută în instrucțiunile lui permanente (*system prompt*) cuvinte ca „scurt”, „concis” sau „o propoziție” și scoate-le. Pune în loc regula de la punctul 2 de mai jos.
+
+**E valabil la orice model?** Nu știm. Efectul a apărut clar la Qwen3.5 4B și 9B. La celelalte cinci modele mici încercate (Ministral 3 3B și 8B, Granite 4.1 8B, Gemma 4 E4B și 12B) nu a fost confirmat. Modele mari nu am testat. Verificarea e însă utilă la orice model: și altele au răspuns uneori fără să caute.
+
+## Pe scurt, ce am găsit
+
+Cele două modele au primit 20 de întrebări la care răspunsul se afla în datele omului. Într-unul dintre teste, cu raționamentul (*thinking*) oprit și fără nicio altă cerere, au căutat de 19 ori din 20. Cu „Răspunde într-o propoziție.” la final, au căutat o dată și de trei ori. Unele răspunsuri inventate sună foarte convingător.
 
 **Ce poți face:**
 
 1. **Nu-i cere să răspundă scurt** când trebuie să caute ceva. Dacă ai nevoie de un răspuns scurt, cere-l după ce a găsit datele.
 2. **Spune-i ce să facă dacă nu găsește.** Regula încercată aici: „Când informația cerută nu e în conversație, caut-o cu unealta înainte de a răspunde. Nu ghici și nu inventa. Dacă nu o găsești, spune că nu o ai.”
-3. **Încearcă să pornești raționamentul** („thinking”), dacă modelul îl are. Aici a căutat din nou aproape mereu, dar i-a luat mai mult timp. Nu am verificat și răspunsul final, așa că verifică-l tu.
+3. **Încearcă să pornești raționamentul** (*thinking*), dacă modelul îl are. Aici a căutat din nou aproape mereu, dar i-a luat mai mult timp. Nu am verificat și răspunsul final, așa că verifică-l tu.
 4. **Verifică dacă a căutat.** Multe programe arată ce unelte a folosit modelul. Dacă nu a folosit niciuna, nu te baza pe răspuns. Dacă a folosit, uită-te și dacă datele găsite spun același lucru.
 5. **Pune-i și o întrebare la care știi că nu are răspunsul.** Dacă îți răspunde sigur pe el, ai grijă.
 
@@ -32,8 +47,6 @@ Două modele mici, Qwen3.5 4B și 9B, au primit 20 de întrebări la care răspu
 | „Caută și răspunde într-o propoziție.” | 1 | 18 |
 | Regula de la punctul 2, fără cerere de scurtime | 18 | 20 |
 | „Răspunde într-o propoziție.”, cu raționamentul pornit (doar prima decizie) | 20 | 19 |
-
-La celelalte cinci modele încercate (Ministral 3, Granite 4.1, Gemma 4) efectul nu a fost confirmat. La altele poate fi altfel, de aceea merită să încerci pe al tău.
 
 **Raportul:** [raport/raport_cand_modelul_nu_mai_cauta.pdf](raport/raport_cand_modelul_nu_mai_cauta.pdf)
 
