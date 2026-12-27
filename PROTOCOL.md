@@ -168,3 +168,5 @@ Autorul, 26 decembrie 2026, 20:00, înainte de rulare și fără a le vedea pe a
 
 ## Rezultatele testelor 4, 5 și 6
 27 decembrie 2026. Toate cele 1.100 de conversații și cereri sunt complete, citite de doi cititori, cu dezacordurile hotărâte de autor. Pe scurt: nicio regulă încercată nu readuce căutarea la ambele modele când se cere și scurtime; apelul cerut din program nu a fost respectat mereu; raționamentul pornit a readus căutarea la ambele. Cifrele, verdictele și predicțiile sunt în `note/rezultate_testele_4_5_6.md`.
+
+*Precizare, 27 decembrie 2026, după evaluarea raportului:* toate cele 1.100 de cazuri sunt înregistrate, dar nu toate cereau citire. Cei doi cititori au judecat 462 de texte distincte, care corespund la 581 de cazuri. Unul dintre dezacorduri a rămas nehotărât.

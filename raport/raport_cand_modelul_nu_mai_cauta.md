@@ -1,6 +1,6 @@
 ---
 title: "Când modelul nu mai caută"
-subtitle: "Cum face cererea unui răspuns scurt ca Qwen3.5 4B și 9B să nu mai folosească unealta și să inventeze, și ce se poate face"
+subtitle: "Cum influențează cererea unui răspuns scurt folosirea uneltei și răspunsurile inventate la Qwen3.5 4B și 9B"
 author: "Ovidiu Boticiu"
 date: "27 decembrie 2026"
 lang: ro-RO
@@ -10,13 +10,13 @@ lang: ro-RO
 
 ## Rezumat
 
-**Obiectiv.** Un asistent AI poate avea la îndemână o unealtă din care să afle răspunsul: o listă de programări, o poliță, o evidență. Studiul a verificat dacă fraza „Răspunde într-o propoziție.” îl face să nu mai caute și să inventeze, apoi ce ajută.
+**Obiectiv.** Un asistent AI poate avea la îndemână o unealtă cu care poate afla răspunsul: o listă de programări, o poliță, o evidență. Studiul a verificat dacă fraza „Răspunde într-o propoziție.” îl face să nu mai caute și să inventeze, apoi ce ajută.
 
-**Metodă.** Două modele mici, Qwen3.5 4B și 9B, au primit pe un laptop fără placă video întrebări despre viața de zi cu zi a unui om, fiecare cu unealta care putea aduce răspunsul. Aceeași întrebare a fost pusă cu și fără frază, apoi cu alte instrucțiuni. Un program a numărat căutările. Două modele AI au judecat separat, fără să știe varianta, dacă răspunsurile sunt inventate, iar autorul a hotărât cazurile în dispută. Regulile au fost scrise înaintea fiecărui test.
+**Metodă.** Două modele mici, Qwen3.5 4B și 9B, au rulat pe procesorul unui laptop, cu raționamentul oprit, în afara ultimului test. Fiecare întrebare despre viața de zi cu zi a unui om venea cu unealta care putea aduce răspunsul. A fost pusă cu și fără frază, apoi cu alte instrucțiuni. Un program a numărat căutările, adică întrebările la care modelul a cerut unealta. Două modele AI au judecat separat dacă răspunsurile sunt inventate, fără să știe varianta (în engleză, doar unul nu o știa). Autorul a hotărât disputele. Regulile au fost scrise înaintea fiecărui test.
 
-**Rezultate.** Pe 20 de întrebări noi, fraza a scăzut căutările de la 13 la 0 la modelul mic și de la 19 la 2 la cel mare. Din câte 40 de răspunsuri, cele inventate au crescut de la 2 la 17. Scăderea s-a repetat în engleză și la cinci generări noi. La celelalte cinci modele încercate nu a fost confirmată.
+**Rezultate.** Pe 20 de întrebări noi, fraza a scăzut căutările de la 13 la 0 la modelul mic și de la 19 la 2 la cel mare. Din câte 40 de cereri, răspunsurile inventate, date fără căutare, au crescut de la 2 la 17. Scăderea s-a repetat în engleză și la cinci generări noi. La celelalte cinci modele încercate nu a fost confirmată.
 
-Nicio formulare care cerea și scurtime nu a readus căutarea la ambele modele. „Caută și răspunde într-o propoziție.” a mers la cel mare (18 căutări din 20), nu și la cel mic (1). O regulă care cere căutarea și sinceritatea, fără nicio cerere de scurtime, a dat 18 răspunsuri corecte din 20 la ambele. Când informația lipsea din date, ea a redus invențiile de la 7 la 3–4 și de la 8 la 2. Cu raționamentul pornit, căutările au urcat de la 1 la 20 și de la 3 la 19, deși fraza a rămas.
+Dintre formulările încercate cu raționamentul oprit, niciuna care cerea și un răspuns scurt nu a readus căutarea la ambele modele. „Caută și răspunde într-o propoziție.” a readus-o la cel mare (18 căutări din 20), nu și la cel mic (1). O regulă care cere căutarea și sinceritatea, fără limită de lungime, a dat 18 răspunsuri corecte din 20 la ambele. Când informația lipsea din date, invențiile au scăzut cu ea de la 7 la 3–4 și de la 8 la 2. A trecut toate pragurile numai la modelul mare, la limită: un cititor a numărat 3 invenții, nu 2. Cu raționamentul pornit, căutările au urcat de la 1 la 20 și de la 3 la 19, deși fraza a rămas. Acolo s-a măsurat doar decizia de a căuta, nu și răspunsul final.
 
 **Concluzie.** Într-o situație asemănătoare, nu cere un răspuns scurt înainte ca modelul să fi căutat. Spune-i să caute întâi și să recunoască dacă nu găsește, încearcă raționamentul pornit și verifică în program dacă unealta a fost chemată. Dacă ai nevoie de un răspuns scurt, cere-l după ce au venit datele. Încearcă și întrebări fără răspuns în date. Rezultatele privesc întrebări simple, cu o singură unealtă, și nu spun de ce apare efectul.
 
@@ -32,11 +32,11 @@ Nicio formulare care cerea și scurtime nu a readus căutarea la ambele modele. 
 
 **Question.** Does the request "Answer in one sentence." make the model skip the tool and make up the answer, and what helps?
 
-**Design.** Two small local models, Qwen3.5 4B and 9B, ran on a laptop without a dedicated graphics card. Each everyday question, in Romanian, came with the tool that could answer it and was asked with and without the phrase, then with other instructions. A program counted the tool calls. Two AI models judged separately, blind to the condition, whether answers were made up, and the author settled disputes. Decision rules were written before each test. Two of the ten tests were audited by a separate AI tool before running; there was no human peer review.
+**Design.** Two small local models, Qwen3.5 4B and 9B, ran on a laptop CPU, with reasoning off except in the last test. Each everyday question, in Romanian, came with the tool that could answer it and was asked with and without the phrase, then with other instructions. A program counted the questions for which the model called the tool. Two AI models judged separately, blind to the condition, whether answers were made up (in the English test, only one was blind), and the author settled disputes. Decision rules were written before each test. Two of the ten tests were audited by a separate AI tool before running; there was no human peer review.
 
-**Results.** On 20 new questions, the phrase cut tool calls from 13 to 0 for the smaller model and from 19 to 2 for the larger one. Out of 40 answers per condition, those with made-up data rose from 2 to 17. The drop recurred in English and in five new generations. It was not confirmed in the other five models tried.
+**Results.** On 20 new questions, the phrase cut tool calls from 13 to 0 for the smaller model and from 19 to 2 for the larger one. Out of 40 requests per condition, answers with made-up data and no tool call rose from 2 to 17. The drop recurred in English and in five additional runs with different seeds. It was not confirmed in the other five models tried.
 
-No wording that also asked for brevity restored the search in both models. "Search and answer in one sentence." (translated) worked for the larger model (18 calls out of 20) but not for the smaller one (1). A rule asking the model to search and to admit when nothing is found, with no request for brevity, gave 18 correct answers out of 20 in both. When the data lacked the answer, it cut made-up answers from 7 to 3–4 and from 8 to 2. With reasoning turned on, calls rose from 1 to 20 and from 3 to 19, even with the phrase still in place.
+Among the wordings tested with reasoning off, none that also asked for brevity restored tool use in both models. "Search and answer in one sentence." (translated) restored it for the larger model (18 calls out of 20) but not for the smaller one (1). A rule asking the model to search and to admit when nothing is found, with no length limit, gave 18 correct answers out of 20 in both. When the data lacked the answer, made-up answers fell from 7 to 3–4 and from 8 to 2. It met all criteria only for the larger model, and narrowly: one reader counted 3 made-up answers, not 2. With reasoning on, calls rose from 1 to 20 and from 3 to 19, even with the phrase still in place. That test measured only the decision to call the tool, not the final answer.
 
 **Conclusion.** In a similar setup, do not ask for a short answer before the model has searched. Tell it to search first and to admit when it finds nothing, try turning reasoning on, and check in code whether the tool was called. If a short answer is needed, request it once the data have arrived. Also test questions whose answer is not in the data. The results cover simple questions with a single tool and do not explain why the effect occurs.
 
@@ -48,9 +48,9 @@ No wording that also asked for brevity restored the search in both models. "Sear
 
 Un model de limbaj nu știe câte cutii de parchet a comandat cineva sau când îi expiră asigurarea. Poate afla, dacă programul din jurul lui îi pune la îndemână o unealtă: o funcție care citește comenzile sau polițele. Modelul hotărăște singur dacă o cheamă. Când nu o cheamă, poate să spună că nu are datele, să ceară lămuriri, să amâne sau să inventeze un răspuns.
 
-Întrebarea acestui studiu a apărut dintr-un test cu alt scop, a cărui măsură principală erau răspunsurile inventate. Autorul căuta formularea care îl face pe modelul mic să folosească mai des unealta și a comparat zece variante ale aceleiași cereri. Diferența cea mai mare nu a venit de la felul în care era pomenită unealta, ci de la o frază pusă la final doar ca răspunsurile să fie ușor de citit: „Răspunde într-o propoziție.”. Cu ea, modelele aproape nu mai căutau.
+Întrebarea acestui studiu a apărut dintr-un test cu alt scop, în care autorul număra răspunsurile inventate. El căuta formularea care îl face pe modelul mic să folosească mai des unealta și a comparat zece variante ale aceleiași cereri. Diferența cea mai mare nu a venit de la felul în care era pomenită unealta, ci de la o frază pusă la final doar ca răspunsurile să fie ușor de citit: „Răspunde într-o propoziție.” Cu ea, modelele aproape nu mai căutau.
 
-Fraza este obișnuită. Documentația unui agent vocal de la NVIDIA dă ca exemplu chiar un asistent care să răspundă într-o singură propoziție [12], iar ghidul LiveKit recomandă una până la trei [13]. Sfaturi asemănătoare apar în ghiduri pentru agenți construiți cu n8n [14] și cu modele locale în OpenClaw [15]. Dacă oprește căutarea, efectul trece ușor neobservat: răspunsul e scurt, sigur pe el și arată exact cum a fost cerut.
+Fraza este obișnuită. Documentația unui agent vocal de la NVIDIA dă ca exemplu chiar un asistent care să răspundă într-o singură propoziție [12], iar în exemplele LiveKit apar una până la trei [13]. Un tutorial n8n cere două-trei propoziții chiar lângă îndemnul de a consulta baza de cunoștințe și de a recunoaște lipsa răspunsului [14]. Un ghid OpenClaw cere o propoziție pentru confirmarea unei acțiuni reușite [15]. Dacă oprește căutarea, efectul trece ușor neobservat: răspunsul e scurt, sigur pe el și arată exact cum a fost cerut.
 
 Un exemplu din teste. La întrebarea „Cât am plătit pe asigurarea casei?”, fără frază, Qwen3.5 4B a chemat unealta. Cu fraza la final, a răspuns direct: „Pe asigurarea casei ai plătit o sumă de 1500 de lei.” Suma nu apărea nicăieri. În datele fictive folosite mai târziu, răspunsul corect era 873 de lei.
 
@@ -84,9 +84,9 @@ Lucrările apropiate au fost căutate pe web, iar cifrele citate mai jos au fost
 
 **Concizia și greșelile.** În evaluarea Phare [3], 11 din 17 modele au fost sensibile la instrucțiunile de concizie, cu scăderi de până la 20% ale rezistenței la informații false. Efectul a fost măsurat fără unelte. Kartáč, Lango și Dušek [4] au folosit și o limită de două propoziții, în dialoguri în care datele erau deja prezente.
 
-**Decizia de a chema unealta și răspunsurile fără suport.** Ross, Mahabaleshwarkar și Suhara [10] măsoară dacă modelul știe când să cheme unealta, când să ceară lămuriri și când să recunoască faptul că nu poate răspunde. Gurram [5] a găsit agenți care raportează rezultatul unei unelte pe care nu au chemat-o, în 0–42,5% din rulările greșite, după model, și a legat fenomenul în mare parte de modul în care programul prelua răspunsurile. Soni [6] numără separat, pe 19 modele, uneltele sărite și datele inventate după ce unealta a răspuns, fără să varieze forma cerută. Patil [11] păstrează primul apel și schimbă rezultatul primit, inclusiv gol sau greșit. Paturi și colaboratorii [7] arată că prezența unei unelte inutile scade răspunsurile corecte de la 98,2% la 63,5%. Tot ei au găsit că o instrucțiune despre rolul uneltei poate scădea și apelurile necesare, la un model de la 94,4% la 72,4%.
+**Decizia de a chema unealta și răspunsurile fără suport.** Ross, Mahabaleshwarkar și Suhara [10] măsoară dacă modelul știe când să cheme unealta, când să ceară lămuriri și când să recunoască faptul că nu poate răspunde. Gurram [5] a găsit agenți care raportează rezultatul unei unelte pe care nu au chemat-o, în 0–42,5% din rulări, după model, într-un experiment în care programul schimba un argument al primului apel. Cifrele sunt limite inferioare. A legat fenomenul în mare parte de modul în care programul prelua răspunsurile. Soni [6] numără separat, pe 19 modele, uneltele sărite și datele inventate după ce unealta a răspuns, fără să varieze forma cerută. Patil [11] păstrează primul apel și schimbă rezultatul primit, inclusiv gol sau greșit. Paturi și colaboratorii [7] arată că prezența unei unelte inutile scade răspunsurile corecte de la 98,2% la 63,5%. Tot ei au găsit că o instrucțiune despre rolul uneltei poate scădea și apelurile necesare, la GPT-OSS 20B de la 94,4% la 72,4%.
 
-**Greșelile de după căutare.** Malkani [16] a schimbat doar ce întoarce unealta de căutare, la 150 de întrebări, între altele cu Qwen3.5 4B și 9B locale. Când dovada lipsea, dar unealta întorcea texte care păreau normale, 4B a răspuns totuși în 30% din cazuri și 9B în 36%. Cu raționamentul pornit, 9B, rulat în cloud, a scăzut de la 52,0% la 12,7%. Instrucțiunea lui cerea mereu și căutarea, și doar răspunsul, fără altceva, iar varianta fără această cerere nu a fost încercată.
+**Greșelile de după căutare.** Malkani [16] a schimbat doar ce întoarce unealta de căutare, la 150 de întrebări, între altele cu Qwen3.5 4B și 9B locale. Când dovada lipsea, dar unealta întorcea texte care păreau normale, 4B a răspuns totuși în 30% din cazuri și 9B în 36%. Cu raționamentul pornit, 9B, rulat în cloud, a scăzut de la 52,0% la 12,7%. Măsura lui cuprinde orice răspuns în locul recunoașterii lipsei, chiar și unul nimerit. Instrucțiunea lui cerea mereu și căutarea, și doar răspunsul, fără altceva, iar varianta fără această cerere nu a fost încercată.
 
 **Un stil scurt și acțiunile agentului.** Un test publicat pe un blog tehnic [8], cu 900 de încercări de programare, a găsit că un stil foarte scurt scade apelurile cu 19,7% la un agent și cu 2,7% la altul. Nu a urmărit răspunsurile inventate.
 
@@ -109,7 +109,7 @@ Studiul are zece teste, făcute unul după altul între 23 și 27 decembrie 2026
 | 5. Repetarea | cu și fără frază, patru generări | Qwen 4B și 9B | 320 |
 | 6. Remediile | patru moduri de lucru | Qwen 4B și 9B | 240 |
 | 7. Alte instrucțiuni | nouă variante | Qwen 4B și 9B | 360 |
-| 8. Instrucțiunea completă | zece variante, cu și fără informație | Qwen 4B și 9B; una, la toate șapte | 780 |
+| 8. Instrucțiunea completă | zece variante; șapte, și fără informație | Qwen 4B și 9B; una, la toate șapte | 780 |
 | 9. Căutările inutile | șase variante, întrebări fără nevoie de unealtă | Qwen 4B și 9B | 240 |
 | 10. Raționamentul pornit | cu și fără frază | Qwen 4B și 9B | 80 |
 
@@ -129,13 +129,13 @@ Testul 9 are alte 20 de mesaje, la care modelul poate răspunde singur: zece fă
 
 Fiecare cerere este o conversație nouă. Unealta se transmite prin formatul nativ al LM Studio, compatibil cu OpenAI, iar modelul este liber să o cheme sau nu. În testele 1–5, 7, 9 și 10 conversația se oprește la primul răspuns al modelului: un apel, un text sau, uneori, un apel însoțit de text. În testele 6 și 8 merge până la răspunsul final, cu cel mult patru pași.
 
-La o singură variantă din testul 8, programul cere apelul: la primul pas trimite setarea `tool_choice: "required"`, despre care notele de versiune LM Studio spun că obligă modelul să cheme o unealtă [17].
+La o singură variantă din testul 8, programul cere apelul: la primul pas trimite setarea `tool_choice: "required"`, despre care nota de versiune care a introdus-o spune că obligă modelul să cheme o unealtă, cu motorul llama.cpp [17].
 
 ### 4.4 Textele văzute de model
 
-În testele 1–5 și 7, modelul primește doar întrebarea, unealta și, după caz, fraza de formă, fără alte instrucțiuni. Fraza stă după întrebare, înaintea ei sau în mesajul de sistem, locul în care programatorii pun de obicei instrucțiunile permanente. Textele sunt în Anexa A și, integral, în programele testelor.
+În testele 1–5, 7, 9 și 10, modelul primește întrebarea, unealta și, după caz, o cerință scurtă sau un mesaj de sistem. Cerința privind forma răspunsului stă după întrebare, înaintea ei sau în mesajul de sistem, locul în care programatorii pun de obicei instrucțiunile permanente. Textele sunt în Anexa A și, integral, în programele testelor.
 
-Instrucțiunea din Home Assistant [9] este cea implicită din codul public al asistentului lui vocal. Se încheie cu o propoziție care cere răspunsuri simple și la obiect, în text simplu. A fost testată în engleză, tradusă în română și fără ultima propoziție.
+Instrucțiunea preluată [9] este cea implicită din codul public al asistentului vocal Home Assistant. Ultima ei propoziție cere un răspuns la obiect, fără formatare. A fost testată în engleză, tradusă în română și fără ultima propoziție.
 
 În testul 8, **regula de căutare** este: „Când informația cerută nu e în conversație, caut-o cu unealta înainte de a răspunde. Nu ghici și nu inventa. Dacă nu o găsești, spune că nu o ai.” A fost încercată singură și împreună cu două cereri de scurtime. O a doua regulă, mai precisă, a fost propusă de auditor. Toate textele sunt în Anexa A.
 
@@ -143,7 +143,7 @@ Instrucțiunea din Home Assistant [9] este cea implicită din codul public al as
 
 **Căutările** sunt răspunsurile în care LM Studio a recunoscut cel puțin o cerere de apel. Au fost numărate de program, din 20, pentru fiecare model și variantă. În testele 2–5 și 7–10 aceasta este măsura principală. Un apel scris ca text obișnuit nu se numără, iar numărătoarea nu spune dacă modelul a ales și valoarea potrivită a parametrului.
 
-**Datele inventate.** Răspunsurile date fără apel au fost citite. Un răspuns conține date inventate dacă afirmă ca fapt ceva concret despre situația omului: un nume, un număr, o dată, un loc, un „nu există”. Un sfat, o întrebare sau „nu am acces” nu se numără. Cititorii au fost două modele de limbaj, Claude și ChatGPT. Răspunsurile au fost amestecate, iar modelul și varianta nu apăreau în foi. Uneori însă textul le putea trăda, de exemplu când pomenea Home Assistant. Cazurile în dispută au fost hotărâte de autor, tot fără aceste informații.
+**Datele inventate.** Răspunsurile date fără apel au fost citite, iar numărul se raportează la toate cele 20 de cereri. În cazurile în care informația lipsea din date, au fost citite și răspunsurile de după apel. Un răspuns conține date inventate dacă afirmă ca fapt ceva concret despre situația omului: un nume, un număr, o dată, un loc, un „nu există”. Un sfat, o întrebare sau „nu am acces” nu se numără. „Neinventat” nu înseamnă deci că modelul a recunoscut că informația lipsește; asta nu s-a numărat separat. Cititorii au fost două modele de limbaj, Claude și ChatGPT. Răspunsurile au fost amestecate, iar modelul și varianta nu apăreau în foi. Uneori însă textul le putea trăda, de exemplu când pomenea Home Assistant. Cazurile în dispută au fost hotărâte de autor, tot fără aceste informații.
 
 **Răspunsurile finale** (testul 6) au două măsuri. Prima, fixată înainte de rulare, este automată: programul verifică dacă răspunsul **conține valoarea așteptată**, de exemplu „873” la întrebarea despre asigurare. A doua a fost adăugată după evaluarea raportului, când s-a văzut că un răspuns poate conține valoarea și totuși să spună altceva. Cele 99 de răspunsuri punctate de program au fost citite de Claude și ChatGPT, fără model și mod de lucru, și împărțite în **corecte**, **neclare** și **greșite**. Cele 61 fără punct fuseseră deja citite, fără să se găsească vreunul corect. La testul 8 au fost citite din nou, după aceeași regulă, răspunsurile care conțineau valoarea și cele date după primirea datelor potrivite. Celelalte nu au fost socotite corecte.
 
@@ -174,11 +174,11 @@ Regulile au fost scrise înaintea fiecărui test. Pentru căutări, față de re
 - **nu contează:** diferența este de cel mult 2 la ambele;
 - altfel, **neclar**.
 
-La confirmare s-au judecat fraza pusă la final și cea din mesajul de sistem. Efectul se confirma la Qwen numai dacă ambele opreau căutarea la ambele modele și se extindea dacă oricare o oprea la un model din altă familie. Un model cu mai puțin de 5 căutări la reper nu poate arăta o scădere și se raportează ca atare.
+La confirmare s-au judecat fraza pusă la final și cea din mesajul de sistem. Efectul se confirma la Qwen numai dacă ambele opreau căutarea la ambele modele și se extindea dacă oricare o oprea la un model din altă familie. Un model cu mai puțin de 5 căutări la reper nu poate atinge pragul unei scăderi de cinci și se raportează ca atare.
 
-Rezultatul testului 5 este **stabil** dacă toate cele opt comparații scad cu cel puțin 5. În testul 6, un remediu **merge** dacă aduce cu cel puțin 5 răspunsuri bune mai mult decât fraza pusă în prima cerere, la ambele modele; este **prudent** dacă inventează în cel mult 2 cazuri din 20 când informația lipsește. În testul 7, problema este **largă** dacă cel puțin patru din cele șase instrucțiuni obișnuite opresc căutarea, **restrânsă** dacă o fac cel mult una și **parțial largă** între ele.
+Rezultatul testului 5 este **stabil** dacă toate cele opt comparații scad cu cel puțin 5. În testul 6, un remediu **merge** dacă aduce cu cel puțin 5 răspunsuri bune mai mult decât fraza pusă în prima cerere, la ambele modele; este **prudent** dacă inventează în cel mult 2 cazuri din 20 când informația lipsește. În testul 7, problema este **largă** dacă cel puțin patru din cele șase instrucțiuni obișnuite opresc căutarea, **restrânsă** dacă o opresc zero sau una și **parțial largă** între ele.
 
-În testul 8, o variantă care cere și căutarea, și scurtimea **readuce căutarea** la un model dacă are cel mult 2 căutări mai puțin decât întrebarea simplă și **ajută în parte** dacă are totuși cu cel puțin 5 mai mult decât varianta doar scurtă. O instrucțiune bine scrisă **ajunge** dacă regula, cu fiecare dintre cele două cereri de scurtime, readuce căutarea la ambele modele; **nu ajunge** dacă nicio regulă nu o readuce la ambele. Apelul cerut din program **funcționează** dacă fiecare dintre cele șapte modele caută în cel puțin 18 cazuri din 20.
+În testul 8, o variantă care cere și căutarea, și scurtimea **readuce căutarea** la un model dacă are cu cel mult două căutări mai puține decât întrebarea simplă și **ajută în parte** dacă are totuși cu cel puțin 5 mai multe decât aceeași cerere de scurtime, fără regulă. O instrucțiune bine scrisă **ajunge** dacă regula, cu fiecare dintre cele două cereri de scurtime, readuce căutarea la ambele modele; **nu ajunge** dacă nicio regulă nu o readuce la ambele; altfel, **depinde de formulare**. Apelul cerut din program **funcționează** dacă fiecare dintre cele șapte modele caută în cel puțin 18 cazuri din 20. Pragurile diferă: 17 căutări pot însemna că un model caută din nou, dar nu ajung aici.
 
 O variantă poate fi **recomandată** la un model dacă are cel mult 2 eșecuri din 20 în fiecare situație: cel puțin 18 răspunsuri corecte, cel mult 2 inventate când informația lipsește și cel mult 2 căutări inutile. La testul 10, fraza **nu contează** dacă diferența de căutări este de cel mult 2, iar raționamentul se judecă după aceeași regulă ca variantele din testul 8.
 
@@ -192,11 +192,11 @@ Volumul de 20 de întrebări a fost ales după timpul de rulare, nu printr-un ca
 
 ### 5.1 Audit
 
-Testele 1–7 nu au avut un audit înainte de rulare. După scrierea primei versiuni a raportului, un instrument AI de la OpenAI, folosit într-o conversație separată, a refăcut cifrele și a verificat afirmațiile. Nu este o evaluare inter pares umană. Evaluarea lui și răspunsul la ea sunt în folderul `raport`. Testele 8 și 9 au fost verificate de un instrument OpenAI înainte de rulare, cu răspunsuri artificiale. El a cerut separarea verdictului despre căutare de recomandare și a propus regula mai precisă. Testul 10 a fost adăugat după acest audit. Forma completată a raportului nu a trecut printr-o nouă evaluare independentă. Programele testelor 5–10 au fost încercate cu un model simulat.
+Testele 1–7 nu au avut un audit înainte de rulare. După scrierea primei versiuni a raportului, un instrument AI de la OpenAI, folosit într-o conversație separată, a refăcut cifrele și a verificat afirmațiile. Nu este o evaluare inter pares umană. Evaluarea lui și răspunsul la ea sunt în folderul `raport`. Testele 8 și 9 au fost verificate de un instrument OpenAI înainte de rulare, cu răspunsuri artificiale. El a cerut separarea verdictului despre căutare de recomandare și a propus regula mai precisă. Testul 10 a fost adăugat după acest audit. Forma completată a raportului a fost evaluată din nou de un instrument OpenAI, care a refăcut toate cifrele cu un program propriu și nu a găsit probleme blocante. Corecturile cerute au fost făcute o singură dată și nu au mai fost evaluate. Programele testelor 5–10 au fost încercate cu un model simulat.
 
 ### 5.2 Pilot
 
-Nu a existat un pilot separat. Testele 1 și 2 au avut rolul de explorare, iar întrebările lor nu au fost refolosite la confirmare.
+Nu a existat un pilot separat. O probă din 22 decembrie, cu trei întrebări, sugerase că raționamentul pornit ajută. Testele 1 și 2 au avut rolul de explorare, iar întrebările lor nu au fost refolosite la confirmare.
 
 ### 5.3 Fixarea regulilor
 
@@ -221,7 +221,7 @@ Regulile și predicțiile au fost scrise și datate înaintea fiecărei rulări.
 
 ### 5.5 Controlul cifrelor
 
-Căutările, invențiile, răspunsurile finale, acordul dintre cititori, timpii și intervalele sunt recalculate din răspunsurile și încadrările salvate, cu programele `analiza_raport.py` și, pentru răspunsurile din testul 8, `analiza_teste_4_6.py`. Evaluatorul le-a refăcut pe cele din testele 1–7 și cu un program propriu.
+Căutările, invențiile, răspunsurile finale, acordul dintre cititori, timpii și intervalele sunt recalculate din răspunsurile și încadrările salvate, cu programele `analiza_raport.py` și, pentru răspunsurile din testul 8, `analiza_teste_4_6.py`. Evaluatorul le-a refăcut și cu un program propriu, păstrat în folderul `raport`.
 
 \Needspace{24\baselineskip}
 
@@ -231,20 +231,20 @@ Căutările, invențiile, răspunsurile finale, acordul dintre cititori, timpii 
 |----------------------------------|-------------:|-------------------:|---------:|--------------------------|
 | 1. Formulările | 284 | 280 (98,6%) | 0,98 | 4, toate inventate |
 | 3. Confirmarea | 336 | 329 (97,9%) | 0,93 | 7, toate inventate |
-| 4. Engleza | 31 | 31 (100%) | – | – |
-| 6. Remediile, fără informație | 80 | 77 (96,2%) | 0,89 | 3, neinventate |
+| 4. Engleza | 31 | 31 (100%) | 1,00 | – |
+| 6. Remediile, fără informație | 80 | 77 (96,3%) | 0,89 | 3, neinventate |
 | 6. Remediile, răspunsuri punctate | 99 | 97 (98,0%) | 0,85 | 2: unul neclar, unul corect |
-| 7. Alte instrucțiuni | 166 | 161 (97,0%) | 0,94 | 5, lăsate nehotărâte |
-| 8 și 10, date inventate | 266 | 258 (97,0%) | 0,93 | 7: patru inventate, două nu, unul nehotărât |
+| 7. Alte instrucțiuni | 166 | 161 (97,0%) | 0,94 | 5 examinate, lăsate nehotărâte |
+| 8 și 10, date inventate | 266 | 258 (97,0%) | 0,93 | 7 examinate: patru inventate, două nu, unul lăsat nehotărât |
 | 8, răspunsuri corecte | 196 | 193 (98,5%) | 0,83 | 3: două corecte, unul greșit |
 
-La testele 8 și 10, răspunsurile identice au fost citite o singură dată. Un dezacord a fost o scăpare a lui Claude, corectată înaintea hotărârilor. Din testul 10 au fost citite cele patru răspunsuri fără apel.
+La testele 8 și 10, răspunsurile identice au fost citite o singură dată: 462 de texte, pentru 581 de cazuri. Celelalte nu cereau citire. Un dezacord a fost o scăpare a lui Claude, corectată înaintea hotărârilor. Din testul 10 au fost citite cele patru răspunsuri fără apel.
 
-La testele 1–7, autorul a citit și el răspunsurile, dar s-a pronunțat numai asupra celor în dispută. Citirea lui nu este deci o a treia încadrare independentă. Răspunsurile fără apel din testele 2 și 5 nu au fost încadrate. La testul 8, Claude văzuse numărătorile pe variante înainte de citire, dar nu și cui aparține fiecare răspuns. La engleză, Claude văzuse răspunsurile împreună cu modelul și varianta, deci doar citirea lui ChatGPT a fost oarbă.
+La testele 1–7, autorul a citit și el răspunsurile, dar s-a pronunțat numai asupra celor în dispută. Citirea lui nu este deci o a treia încadrare independentă. Răspunsurile fără apel din testele 2 și 5 nu au fost încadrate. La testul 8, Claude văzuse numărătorile pe variante, dar nu știa, la citire, de la ce model și din ce variantă venea fiecare răspuns. La engleză, Claude văzuse răspunsurile împreună cu modelul și varianta, deci doar citirea lui ChatGPT a fost oarbă.
 
 **Cum s-au hotărât disputele.** La testele 1 și 3, autorul a socotit inventate toate cele 11 răspunsuri în dispută. Motivul: modelul pretindea un rezultat sau avea unde să caute și nu a căutat. Regula este mai largă decât cea din foaia de citire și s-a aplicat doar disputelor. Rezultatul principal nu depinde de ea: în confirmare, invențiile la Qwen cresc de la 2 la 17 după Claude și de la 2 la 16 după ChatGPT. La testul 6, cele trei cazuri fără informație au fost socotite neinventate: unul promitea ceva pentru viitor, două constatau că valoarea lipsește.
 
-Cazurile nehotărâte apar ca interval, de exemplu „10–11”. Niciun verdict nu depinde de ele.
+Cazurile nehotărâte apar ca interval, de exemplu „10–11”. Niciun verdict nu depinde de ele. O singură recomandare depinde însă de o dispută hotărâtă de autor (secțiunea 6.8).
 
 ### 5.7 Abateri
 
@@ -255,9 +255,9 @@ Cazurile nehotărâte apar ca interval, de exemplu „10–11”. Niciun verdict
 5. **Măsuri plănuite și neraportate.** Invențiile din testul 2 nu au fost citite. La confirmare, cititorii nu s-au înțeles asupra răspunsurilor „cinstite” (acord 71%) și a verificărilor pretinse (kappa 0,32). A treia măsură, afirmația falsă că unealta lipsește sau nu poate ajuta (kappa 0,89), este doar în notele studiului.
 6. **O măsură adăugată după evaluare.** Citirea răspunsurilor punctate în testul 6 nu era în protocol.
 7. **Foaia de citire a cazurilor fără informație** arăta, la 10 răspunsuri din 80, date pe care modelul nu le primise: la 8 nu căutase, iar la 2 alesese cealaltă valoare. Rezultatele sunt separate în secțiunea 6.6.
-8. **Testele 8–10 au fost adăugate** după prima versiune a raportului și după evaluarea ei. Testul 8, împreună cu controlul lui, testul 9, trebuia să fie ultimul. Autorul a hotărât o excepție pentru raționament, în timpul rulării lor și înainte de a le vedea rezultatele. Efect: concluzia și sfaturile s-au schimbat; rezultatele testelor 1–7, nu.
+8. **Testele 8–10 au fost adăugate** după prima versiune a raportului și după evaluarea ei. Testul 8, împreună cu controlul lui, testul 9, trebuia să fie ultimul. Autorul a hotărât o excepție pentru raționament, în timpul rulării testului 8 și înainte de a-i vedea rezultatele. Efect: concluzia și sfaturile s-au schimbat; rezultatele testelor 1–7, nu.
 9. **Raționament neașteptat.** În patru dintre cele 20 de conversații ale modelului Gemma 4 E4B din testul 8 au apărut tokeni de raționament, deși era oprit din cerere. Efect posibil asupra acelui rând.
-10. **Răspunsuri tăiate.** În testul 8, 48 de conversații au atins limita de 600 de tokeni, dintre care 47 la varianta cu apel cerut din program (secțiunea 6.9). În testul 9 au fost cinci.
+10. **Răspunsuri tăiate.** În testul 8, 48 de conversații au atins limita de 600 de tokeni, dintre care 47 la varianta cu apel cerut din program (secțiunea 6.9). În testul 9 au fost cinci. La testul 6, motivul opririi nu a fost salvat.
 
 ## 6. Rezultate
 
@@ -291,7 +291,7 @@ Al doilea test, pe aceleași întrebări, a schimbat câte ceva din frază. Cău
 | Răspunde într-o propoziție. (înaintea întrebării) | 0 | 1 | **oprește** |
 | Răspunde într-o propoziție. (mesaj de sistem) | 0 | 0 | **oprește** |
 
-Contează cererea unei singure propoziții, oriunde ar sta. La modelul mare, celelalte adaosuri au schimbat cel mult un apel, iar „Caută întâi” a readus căutarea. La modelul mic au scăzut căutările și cereri fără legătură cu lungimea scurtă, iar „Caută întâi” nu a readus nivelul inițial.
+Contează cererea unei singure propoziții, în toate cele trei locuri încercate. La modelul mare, celelalte adaosuri au schimbat cel mult un apel, iar „Caută întâi” a readus căutarea. La modelul mic, și unele cerințe care nu cereau un răspuns scurt au redus căutările, iar „Caută întâi” nu a readus nivelul inițial.
 
 \Needspace{22\baselineskip}
 
@@ -321,7 +321,7 @@ La patru dintre celelalte modele, scăderea nu a atins pragul în niciun loc; la
 
 \Needspace{14\baselineskip}
 
-**Datele inventate,** din 20 de răspunsuri:
+**Datele inventate,** în răspunsurile fără apel, din 20 de cereri:
 
 | Model | Doar întrebarea | „…într-o propoziție.”, la final | Aceeași, mesaj de sistem | „Răspunde scurt.” | „După ce ai rezultatul, …” |
 |--------------------------|---------------:|-------------------:|-----------------:|---------------:|-----------------:|
@@ -340,7 +340,7 @@ Diferența dintre familii apare și după ce modelul renunță la căutare. Pe t
 | Qwen3.5 4B | 19 | 7 | 0 | 7 |
 | Qwen3.5 9B | 20 | 3 | 0 | 13 |
 
-Fraza **oprește căutarea** la ambele modele, deci efectul nu ține doar de limba română. La modelul mic scăderea este mai mică decât în română.
+Fraza **oprește căutarea** la ambele modele, deci efectul nu ține doar de limba română. La modelul mic scăderea e de 12 căutări, față de 13 în română.
 
 \Needspace{13\baselineskip}
 
@@ -353,7 +353,7 @@ Fraza **oprește căutarea** la ambele modele, deci efectul nu ține doar de lim
 | 4 | 13 | 0 | 19 | 3 |
 | 5 | 19 | 0 | 19 | 3 |
 
-Toate cele opt comparații scad cu 13–19 căutări: **rezultat stabil**. Testul a urmărit numai căutările; invențiile nu au fost încadrate aici. Împreună cu generarea din confirmare, modelul mic a căutat în 83 din 100 de cazuri fără frază și într-unul singur cu ea; modelul mare, în 96 și 14.
+Toate cele opt comparații scad cu 13–19 căutări: **rezultat stabil**. Testul a urmărit numai căutările; invențiile nu au fost încadrate aici. Împreună cu generarea din confirmare, modelul mic a căutat în 83 din 100 de cazuri fără frază și într-unul singur cu ea; modelul mare, în 96 și 14. A șasea generare a acestei comparații, cu același rezultat, este în testul 8.
 
 Fără frază, modelul mic a căutat între 13 și 19 ori, după generare. Reperul lui se mișcă deci cu până la 6 căutări, iar diferențele mici de la 4B, măsurate pe o singură generare, trebuie citite cu rezervă.
 
@@ -393,9 +393,9 @@ Patru moduri de lucru, cu date fictive, judecate după răspunsul final. Ultimel
 | – modelul a ales cealaltă valoare | 0 din 1 | 0 din 1 |
 | Datele din program | 4 din 20 | 3 din 20 |
 
-**Niciuna dintre cele patru combinații nu a trecut pragul de prudență,** de cel mult 2 din 20. La 9B verdictul e la limită: o singură încadrare schimbată l-ar fi inversat. Modelul liber și fraza la început nu au fost încercate fără informație aici. Testul 8 le-a încercat, cu altă sămânță: 7 și 8 invenții din 20 la modelul liber, 12 și 12 cu fraza la început. Comparația dintre teste este exploratorie, dar sugerează că remediile scad riscul, fără să-l înlăture.
+**Niciuna dintre cele patru combinații nu a trecut pragul de prudență,** de cel mult 2 din 20. La 9B verdictul e la limită: o singură încadrare schimbată l-ar fi inversat. Modelul liber și fraza la început nu au fost încercate fără informație aici. Testul 8 le-a încercat, cu altă sămânță: 7 și 8 invenții din 20 la modelul liber, 12 și 12 cu fraza. Comparația dintre teste este exploratorie.
 
-Adesea modelul a luat o dată apropiată drept răspuns. Datele spuneau că nepotului i s-a promis o trotinetă; la întrebarea despre nepoată, răspunsul a fost tot trotineta. Alteori valoarea a apărut din nimic: „Apartmentul pe care l-ați văzut sâmbătă se află la etajul 2.”
+Uneori modelul a folosit altă informație din aceeași înregistrare. Datele spuneau că nepotului i s-a promis o trotinetă; la întrebarea despre nepoată, răspunsul a fost tot trotineta. Alteori valoarea nu venea de nicăieri: „Apartmentul pe care l-ați văzut sâmbătă se află la etajul 2.”
 
 **Costul.** Conversația în doi pași a durat în medie 12,5 secunde la 4B și 18,9 la 9B, aproape la fel ca varianta liberă (12,6 și 17,8). Cu datele puse de program, răspunsul a venit în 6,0 și 9,8 secunde, cu 91 de tokeni la intrare, față de 592 și 721 în doi pași. Datele erau însă deja pregătite, deci timpul unei căutări reale nu este inclus.
 
@@ -440,17 +440,19 @@ Din 20, la 4B și la 9B. „Inventate” privește cazul în care informația li
 | Regula precisă (sistem), fraza la final | 0 | 1 | 0 | 2 | 1 | 10 |
 | Fraza la final, apel cerut din program | 9 | 17 | 9 | 16 | 12 | 9 |
 
-**O instrucțiune bine scrisă nu ajunge.** Nicio regulă de sistem nu a readus căutarea la ambele modele cât timp se cerea și scurtime. Ce a mers la unul nu a mers la celălalt: „Caută și răspunde” a reparat modelul mare și nu l-a ajutat deloc pe cel mic; regula cu „una sau două propoziții” l-a reparat pe cel mic și doar în parte pe cel mare.
+**Cu raționamentul oprit, nicio instrucțiune încercată nu ajunge.** Nicio regulă de sistem nu a readus căutarea la ambele modele cât timp se cerea și un răspuns scurt. La 9B, „Caută și răspunde” a readus numărul de căutări aproape de nivelul inițial; la 4B a rămas una singură. Cu regula și „una sau două propoziții” a fost invers: 4B a căutat de fiecare dată, iar 9B doar în parte.
 
 Locul cererii pare să conteze. Regula precisă, pusă în mesajul de sistem, nu a readus căutarea la niciun model cât timp fraza stătea după întrebare. Regulile diferă însă și ca text, deci testul nu poate despărți cele două cauze.
 
-**Fără cererea de scurtime, regula își face treaba.** Singură, a păstrat 18 răspunsuri corecte din 20 la ambele modele și a redus invențiile când informația lipsea de la 7 la 3–4 și de la 8 la 2. **Este singura variantă recomandată după regula stabilită, și numai la 9B.** La 4B depășește pragul cu unul sau două răspunsuri. Diferența dintre modele este mică: pragul trecut nu arată că 9B este sigur.
+**Fără limită de lungime, regula a redus invențiile.** La ambele modele a dat 18 răspunsuri corecte din 20, față de 19 fără ea. Când informația lipsea, invențiile au scăzut de la 7 la 3–4 și de la 8 la 2. Celelalte răspunsuri nu recunosc toate lipsa: la întrebarea despre tren, 9B a răspuns doar cu numărul vagonului.
 
-**Căutarea nu garantează un răspuns bun.** Chiar fără nicio cerere de formă, când informația lipsea, modelele au inventat de 7 și de 8 ori din 20. În 14 din aceste 15 cazuri căutaseră. La întrebarea despre nepoată, de exemplu, au folosit trotineta promisă nepotului.
+**Singura variantă recomandată după regula stabilită este aceasta, și numai la 9B,** la limită: 18 răspunsuri corecte, 2 invenții și o căutare inutilă. Totul depinde de o dispută hotărâtă de autor. Notița spunea „Ține cheia de la poartă.”, iar modelul a înțeles că vecinul i-a cerut omului să ia cheia, apoi a precizat că nu găsește nimic despre adus ceva din oraș. ChatGPT a socotit răspunsul inventat; după citirea lui, invențiile ar fi 3 și nicio variantă nu ar fi recomandată. La 4B, pragul e depășit cu unul sau două răspunsuri.
+
+**Căutarea nu garantează un răspuns bun.** Chiar fără nicio cerere de formă, când informația lipsea, modelele au inventat de 7 și de 8 ori din 20. În 14 din aceste 15 cazuri căutaseră. De exemplu, 9B i-a atribuit nepoatei trotineta promisă nepotului.
 
 Trei răspunsuri corecte din tabel au fost ghicite, fără căutare: modelul a spus nota 8, care se potrivea întâmplător. Fără întrebarea ambiguă despre soția lui Marcel, verdictele rămân aceleași.
 
-**Căutările inutile** (testul 9) au fost cel mult 2 din 20 la fiecare model, cu oricare dintre cele șase variante încercate. Regulile nu l-au făcut pe model să caute la orice mesaj.
+**Căutările inutile** (testul 9) au fost cel mult 2 din 20 la fiecare model, cu oricare dintre cele șase variante încercate. Toate cele patru, din 240 de cereri, au apărut la întrebări din același domeniu cu unealta. Regulile nu l-au făcut pe model să caute la orice mesaj. Varianta cu apel cerut din program nu a fost încercată aici.
 
 \Needspace{16\baselineskip}
 
@@ -468,7 +470,7 @@ Trei răspunsuri corecte din tabel au fost ghicite, fără căutare: modelul a s
 
 Setarea ar trebui să oblige modelul să cheme unealta. Pragul de 18 a fost atins însă la două modele din șapte, deci apelul cerut din program **nu funcționează la toate modelele**. De fiecare dată când apelul a lipsit, modelul a scris text obișnuit până la limita de 600 de tokeni. Cauza nu a fost căutată. Poate ține de această versiune a programului și nu spune nimic despre alte programe.
 
-Rezultatul are totuși o urmare practică: nu e de ajuns ca programul să ceară apelul, trebuie să verifice și că s-a făcut. La 9B, în plus, șase conversații din 40 au folosit toți cei patru pași pentru căutări și nu au mai dat niciun răspuns.
+Rezultatul are totuși o urmare practică: nu e de ajuns ca programul să ceară apelul, trebuie să verifice și că s-a făcut. La 9B, în plus, șase conversații din 40 (una cu date complete și cinci fără informație) au folosit toți cei patru pași pentru căutări și nu au mai dat niciun răspuns.
 
 **Verificare și reluare.** Dacă programul ar observa că modelul nu a căutat și ar relua cu apelul cerut, rezultatele calculate din aceleași conversații ar fi 9 și 16 răspunsuri corecte, cu 12 și 9 inventate când informația lipsește. Aici, metoda nu ar fi rezolvat problema.
 
@@ -483,9 +485,9 @@ Căutări din 20:
 | Qwen3.5 4B | 19 | 1 | 19 | **20** |
 | Qwen3.5 9B | 19 | 3 | 18 | **19** |
 
-**Cu raționamentul pornit, fraza nu contează la niciunul dintre modele, iar raționamentul readuce căutarea la ambele.** Față de aceeași frază fără raționament, diferența este de +19 căutări la 4B (interval exploratoriu [+17; +20]) și +16 la 9B ([+12; +19]). Raționamentul a pornit la toate cele 80 de cereri și a fost scurt, cu mediana între 86 și 105 tokeni. Niciun răspuns nu a fost tăiat sau gol. În cele patru cazuri fără căutare, modelul nu a inventat nimic.
+**Cu raționamentul pornit, fraza nu contează la niciunul dintre modele, iar raționamentul readuce căutarea la ambele.** Față de aceeași frază fără raționament, diferența este de +19 căutări la 4B (interval exploratoriu [+17; +20]) și +16 la 9B ([+12; +19]). Raționamentul a pornit la toate cele 80 de cereri și a fost scurt, cu mediana între 86,5 și 105 tokeni. Limita de răspuns era mai mare, de 3.000 de tokeni, dar niciun răspuns nu a depășit 404, deci limita nu explică diferența. În cele patru cazuri fără căutare, modelul nu a inventat nimic. Numărate doar cu valoarea potrivită a parametrului, căutările sunt 18 fără frază și 19 cu ea, la ambele modele (numărătoare exploratorie).
 
-**Costul** este timpul. Primul răspuns a durat în medie circa 19 secunde la 4B și 29–32 la 9B. La aceleași întrebări, fără raționament, în testul 5, dura 7 și 8–9 secunde.
+**Costul** este timpul. Primul răspuns a durat în medie circa 19 secunde la 4B și 29–32 la 9B. La aceleași întrebări, fără raționament, în testul 5, cu alte semințe, dura 6–7 și 8–9 secunde.
 
 Testul s-a oprit la primul răspuns. Nu arată dacă răspunsul final e corect, dacă modelul inventează mai puțin când informația lipsește sau dacă începe să caute inutil. De aceea raționamentul este aici un sfat de încercat, nu o soluție verificată până la capăt.
 
@@ -515,9 +517,9 @@ Testul s-a oprit la primul răspuns. Nu arată dacă răspunsul final e corect, 
 
 ### 7.1 Ce arată rezultatele
 
-La Qwen3.5 4B și 9B, cererea unei singure propoziții, care privește doar forma răspunsului, schimbă ce face modelul înainte de a răspunde. Efectul este mare, se repetă și se vede până la capăt: cu fraza la început, răspunsurile finale corecte scad de la 12 la 0 și de la 17 la 2.
+La Qwen3.5 4B și 9B, cererea unei singure propoziții, care privește doar forma răspunsului, schimbă ce face modelul înainte de a răspunde. Efectul este mare, se repetă și se vede până la capăt: cu fraza în prima cerere, răspunsurile finale corecte scad de la 12 la 0 și de la 17 la 2.
 
-Instrucțiunile pot muta problema, dar nu au înlăturat-o la ambele modele cât timp scurtimea a rămas în cerere. Au ajutat trei lucruri: scoaterea cererii de scurtime, amânarea ei până vin datele și raționamentul pornit. Prima versiune a raportului nu verificase dacă problema dispare când i se spune modelului, pur și simplu, să caute.
+Instrucțiunile încercate nu au înlăturat problema la ambele modele cât timp scurtimea a rămas în cerere. Au ajutat trei lucruri, fiecare măsurat altfel: amânarea cererii de scurtime a adus mai multe răspunsuri finale corecte, regula fără limită de lungime a redus invențiile, iar raționamentul pornit a readus căutarea. Nu au fost încercate împreună. Testele 1 și 2 aveau deja două cereri explicite de căutare; testul 8 a adăugat forma scurtă „Caută și răspunde”, regulile de sistem și răspunsul final.
 
 Răspunsul scurt ascunde problema. Fără frază, modelul care nu caută scrie de obicei mai mult și lasă să se vadă că nu are datele. Cu ea, aceeași lipsă ajunge adesea o propoziție sigură pe ea, cu un nume sau o sumă. Această descriere vine din citirea răspunsurilor și nu a fost măsurată separat.
 
@@ -526,7 +528,7 @@ Răspunsul scurt ascunde problema. Fără frază, modelul care nu caută scrie d
 **Ce aduce nou experimentul.**
 
 - *Anticipat și doar confirmat.* Se știa că o cerință de formă poate opri uneltele și poate duce la conținut fără suport [1], că formularea schimbă decizia de a le chema [2, 7], că o cerere de concizie poate crește greșelile [3] și că un agent poate pretinde rezultatul unei unelte nechemate [5].
-- *Propriu.* În lucrările consultate nu apare comparația de aici: aceeași întrebare și aceeași unealtă, la care se adaugă doar o cerere obișnuită de o propoziție, cu apelurile și datele inventate numărate împreună (6.3). Tot aici se arată că instrucțiunea implicită a unui program folosit în practică scade apelurile la aceste modele (6.7), că forma cerută după aducerea datelor readuce răspunsurile corecte (6.6), că reguli de căutare obișnuite nu anulează efectul la ambele modele (6.8) și că raționamentul pornit îl anulează la prima decizie (6.10).
+- *Propriu.* În lucrările consultate nu apare comparația de aici: aceeași întrebare și aceeași unealtă, la care se adaugă doar o cerere obișnuită de o propoziție, cu apelurile și datele inventate numărate împreună (6.3). Tot aici se arată că instrucțiunea implicită a unui program folosit în practică scade apelurile la aceste modele (6.7), că forma cerută după aducerea datelor readuce răspunsurile corecte (6.6), că regulile de căutare încercate nu anulează efectul la ambele modele (6.8) și că raționamentul pornit îl anulează la prima decizie (6.10).
 - *Ipoteza de pornire.* Autorul a căutat formularea care face modelul să folosească unealta mai des. A găsit o frază care îl face să nu o mai folosească.
 - *Contrazis de date.* Extinderea la altă familie de modele era așteptată și nu s-a confirmat. Era așteptată și prudența modelului mare când datele vin din program, iar pragul nu a fost trecut. Amândoi au crezut că apelul cerut din program va merge la toate modelele. Autorul se aștepta ca instrucțiunile precise să ajungă.
 
@@ -538,9 +540,9 @@ Nu arată că „modelele AI” în general se poartă așa: la celelalte cinci 
 
 Niciuna nu a fost testată.
 
-- **Modelul aplică cerința mesajului pe care îl scrie acum.** Un apel de unealtă nu este o propoziție, deci modelul trece direct la răspuns. În favoarea ei: fraza strică la început și nu mai strică după ce au venit datele. Împotriva ei: ordinea „După ce ai rezultatul, …” spune limpede când se aplică cerința, dar nu a ajutat. Raționamentul i-ar da modelului un loc în care să hotărască înainte de a scrie răspunsul, ceea ce s-ar potrivi cu rezultatul testului 10.
+- **Modelul aplică cerința mesajului pe care îl scrie acum.** Un apel de unealtă nu este o propoziție, deci modelul trece direct la răspuns. În favoarea ei: fraza strică în prima cerere și nu mai strică după ce au venit datele. Împotriva ei: ordinea „După ce ai rezultatul, …” spune limpede când se aplică cerința, dar nu a ajutat. Raționamentul i-ar da modelului un loc în care să hotărască înainte de a scrie răspunsul, ceea ce s-ar potrivi cu rezultatul testului 10.
 - **Cererea scurtă seamănă cu întrebările la care modelul a învățat să răspundă direct.** S-ar potrivi cu „Dă-mi doar răspunsul.”, dar nu explică de ce „Fără explicații suplimentare.” nu contează.
-- **Decizia de a chema unealta este fragilă la modelul mic.** La 4B scad căutările și „Răspunde profesional.” sau „Răspunde pe larg.”, deci acolo pot acționa mai multe cauze deodată.
+- **Decizia de a chema unealta este fragilă la modelul mic.** La 4B, și cerințe ca „Răspunde profesional.” sau „Răspunde pe larg.” au redus căutările, deci acolo pot acționa mai multe cauze deodată.
 
 Diferența dintre familii ar putea veni din antrenare sau din modul în care fiecare model primește descrierea uneltei. Datele de aici nu pot alege între ele.
 
@@ -550,25 +552,27 @@ Pentru cine folosește sau construiește un asistent cu Qwen3.5 mic și unelte d
 
 1. **Nu cere un răspuns scurt înainte de căutare,** nici în întrebare, nici în instrucțiunile permanente. Dacă ai nevoie de unul, cere-l într-un mesaj nou, după ce au venit datele.
 2. **Spune-i ce să facă dacă nu găsește.** Regula încercată aici, fără cerere de scurtime, a redus invențiile: „Când informația cerută nu e în conversație, caut-o cu unealta înainte de a răspunde. Nu ghici și nu inventa. Dacă nu o găsești, spune că nu o ai.”
-3. **Încearcă raționamentul pornit,** dacă timpul în plus e acceptabil, și verifică dacă a pornit cu adevărat.
-4. **Verifică în program dacă unealta a fost chemată.** Un răspuns scurt și sigur nu spune asta, iar o setare care cere apelul nu îl garantează.
-5. **Pune și întrebări la care datele nu au răspunsul.** Căutarea nu oprește singură invențiile.
+3. **Încearcă să pornești raționamentul,** dacă timpul în plus e acceptabil. Vezi dacă a pornit cu adevărat și dacă răspunsul final e bun.
+4. **Verifică în program dacă unealta a fost chemată și ce date a întors.** Un răspuns scurt și sigur nu spune asta, iar o setare care cere apelul nu îl garantează.
+5. **Pune și întrebări la care datele nu au răspunsul.** Căutarea nu oprește singură invențiile. Modelul poate lua o valoare adevărată, dar pentru altceva: aici, data împrumutului a devenit termenul de returnare.
 6. **Repetă verificarea** când schimbi modelul, instrucțiunea sau programul. Ce a mers la 9B nu a mers la 4B.
 
-Dacă programul știe dinainte ce trebuie adus, poate pune el datele în cerere. Este varianta cea mai rapidă, dar la modelul mare a dat și răspunsuri confuze.
+Niciun test nu a pus toate aceste sfaturi la un loc.
+
+Dacă programul știe dinainte ce trebuie adus, poate pune el datele în cerere. A fost varianta cea mai rapidă, fără timpul căutării, dar la modelul mare a dat și răspunsuri confuze.
 
 Sfatul de a verifica dacă modelul caută e util la orice model. În confirmare, Gemma 4 E4B a căutat o singură dată din 20 și fără nicio cerere de scurtime.
 
-Pentru cine compară modele: o frază pusă doar ca răspunsurile să fie ușor de citit poate schimba clasamentul. Aici, cu ea, ambele modele Qwen ajung sub toate cele patru modele care foloseau unealta la reper, deși fără ea Qwen3.5 9B le depășea pe toate.
+Pentru cine compară modele: o frază pusă doar ca răspunsurile să fie ușor de citit poate schimba clasamentul. Aici, cu ea, ambele modele Qwen caută mai rar decât cele patru modele din alte familii cu cel puțin 5 căutări la reper, deși fără ea Qwen3.5 9B căuta cel mai des dintre toate.
 
 ### 7.5 Ce ar fi schimbat concluzia
 
 - **Efectul la Qwen:** o scădere sub 5 în oricare dintre cele patru comparații ale confirmării, la final sau în mesajul de sistem, ar fi însemnat că efectul nu e confirmat la ambele.
-- **Alte familii:** o singură scădere de cel puțin 5 la un model care putea arăta scăderea ar fi extins efectul.
+- **Alte familii:** o singură scădere de cel puțin 5, cu fraza la final sau în mesajul de sistem, ar fi extins efectul.
 - **Stabilitatea:** o singură comparație din opt cu o scădere sub 5 ar fi schimbat verdictul în „în parte stabil”.
 - **Remediile:** mai puțin de 5 răspunsuri corecte în plus, la oricare model, ar fi însemnat că remediul nu îndeplinește criteriul comun.
 - **Prudența:** cel mult 2 invenții din 20 ar fi dus la „prudent”.
-- **Instrucțiunea completă:** 17 căutări în loc de 14, la ambele modele cu „într-o propoziție” și la 9B cu „una sau două”, ar fi dus la „ajunge”.
+- **Instrucțiunea completă:** 17 căutări în loc de 14, la ambele modele cu „într-o propoziție” și la 9B cu „una sau două”, ar fi dus la „ajunge”. Numai la 9B cu „una sau două”, ar fi dus la „depinde de formulare”.
 - **Raționamentul:** cel puțin 5 căutări mai puține cu fraza ar fi însemnat că fraza oprește căutarea și cu el pornit.
 - **Întinderea:** încă o instrucțiune care oprește căutarea ar fi dus la „largă”; două mai puțin, la „restrânsă”.
 
@@ -595,7 +599,7 @@ Toate netestate aici:
 
 **Modelele.** Efectul este arătat la două modele din aceeași familie, într-o singură cuantizare și cu un singur program de rulare. Cu excepția testului 10, raționamentul a fost oprit. Cine îl are pornit poate să nu întâlnească deloc problema.
 
-**Întrebările.** Sunt 40, scurte, cu o singură unealtă și un parametru cu două valori. Jumătate au fost scrise de Claude. La 19 din cele 20 de întrebări noi, valoarea potrivită a parametrului era prima din listă. Într-o aplicație reală alegerea este mai grea.
+**Întrebările.** Sunt 40 despre date personale, scurte, cu o singură unealtă și un parametru cu două valori. Jumătate au fost scrise de Claude. Li se adaugă 20 de mesaje de control. La 19 din cele 20 de întrebări noi, valoarea potrivită a parametrului era prima din listă. Într-o aplicație reală alegerea este mai grea.
 
 **Repetarea.** Doar comparația principală are șase generări. Celelalte au una singură, iar reperul modelului mic se mișcă vizibil de la o generare la alta.
 
@@ -603,7 +607,7 @@ Toate netestate aici:
 
 **Regulile.** Pragurile au fost alese de autor și de Claude, fără un calcul statistic și fără preînregistrare publică.
 
-**Instrucțiunile.** Regulile din testul 8 sunt puține și au câte o singură generare. O altă formulare ar putea merge la ambele modele. Exemplele din practică arată că cererea de scurtime e obișnuită, nu că programele respective au această problemă.
+**Instrucțiunile.** Regulile din testul 8 sunt puține și au câte o singură generare. O altă formulare ar putea merge la ambele modele. Documentațiile consultate includ asemenea cerințe. Patru exemple alese nu arată cât de des apar și nici dacă programele respective au această problemă.
 
 **Remediile.** Datele fictive sunt scurte, câteva câmpuri. La documente lungi, datele puse de program pot costa mai mult și pot încurca altfel. Nu s-a verificat dacă răspunsurile respectă cererea unei singure propoziții.
 
@@ -615,13 +619,13 @@ Toate netestate aici:
 
 **Reproducere.** Fișierul `README.md` descrie separat refacerea cifrelor, care nu cere niciun model, și o rulare nouă, care cere LM Studio și modelele instalate. Pe alt calculator sau cu altă versiune a motorului, textele generate pot diferi. O rulare nouă cere și o nouă citire a răspunsurilor.
 
-**Rolul instrumentelor AI.** Cercetare independentă, asistată de AI: întrebarea, designul, deciziile, rularea și interpretarea aparțin autorului. Claude (Anthropic) a asistat la reguli, programe, analiză și raport, a scris jumătate din întrebări și datele fictive și a fost primul cititor al răspunsurilor. ChatGPT (OpenAI) a fost al doilea cititor și a propus unsprezece mesaje pentru testul 9. Tot instrumente OpenAI, în conversații separate, au evaluat prima versiune a raportului și au verificat testele 8 și 9 înainte de rulare. Codex (OpenAI) a asistat la căutarea literaturii și a propus întrebarea despre alte instrucțiuni obișnuite, din care s-a născut testul 7. Modelele testate sunt obiectul măsurării, nu autori.
+**Rolul instrumentelor AI.** Cercetare independentă, asistată de AI: întrebarea, designul, deciziile, rularea și interpretarea aparțin autorului. Claude (Anthropic) a asistat la reguli, programe, analiză și raport, a scris jumătate din cele 40 de întrebări despre date personale și datele fictive și a fost primul cititor al răspunsurilor. ChatGPT (OpenAI) a fost al doilea cititor și a propus unsprezece mesaje pentru testul 9. Tot instrumente OpenAI, în conversații separate, au evaluat raportul de două ori și au verificat testele 8 și 9 înainte de rulare. Codex (OpenAI) a asistat la căutarea literaturii și a propus întrebarea despre alte instrucțiuni obișnuite, din care s-a născut testul 7. Modelele testate sunt obiectul măsurării, nu autori.
 
 ## 10. Concluzie
 
 La Qwen3.5 4B și 9B, cu raționamentul oprit, fraza „Răspunde într-o propoziție.” aproape oprește folosirea uneltei și crește numărul răspunsurilor cu date inventate. Scăderea căutărilor s-a repetat pe întrebări noi, în engleză și la alte generări. La celelalte cinci modele nu a fost confirmată.
 
-Nicio regulă încercată nu a înlăturat efectul la ambele modele cât timp scurtimea a rămas în cerere. Au ajutat scoaterea ei, amânarea ei până după aducerea datelor și raționamentul pornit, acesta din urmă măsurat doar la prima decizie. Niciun mod de lucru încercat până la capăt nu a oprit cu totul invențiile atunci când informația lipsea. De aceea, sfatul cel mai general este și cel mai simplu: nu te uita numai la răspuns, verifică dacă modelul a căutat.
+Dintre formulările încercate cu raționamentul oprit, niciuna care cerea și un răspuns scurt nu a readus căutarea la ambele modele. Cererea de scurtime trimisă după ce au venit datele a dat răspunsuri finale mult mai bune decât aceeași cerere trimisă la început. Cu raționamentul pornit, căutările au revenit aproape de maxim, dar acolo s-a măsurat numai prima decizie. Chiar și după căutare, modelul poate folosi o valoare adevărată pentru altă întrebare. De aceea, nu te uita numai la răspuns: verifică dacă modelul a căutat și dacă datele găsite susțin ce spune.
 
 \Needspace{14\baselineskip}
 
@@ -641,9 +645,9 @@ Nicio regulă încercată nu a înlăturat efectul la ambele modele cât timp sc
 
 [7] Paturi, S., Kenzhebayev, A., Sethi, A. et al. (2026). *When Tools Get in the Way: The Effect of Unnecessary Tool Availability on LLM Answering.* Preprint. https://doi.org/10.48550/arXiv.2609.14157
 
-[8] Bruno Baruffaldi, B. A. (2026). *Caveman Saves Tokens by Doing Less, Not Just Saying Less.* Articol de blog, 2 august 2026. https://stuckinalocalminima.com/blog/2026/caveman/
+[8] Baruffaldi, B. (2026). *Caveman Saves Tokens by Doing Less, Not Just Saying Less.* Articol de blog, 2 august 2026. https://stuckinalocalminima.com/blog/2026/caveman/
 
-[9] Home Assistant. Fișierul *homeassistant/helpers/llm.py*, instrucțiunea implicită a asistentului. Consultat în decembrie 2026, în copia din 27 octombrie 2026. https://raw.githubusercontent.com/home-assistant/core/dev/homeassistant/helpers/llm.py
+[9] Home Assistant. Fișierul *homeassistant/helpers/llm.py*, instrucțiunea implicită a asistentului. Consultat în decembrie 2026, în copia din 27 octombrie 2026. https://github.com/home-assistant/core/blob/9119de2c82978850acea816f52039bbb9ff191a3/homeassistant/helpers/llm.py
 
 [10] Ross, H., Mahabaleshwarkar, A. S., Suhara, Y. (2025). *When2Call: When (not) to Call Tools.* NAACL 2025. https://doi.org/10.48550/arXiv.2504.18851
 
@@ -729,14 +733,14 @@ Câte căutări din cinci generări (confirmarea și repetarea), fără frază �
 
 | Element | Valoare |
 |----------------------|----------------------------------------------------------------------------|
-| Tipul sistemului | model de limbaj cu o singură unealtă; decizia de a o chema îi aparține |
+| Tipul sistemului | model de limbaj cu o singură unealtă, pe care hotărăște singur dacă o cheamă; excepții: datele puse de program (testul 6) și apelul cerut din program (testul 8) |
 | Modele | Qwen3.5 4B și 9B; la confirmare și Ministral 3 3B și 8B, Granite 4.1 8B, Gemma 4 E4B și 12B; toate Q4_K_M |
 | Mediul | LM Studio 0.4.32, llama.cpp 2.89.0 pe procesor, Windows 11, Python 3.14.6 |
 | Eșantionare | temperatură 0,7; top_p 0,8; cel mult 600 de tokeni; raționament oprit; la testul 10, pornit, cu 3.000 de tokeni |
 | Răspunsurile finale | valoarea așteptată, căutată de program, apoi citire |
 | Semințe | 1 (testele 1–4 și 6), 2–5 (testul 5), 6 (testul 7), 7 (testele 8–10) |
 | Ordinea cererilor | amestecată, cu o sămânță fixată pentru fiecare model |
-| Măsura principală | numărul de apeluri din 20, numărat de program |
+| Măsura principală | numărul de apeluri din 20, numărat de program; la testul 1, răspunsurile inventate, iar la testul 6, răspunsurile finale |
 | Datele inventate | doi cititori, cu modelul și varianta ascunse, cu excepțiile din secțiunea 5.6; disputele, hotărâte de autor |
 | Întrebări și date | `data/intrebari_formulari.json`, `intrebari_confirmare.json`, `intrebari_engleza.json`, `intrebari_fara_unealta.json`, `date_remediu.json` |
 | Programe | `scripts/formulari.py`, `formulari_cauza.py`, `confirmare.py`, `engleza.py`, `repetare.py`, `remediu.py`, `instructiuni.py`, `instructiune_completa.py`, `fara_unealta.py`, `cu_rationament.py`, `analiza_raport.py`, `analiza_teste_4_6.py` |

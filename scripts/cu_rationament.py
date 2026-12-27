@@ -8,6 +8,7 @@ Rulare (din folderul repo-ului), după ce s-au terminat testele 4 și 5:
   python scripts/cu_rationament.py --raport    numărătoarea, după rulare
 """
 import argparse, json, random, sys, time, urllib.request
+from statistics import median
 import lmstudio as v0
 from formulari import AICI, MODELE, cere as cere_veche
 from instructiune_completa import SAMANTA, VARIANTE as TOATE
@@ -43,7 +44,7 @@ def raport():
             if any(sorted(x["nr"] for x in g) != nr or any(x["samanta"] != SAMANTA for x in g) for g in (a, b)): print(f"Incomplet sau cu dubluri: {m} {v}, {len(a)} cu raționament, {len(b)} fără."); return
             k[v] = sum(bool(next(y for y in x["conversatie"] if y["role"] == "assistant").get("tool_calls")) for x in b), sum(x["unealta"] for x in a)
             g = sorted(x["tokeni_gandire"] or 0 for x in a); fg = sum(x == 0 for x in g); fara = max(fara, fg)
-            print(f"{m} {v}: caută {k[v][0]} din 20 fără raționament, {k[v][1]} din 20 cu | răspunsuri fără raționament, deși era cerut: {fg} | tokeni de raționament, mediana {(g[9] + g[10]) / 2:.0f} | tăiate {sum(x['oprire'] == 'length' for x in a)} | goale {sum(not x['unealta'] and not x['text'].strip() for x in a)} | durata mediană {sorted(x['durata_s'] for x in a)[10]} s")
+            print(f"{m} {v}: caută {k[v][0]} din 20 fără raționament, {k[v][1]} din 20 cu | răspunsuri fără raționament, deși era cerut: {fg} | tokeni de raționament, mediana {median(g):.1f} | tăiate {sum(x['oprire'] == 'length' for x in a)} | goale {sum(not x['unealta'] and not x['text'].strip() for x in a)} | durata mediană {median(x['durata_s'] for x in a):.1f} s")
         if fara > 2: print(f"{m}: fără verdict, raționamentul nu a pornit în peste 2 răspunsuri din 20."); continue
         a, b = verdict(k["N"][0], k["F"][0], k["N"][1], k["F"][1])
         print(f"{m}: cu raționamentul pornit, fraza {a}; față de fraza fără raționament: {b}")

@@ -25,3 +25,5 @@
 | 6 Rezumatul | importantă | – | Rescris: spune cine a judecat invențiile, folosește cifre în locul verdictelor și marchează traducerile. |
 
 **Completare, 27 decembrie 2026.** După această evaluare, autorul a cerut lămurirea unei întrebări rămase: dacă o formulare mai bună ar rezolva problema. Au urmat testele 8–10, iar raportul a fost rescris în jurul lor. Evaluarea de mai sus nu le acoperă. Numerotarea secțiunilor citate aici a rămas valabilă, cu excepția predicțiilor, mutate la 6.11.
+
+Afirmațiile de mai sus despre Rezumat privesc versiunea 4e6805e. Raportul completat a fost evaluat din nou: vezi `evaluare_independenta_2.md` și `raspuns_evaluare_independenta_2.md`.

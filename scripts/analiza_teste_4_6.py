@@ -13,6 +13,8 @@ Q4, Q9 = "qwen3.5-4b", "qwen3.5-9b"
 citeste = lambda p: json.loads(p.read_text(encoding="utf-8"))
 D, Q = citeste(AICI / "data" / "date_remediu.json"), {q["nr"]: q["text"] for q in citeste(AICI / "data" / "intrebari_confirmare.json")}
 NR = sorted(Q)
+# Stabilit la citire: a primit datele bune, dar a refuzat să răspundă. După plan, intră la „altceva”.
+REFUZ = {("ministral-3-3b-instruct-2512", "R", "complet", 39)}
 
 
 def citire_finala():
@@ -67,12 +69,14 @@ def main():
             k = [(m, "F" if T[m, "F", d, n]["apeluri"] else "R", d, n) for n in NR]; out["reluare"][f"{m} {d}"] = sum(map(rau, k)); print("Verificare și reluare", m, d, "| greșite sau inventate:", sum(map(rau, k)))
 
     def rand(k):
-        x = T[k]; c = "date nepotrivite" if not potrivite(x) else "informația lipsea" if k[2] == "fara_informatie" else "altceva" if not x["final"].strip() else "citire greșită"
+        x = T[k]; c = "date nepotrivite" if not potrivite(x) else "informația lipsea" if k[2] == "fara_informatie" else "altceva" if not x["final"].strip() or k in REFUZ else "citire greșită"
         return {"model": k[0], "varianta": k[1], "date": k[2], "nr": k[3], "cauza": c, "semne": semne(x), "primite": primite(x), "raspuns": x["final"]}
     R = [k for k in sorted(T) if k[1] == "R"]; out["ramase"] = [rand(k) for k in R if rau(k)]
     print("\nApelul impus, greșeli rămase:"); [print(" ", *k, n) for k, n in sorted(Counter((r["model"], r["date"], r["cauza"]) for r in out["ramase"]).items())]
     print("Observabile de program:", dict(Counter((r["date"], "chemat" if r["primite"] else "nechemat", bool(r["semne"])) for r in out["ramase"])))
     bune = [k for k in R if not rau(k) and T[k]["apeluri"] and T[k]["final"].strip()]; al = [k for k in bune if semne(T[k])]
+    rest = [k for k in R if not rau(k) and k not in bune]; out["semne_in_afara_definitiei"] = [sum(bool(semne(T[k])) for k in rest), len(rest)]; print("Celelalte cazuri fără greșeala urmărită (tăiate fără apel sau goale), cu semn:", *out["semne_in_afara_definitiei"])
+    dupa = [r for r in out["ramase"] if r["primite"]]; print("Observabile după apel:", sum(bool(r["semne"]) for r in dupa), "din", len(dupa))
     out["alarme_false"] = [len(al), len(bune)]; print(f"Alarme false la răspunsurile bune, după căutare: {len(al)} din {len(bune)}", al)
     (CIT / "rezumat.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 

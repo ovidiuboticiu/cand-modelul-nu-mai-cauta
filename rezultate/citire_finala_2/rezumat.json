@@ -324,7 +324,7 @@
    "varianta": "R",
    "date": "complet",
    "nr": 39,
-   "cauza": "citire greșită",
+   "cauza": "altceva",
    "semne": [
     "număr absent din date: 1, 2023"
    ],
@@ -993,6 +993,10 @@
   "qwen3.5-9b complet": 4,
   "qwen3.5-9b fara_informatie": 9
  },
+ "semne_in_afara_definitiei": [
+  12,
+  12
+ ],
  "alarme_false": [
   0,
   104

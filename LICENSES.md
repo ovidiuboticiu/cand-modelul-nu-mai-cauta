@@ -19,6 +19,6 @@ Reutilizarea este permisă, inclusiv comercial, cu atribuire corectă, referinț
 
 ## 2. MIT (SPDX: MIT)
 
-Se aplică codului Python din `scripts/`.
+Se aplică codului Python din `scripts/` și programului de verificare `raport/evaluare_independenta_2_verificare.py`.
 
 **Text complet:** [LICENSE-CODE-MIT.txt](LICENSE-CODE-MIT.txt)

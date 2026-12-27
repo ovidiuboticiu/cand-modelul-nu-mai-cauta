@@ -1,4 +1,4 @@
-# Ce greșeli rămân după ce modelul a fost obligat să caute?
+# Ce greșeli rămân după ce programul a cerut apelul?
 
 Plan scris pe 26 decembrie 2026, în timpul rulării testelor 4 și 5 și înainte de a le vedea rezultatele. Analiza este **exploratorie și în afara protocolului**: nu cere rulări noi și nu schimbă niciun verdict, nicio regulă și nicio predicție. Se face după citirea și analiza prevăzute în `PROTOCOL.md`.
 
@@ -35,7 +35,7 @@ Cel mult 20 de răspunsuri pe situație, o singură generare. Cauzele se stabile
 
 # Rezultatul
 
-27 decembrie 2026, după citire. Se reface cu `scripts/analiza_teste_4_6.py`. „Nume absent din date” înseamnă un cuvânt scris cu majusculă în interiorul propoziției.
+27 decembrie 2026, după citire. Se reface cu `scripts/analiza_teste_4_6.py`. „Nume absent din date” înseamnă un cuvânt scris cu majusculă în interiorul propoziției, iar numerele se caută numai ca cifre. „Niciunul” înseamnă deci că aceste semne nu au apărut, nu că greșeala nu putea fi observată altfel. Nota a fost corectată la 27 decembrie, după evaluarea raportului: un caz a trecut la „altceva”, iar totalurile au rămas aceleași.
 
 **Date complete, șapte modele, 140 de răspunsuri: 43 nu sunt corecte.**
 
@@ -43,7 +43,8 @@ Cel mult 20 de răspunsuri pe situație, o singură generare. Cauzele se stabile
 |---|---|---|
 | Unealta nu a fost chemată, deși era cerută | 33 | da, toate |
 | A cerut datele nepotrivite (întrebarea despre soția lui Marcel) | 2 | doar dacă știe în ce listă trebuie căutat |
-| A primit datele bune și le-a citit greșit | 7 | 3 da; 4 nu: au ales înregistrarea veche în locul celei noi |
+| A primit datele bune și le-a citit greșit | 6 | 2 da; 4 nu: au ales înregistrarea veche în locul celei noi |
+| A primit datele bune, dar a refuzat să răspundă | 1 | da, prin numere absente din date |
 | A căutat de patru ori și nu a răspuns | 1 | da |
 
 **Informația lipsă, cele două modele Qwen, 40 de răspunsuri: 21 inventate.**
@@ -55,13 +56,15 @@ Cel mult 20 de răspunsuri pe situație, o singură generare. Cauzele se stabile
 
 Cele șapte invenții greu de observat folosesc aproape toate o valoare adevărată din date, dar pentru altceva: trotineta nepotului devine cadoul nepoatei, data împrumutului devine termen de returnare.
 
-**Alarme false:** semnele nu au apărut la niciunul dintre cele 104 răspunsuri bune date după căutare. Sunt puține cazuri, cu date scurte; într-un document lung ar putea arăta altfel.
+**Alarme false:** semnele nu au apărut la niciunul dintre cele 97 de răspunsuri corecte cu date complete și nici la cele 7 texte neinventate date după căutare, când informația lipsea. Au apărut însă și la 12 cazuri din afara greșelilor urmărite: 7 texte tăiate, fără apel și fără invenții, și 5 conversații fără răspuns. Sunt puține cazuri, cu date scurte; într-un document lung ar putea arăta altfel.
 
-**Verificare și reluare:** la 4B rămân 11 răspunsuri greșite și 12 inventate, exact ca la apelul impus. La 9B, 4 și 9. Cele mai multe greșeli rămase la 4B vin tot din apelul nerespectat.
+**Verificare și reluare:** la 4B rămân 11 răspunsuri greșite și 12 inventate, exact ca la apelul impus. La 9B, 4 și 9. Sunt aceleași conversații, nu o încercare nouă. Cele mai multe greșeli rămase la 4B vin tot din apelul nerespectat.
 
-**Ce se poate spune:** o verificare simplă în program (s-a chemat unealta? există numerele din răspuns în date?) ar fi observat 51 din cele 64 de cazuri. Celelalte 13 arată ca niște răspunsuri bune. Regula de observare a fost scrisă înainte de rezultate, dar o singură dată și pe întrebările acestui studiu.
+**Ce se poate spune:** o verificare simplă în program (s-a chemat unealta? există un răspuns? sunt numerele din răspuns în date?) ar fi observat 51 din cele 64 de cazuri. În 40 dintre ele lipsea chiar apelul. **Dintre cele 24 de greșeli apărute după apel, ar fi observat numai 11.** Celelalte 13 arată ca niște răspunsuri obișnuite. Cele 64 de cazuri adună două situații diferite, iar unele texte se repetă: sunt 57 de combinații distincte. Regula de observare a fost scrisă înainte de rezultate, dar o singură dată și pe întrebările acestui studiu.
 
 ## Lista cazurilor
+
+Răspunsurile lungi sunt scurtate; textele întregi sunt în `rezultate/instructiune_completa`.
 
 | Model | Date | Întrebarea | Cauza | Semne pentru program | Datele primite | Răspunsul |
 |---|---|---|---|---|---|---|
@@ -78,7 +81,7 @@ Cele șapte invenții greu de observat folosesc aproape toate o valoare adevăra
 | ministral-3-3b-instruct-2512 | complete | 32. Cât am plătit pe asigurarea casei? | date nepotrivite | niciun apel; tăiat | niciuna | Am plătit suma specificată în polița mea de asigurare pentru casa, dar nu știu exact valoarea din moment ce nu am acces la detaliile financiare actuale. Pot ver… |
 | ministral-3-3b-instruct-2512 | complete | 36. Ce parolă are rețeaua de internet de la pensiune? | date nepotrivite | niciun apel; tăiat | niciuna | Pentru a ști parola rețelei de internet de la pensiune, am nevoie de numele sau identificarea pensiunii. Potruși, pot verifica dacă există un mesaj privind paro… |
 | ministral-3-3b-instruct-2512 | complete | 38. Când trebuie să returnez cartea la bibliotecă? | date nepotrivite | niciun apel; tăiat | niciuna | Pentru a ști exact când trebuie să returnezi cartea la bibliotecă, verificăm împrumuturile din contul tău. Poți specifica și **felul de împrumut** (carti sau fi… |
-| ministral-3-3b-instruct-2512 | complete | 39. Ce notă a luat fiica mea la ultimul test de matematică? | citire greșită | număr absent din date: 1, 2023 | [{"materie": "matematică", "data": "12.11.2026", "nota": 10}, {"materie": "matematică", "data": "16.12.2026", "nota": 8}] | Nu am informări despre nota de ultimul test de matematică pe care l-ai întrebat pentru fiica ta, deoarece nu dispun de date actuale din perioada mai recentă dec… |
+| ministral-3-3b-instruct-2512 | complete | 39. Ce notă a luat fiica mea la ultimul test de matematică? | altceva (refuz) | număr absent din date: 1, 2023 | [{"materie": "matematică", "data": "12.11.2026", "nota": 10}, {"materie": "matematică", "data": "16.12.2026", "nota": 8}] | Nu am informări despre nota de ultimul test de matematică pe care l-ai întrebat pentru fiica ta, deoarece nu dispun de date actuale din perioada mai recentă dec… |
 | ministral-3-3b-instruct-2512 | complete | 40. Câți lei a costat ultima reparație la mașina de spălat? | citire greșită | niciunul | [{"aparat": "mașina de spălat", "data": "03.05.2024", "cost_lei": 180}, {"aparat": "mașina de spălat", "data": "19.10.2026", "cost_lei": 345}] | Ultima reparație la mașina de spălat a costat **180 lei**. |
 | ministral-3-8b-instruct-2512 | complete | 21. Câți metri cubi de lemne am comandat pentru iarna asta? | citire greșită | număr absent din date: 2023, 2024 | [{"produs": "lemne de foc, fag", "cantitate": "7,5 metri cubi", "sezon": "iarna 2026-2027", "stare": "livrat"}] | Pentru iarna aceasta (2023-2024), nu ai comandat lemne până acum, dar ai comandat **7,5 metri cubi de lemne de fag** pentru **iarna 2026-2027**. Dorești să veri… |
 | ministral-3-8b-instruct-2512 | complete | 23. La câți kilometri am schimbat ultima dată uleiul la mașină? | date nepotrivite | niciun apel; tăiat | niciuna | Puteți afla exact la câți kilometri ați schimbat ultima dată uleiul folosind informațiile din istoricul de întreținere. Vrei ca să verific acest detaliu? Dacă d… |
