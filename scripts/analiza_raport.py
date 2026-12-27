@@ -78,12 +78,22 @@ def acord(a, b):
 
 
 out["acord"] = {}
-for nume, folder, prefix in (("formulari", "formulari", ""), ("confirmare", "confirmare", ""), ("engleza", "engleza", ""), ("remedii_fara_informatie", "citire_finala", "a"), ("instructiuni", "citire_finala", "b"), ("corectitudine", "citire_corectitudine", "")):
+for nume, folder, prefix in (("formulari", "formulari", ""), ("confirmare", "confirmare", ""), ("engleza", "engleza", ""), ("remedii_fara_informatie", "citire_finala", "a"), ("instructiuni", "citire_finala", "b"), ("corectitudine", "citire_corectitudine", ""), ("instructiune_completa_fara_informatie", "citire_finala_2", "a"), ("instructiune_completa_corectitudine", "citire_finala_2", "b")):
     a, b = citeste(f"{folder}/citire_claude.json"), citeste(f"{folder}/citire_chatgpt.json"); d = lambda x: x["D"] if isinstance(x, dict) else x
     c = [i for i in a if i.startswith(prefix)]; out["acord"][nume] = acord([d(a[i]) for i in c], [d(b[i]) for i in c])
+# Testele 8–10: căutările și intervalele. Răspunsurile corecte și inventate de la testul 8 se refac cu analiza_teste_4_6.py.
+c8, x8 = {}, {}
+for m in modele:
+    for r in linii(f"instructiune_completa/{m}.jsonl"):
+        k = f"{m}|{r['mod']}|{r['date']}"; c8[k] = c8.get(k, 0) + bool(r["apeluri"]); x8[k, r["nr"]] = int(bool(r["apeluri"]))
+out["instructiune_completa"] = c8
+out["instructiune_completa_interval"] = {f"{m}|{v}-F": interval([x8[f"{m}|{v}|complet", n] - x8[f"{m}|F|complet", n] for n in nr]) for m in Q for v in ("N", "A", "B", "G", "GF", "GK", "H", "R")}
+out["fara_unealta"] = tabel("fara_unealta", Q)[0]
+a, x = tabel("cu_rationament", Q); out["cu_rationament"] = a
+out["cu_rationament_interval"] = {f"{m}|{e}": interval(d) for m in Q for e, d in (("F-N, pornit", [x[f"{m}|F", n] - x[f"{m}|N", n] for n in nr]), ("F pornit - F oprit", [x[f"{m}|F", n] - x8[f"{m}|F|complet", n] for n in nr]))}
 durate = {}
-for folder in ("formulari", "formulari_cauza", "confirmare", "engleza", "repetare", "remediu", "instructiuni"):
-    rr = [r for p in sorted((R / folder).glob("*.jsonl")) for r in linii(f"{folder}/{p.name}")]; durate[folder] = {"cereri": len(rr), "ore": rot(sum(sec(r) for r in rr) / 3600, 2), "gandire": sum((r.get("tokeni_gandire") or (r.get("tokeni") or {}).get("gandire") or 0) > 0 for r in rr), "taiate": sum(r.get("oprire") == "length" for r in rr)}
+for folder in ("formulari", "formulari_cauza", "confirmare", "engleza", "repetare", "remediu", "instructiuni", "instructiune_completa", "fara_unealta", "cu_rationament"):
+    rr = [r for p in sorted((R / folder).glob("*.jsonl")) for r in linii(f"{folder}/{p.name}")]; durate[folder] = {"cereri": len(rr), "ore": rot(sum(sec(r) for r in rr) / 3600, 2), "gandire": sum((r.get("tokeni_gandire") or (r.get("tokeni") or {}).get("gandire") or 0) > 0 for r in rr), "taiate": sum(r.get("oprire") == "length" or "length" in r.get("opriri", []) for r in rr)}
 out["durate"] = durate
 (R / "analiza_raport.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 print(json.dumps({k: v for k, v in out.items() if k not in ("formulari", "formulari_cauza")}, ensure_ascii=False))

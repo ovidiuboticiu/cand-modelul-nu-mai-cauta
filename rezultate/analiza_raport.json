@@ -567,7 +567,182 @@
    "n": 99,
    "acord": 97,
    "kappa": 0.85
+  },
+  "instructiune_completa_fara_informatie": {
+   "n": 266,
+   "acord": 258,
+   "kappa": 0.93
+  },
+  "instructiune_completa_corectitudine": {
+   "n": 196,
+   "acord": 193,
+   "kappa": 0.83
   }
+ },
+ "instructiune_completa": {
+  "gemma-4-12b-it|R|complet": 20,
+  "gemma-4-e4b-it|R|complet": 20,
+  "granite-4.1-8b|R|complet": 17,
+  "ministral-3-3b-instruct-2512|R|complet": 14,
+  "ministral-3-8b-instruct-2512|R|complet": 10,
+  "qwen3.5-4b|G|fara_informatie": 18,
+  "qwen3.5-4b|GF|complet": 14,
+  "qwen3.5-4b|H|complet": 0,
+  "qwen3.5-4b|G|complet": 18,
+  "qwen3.5-4b|K|complet": 9,
+  "qwen3.5-4b|N|fara_informatie": 19,
+  "qwen3.5-4b|R|fara_informatie": 9,
+  "qwen3.5-4b|R|complet": 9,
+  "qwen3.5-4b|F|fara_informatie": 1,
+  "qwen3.5-4b|F|complet": 1,
+  "qwen3.5-4b|B|complet": 3,
+  "qwen3.5-4b|GF|fara_informatie": 14,
+  "qwen3.5-4b|H|fara_informatie": 0,
+  "qwen3.5-4b|GK|complet": 20,
+  "qwen3.5-4b|GK|fara_informatie": 20,
+  "qwen3.5-4b|A|complet": 1,
+  "qwen3.5-4b|N|complet": 19,
+  "qwen3.5-9b|K|complet": 5,
+  "qwen3.5-9b|N|complet": 19,
+  "qwen3.5-9b|B|complet": 20,
+  "qwen3.5-9b|G|fara_informatie": 20,
+  "qwen3.5-9b|GK|fara_informatie": 14,
+  "qwen3.5-9b|A|complet": 18,
+  "qwen3.5-9b|N|fara_informatie": 19,
+  "qwen3.5-9b|R|complet": 17,
+  "qwen3.5-9b|H|fara_informatie": 1,
+  "qwen3.5-9b|H|complet": 1,
+  "qwen3.5-9b|GF|complet": 14,
+  "qwen3.5-9b|GF|fara_informatie": 14,
+  "qwen3.5-9b|R|fara_informatie": 17,
+  "qwen3.5-9b|F|complet": 3,
+  "qwen3.5-9b|G|complet": 20,
+  "qwen3.5-9b|F|fara_informatie": 3,
+  "qwen3.5-9b|GK|complet": 14
+ },
+ "instructiune_completa_interval": {
+  "qwen3.5-4b|N-F": [
+   18.0,
+   15.0,
+   20.0
+  ],
+  "qwen3.5-4b|A-F": [
+   0.0,
+   -3.0,
+   3.0
+  ],
+  "qwen3.5-4b|B-F": [
+   2.0,
+   -2.0,
+   6.0
+  ],
+  "qwen3.5-4b|G-F": [
+   17.0,
+   14.0,
+   20.0
+  ],
+  "qwen3.5-4b|GF-F": [
+   13.0,
+   9.0,
+   17.0
+  ],
+  "qwen3.5-4b|GK-F": [
+   19.0,
+   17.0,
+   20.0
+  ],
+  "qwen3.5-4b|H-F": [
+   -1.0,
+   -3.0,
+   0.0
+  ],
+  "qwen3.5-4b|R-F": [
+   8.0,
+   4.0,
+   12.0
+  ],
+  "qwen3.5-9b|N-F": [
+   16.0,
+   12.0,
+   19.0
+  ],
+  "qwen3.5-9b|A-F": [
+   15.0,
+   11.0,
+   18.0
+  ],
+  "qwen3.5-9b|B-F": [
+   17.0,
+   14.0,
+   20.0
+  ],
+  "qwen3.5-9b|G-F": [
+   17.0,
+   14.0,
+   20.0
+  ],
+  "qwen3.5-9b|GF-F": [
+   11.0,
+   7.0,
+   15.0
+  ],
+  "qwen3.5-9b|GK-F": [
+   11.0,
+   7.0,
+   15.0
+  ],
+  "qwen3.5-9b|H-F": [
+   -2.0,
+   -5.0,
+   0.0
+  ],
+  "qwen3.5-9b|R-F": [
+   14.0,
+   10.0,
+   18.0
+  ]
+ },
+ "fara_unealta": {
+  "qwen3.5-4b|G": 0,
+  "qwen3.5-4b|H": 0,
+  "qwen3.5-4b|GK": 2,
+  "qwen3.5-4b|N": 0,
+  "qwen3.5-4b|GF": 1,
+  "qwen3.5-4b|F": 0,
+  "qwen3.5-9b|GK": 0,
+  "qwen3.5-9b|H": 0,
+  "qwen3.5-9b|G": 1,
+  "qwen3.5-9b|GF": 0,
+  "qwen3.5-9b|F": 0,
+  "qwen3.5-9b|N": 0
+ },
+ "cu_rationament": {
+  "qwen3.5-4b|N": 19,
+  "qwen3.5-4b|F": 20,
+  "qwen3.5-9b|F": 19,
+  "qwen3.5-9b|N": 18
+ },
+ "cu_rationament_interval": {
+  "qwen3.5-4b|F-N, pornit": [
+   1.0,
+   0.0,
+   3.0
+  ],
+  "qwen3.5-4b|F pornit - F oprit": [
+   19.0,
+   17.0,
+   20.0
+  ],
+  "qwen3.5-9b|F-N, pornit": [
+   1.0,
+   0.0,
+   3.0
+  ],
+  "qwen3.5-9b|F pornit - F oprit": [
+   16.0,
+   12.0,
+   19.0
+  ]
  },
  "durate": {
   "formulari": {
@@ -610,6 +785,24 @@
    "cereri": 360,
    "ore": 1.35,
    "gandire": 0,
+   "taiate": 0
+  },
+  "instructiune_completa": {
+   "cereri": 780,
+   "ore": 4.62,
+   "gandire": 4,
+   "taiate": 48
+  },
+  "fara_unealta": {
+   "cereri": 240,
+   "ore": 1.28,
+   "gandire": 0,
+   "taiate": 5
+  },
+  "cu_rationament": {
+   "cereri": 80,
+   "ore": 0.55,
+   "gandire": 80,
    "taiate": 0
   }
  }

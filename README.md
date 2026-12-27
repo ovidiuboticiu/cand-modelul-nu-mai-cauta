@@ -1,30 +1,41 @@
 # Când modelul nu mai caută
 
-**Summary (English, AI-assisted translation; the Romanian text is authoritative).** *Does the request "Answer in one sentence." make a model skip its tool and make up the answer?* Qwen3.5 4B and 9B (LM Studio, CPU only) received everyday questions in Romanian, each with the tool that could answer it. Decision rules were written before each test; there was no audit before the runs, no public preregistration and no human peer review.
+**Summary (English, AI-assisted translation; the Romanian text is authoritative).** *Does the request "Answer in one sentence." make a model skip its tool and make up the answer, and what helps?* Qwen3.5 4B and 9B (LM Studio, CPU only, reasoning off unless stated) received everyday questions in Romanian, each with the tool that could answer it. Decision rules were written before each test. Two of the ten tests were audited by a separate AI tool before running; there was no public preregistration and no human peer review.
 
-- On 20 new questions, the phrase cut tool calls from 13 to 0 (4B) and from 19 to 2 (9B): **stops the search**. Out of 40 answers per condition, those with made-up data rose from 2 to 17.
-- Tool calls also fell in English and in four further generations. In four other models (Ministral 3, Granite 4.1, Gemma 4 12B) the drop did not reach the threshold; Gemma 4 E4B hardly used the tool even without the phrase.
-- "Give me only the answer." and the default instruction of the Home Assistant voice assistant, tested without the application itself, had the same effect; "No further explanations." did not (both phrases translated from Romanian).
-- Asking for the short form only after the data arrive raised correct answers from 0 to 11 (4B) and from 2 to 17 (9B) out of 20; placing the right data directly in the request raised them to 19 and 14: **both remedies work**. Neither prevents made-up answers when the data lack the information (3–5 of 20).
+- On 20 new questions, the phrase cut tool calls from 13 to 0 (4B) and from 19 to 2 (9B): **stops the search**. Out of 40 answers per condition, those with made-up data rose from 2 to 17. The drop recurred in English and in five further generations; it was not confirmed in five other models.
+- **No wording that also asked for brevity restored the search in both models.** "Search and answer in one sentence." (translated) worked for 9B (18 of 20) but not for 4B (1).
+- A rule to search and to admit when nothing is found, with no request for brevity, gave 18 correct answers out of 20 in both. When the data lacked the answer, it cut made-up answers from 7 to 3–4 (4B) and from 8 to 2 (9B).
+- **With reasoning on, the phrase no longer mattered:** calls rose from 1 to 20 (4B) and from 3 to 19 (9B). Only the first decision was measured.
+- Asking for the short form only after the data arrive raised correct answers from 0 to 11 (4B) and from 2 to 17 (9B).
+- `tool_choice: "required"` in this LM Studio version did not always produce a call: at least 18 of 20 in only two of seven models.
 
-In a similar setup, do not ask for a single sentence before the data have been fetched. Report (in Romanian): [raport/raport_cand_modelul_nu_mai_cauta.pdf](raport/raport_cand_modelul_nu_mai_cauta.pdf). *Status: completed.*
+In a similar setup, do not ask for a short answer before the model has searched, and check in code whether the tool was called. Report (in Romanian): [raport/raport_cand_modelul_nu_mai_cauta.pdf](raport/raport_cand_modelul_nu_mai_cauta.pdf). *Status: completed.*
 
 ---
 
-De ce un model AI care are la îndemână o unealtă cu răspunsul poate renunța s-o folosească și inventează? La Qwen3.5 4B și 9B, rulate pe un laptop obișnuit, e de ajuns fraza „Răspunde într-o propoziție.”
+**Dacă îi ceri unui AI mic să răspundă scurt, s-ar putea să nu mai caute răspunsul, ci să-l inventeze.**
+
+Două modele mici, Qwen3.5 4B și 9B, au primit 20 de întrebări la care răspunsul se afla în datele omului. În ultima rundă, fără nicio altă cerere, au căutat de 19 ori din 20. Cu „Răspunde într-o propoziție.” la final, au căutat o dată și de trei ori. Răspunsurile inventate sună la fel de sigur ca cele adevărate.
+
+**Ce poți face:**
+
+1. **Nu-i cere să răspundă scurt** când trebuie să caute ceva. Dacă ai nevoie de un răspuns scurt, cere-l după ce a găsit datele.
+2. **Spune-i ce să facă dacă nu găsește.** Regula încercată aici: „Când informația cerută nu e în conversație, caut-o cu unealta înainte de a răspunde. Nu ghici și nu inventa. Dacă nu o găsești, spune că nu o ai.”
+3. **Pornește raționamentul** („thinking”), dacă modelul îl are. Aici a căutat din nou aproape mereu, dar i-a luat mai mult timp.
+4. **Verifică dacă a căutat.** Multe programe arată ce unelte a folosit modelul. Dacă nu a folosit niciuna, nu te baza pe răspuns.
+5. **Pune-i și o întrebare la care știi că nu are răspunsul.** Dacă îți răspunde sigur pe el, ai grijă.
+
+| Căutări din 20 | Qwen3.5 4B | Qwen3.5 9B |
+|---|---:|---:|
+| Doar întrebarea | 19 | 19 |
+| „Răspunde într-o propoziție.” | 1 | 3 |
+| „Caută și răspunde într-o propoziție.” | 1 | 18 |
+| Regula de la punctul 2, fără cerere de scurtime | 18 | 20 |
+| „Răspunde într-o propoziție.”, cu raționamentul pornit | 20 | 19 |
+
+La celelalte cinci modele încercate (Ministral 3, Granite 4.1, Gemma 4) efectul nu a fost confirmat. La altele poate fi altfel, de aceea merită să încerci pe al tău.
 
 **Raportul:** [raport/raport_cand_modelul_nu_mai_cauta.pdf](raport/raport_cand_modelul_nu_mai_cauta.pdf)
-
-| Căutări din 20 | Doar întrebarea | Cu fraza |
-|---|---:|---:|
-| Qwen3.5 4B, română | 13 | 0 |
-| Qwen3.5 9B, română | 19 | 2 |
-| Qwen3.5 4B, engleză | 19 | 7 |
-| Qwen3.5 9B, engleză | 20 | 3 |
-
-**Ce ajută.** Cere forma scurtă abia după ce unealta a întors datele sau pune datele direct în cerere, din program. Răspunsurile corecte din 20 urcă de la 0 la 11, respectiv 19, la 4B și de la 2 la 17, respectiv 14, la 9B. Verifică separat cazul în care informația lipsește: acolo modelele au inventat în 3–5 cazuri din 20 cu oricare dintre remedii.
-
-**La alte modele** (Ministral 3, Granite 4.1, Gemma 4), efectul nu a fost confirmat.
 
 ## Cum e organizat
 - `note` – regulile fiecărui test, scrise înainte de rulare, predicțiile și rezultatele
@@ -33,16 +44,17 @@ De ce un model AI care are la îndemână o unealtă cu răspunsul poate renunț
 - `rezultate` – toate răspunsurile modelelor și încadrarea lor
 - `raport` – raportul, sursa lui, evaluarea independentă și răspunsul la ea
 
-Primele patru teste s-au făcut între 23 și 25 decembrie 2026 într-un repozitoriu privat de lucru și au fost copiate aici. Data regulilor și a predicțiilor e cea scrisă în fiecare notă.
+Primele patru teste s-au făcut între 23 și 25 decembrie 2026 într-un repozitoriu privat de lucru și au fost copiate aici. Data regulilor și a predicțiilor e cea scrisă în fiecare notă. În `PROTOCOL.md`, testele 1–6 sunt testele 5–10 din raport.
 
 ## Cum se verifică cifrele
 Nu cere niciun model și nici LM Studio. Din folderul repozitoriului:
 
 ```
 python scripts/analiza_raport.py
+python scripts/analiza_teste_4_6.py
 ```
 
-Programul citește răspunsurile și încadrările salvate și rescrie doar `rezultate/analiza_raport.json`. Reface căutările, invențiile, răspunsurile finale, acordul dintre cititori, timpii și intervalele.
+Programele citesc răspunsurile și încadrările salvate și rescriu doar `rezultate/analiza_raport.json`, `rezultate/citire_finala_2/citire_finala.json` și `rezumat.json`. Refac căutările, invențiile, răspunsurile finale, acordul dintre cititori, timpii și intervalele.
 
 ## Cum se face o rulare nouă
 Lucrează pe o **copie** a repozitoriului din care ștergi folderul `rezultate`. Altfel programele găsesc răspunsurile deja salvate și le sar.
@@ -58,9 +70,12 @@ python scripts/engleza.py
 python scripts/repetare.py
 python scripts/remediu.py
 python scripts/instructiuni.py
+python scripts/instructiune_completa.py
+python scripts/fara_unealta.py
+python scripts/cu_rationament.py
 ```
 
-3. Numărătoarea căutărilor se vede cu `--raport` la ultimele trei. Invențiile cer o nouă citire: încadrările de aici sunt legate de textele noastre și nu se potrivesc cu altele. Regulile de citire sunt în foile `note/citire_*.md`; amestecarea foilor s-a făcut separat și nu are un program în repozitoriu.
+3. Numărătoarea căutărilor se vede cu `--raport` la ultimele șase. Invențiile cer o nouă citire: încadrările de aici sunt legate de textele noastre și nu se potrivesc cu altele. Regulile de citire sunt în foile `note/citire_*.md`; amestecarea foilor s-a făcut separat și nu are un program în repozitoriu.
 
 Pe alt calculator sau cu altă versiune a motorului, textele pot ieși diferit. Nu au fost salvate amprentele fișierelor de model, șablonul de conversație și valorile implicite ale eșantionării.
 

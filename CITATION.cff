@@ -8,7 +8,7 @@ authors:
     affiliation: "Cercetător independent, România"
 version: "1.0"
 repository-code: "https://github.com/ovidiuboticiu/cand-modelul-nu-mai-cauta"
-abstract: "The request to answer in one sentence nearly stops tool calling in Qwen3.5 4B and 9B and increases answers with made-up data, in simple questions with a single tool. Seven tests, 2,380 cases, on a CPU-only laptop, mainly in Romanian. Independent research assisted by AI; without human peer review."
+abstract: "The request to answer in one sentence nearly stops tool calling in Qwen3.5 4B and 9B with reasoning off, and increases answers with made-up data, in simple questions with a single tool. Search instructions did not restore calling in both models while brevity was still requested; turning reasoning on did, at the first decision. Ten tests, 3,480 cases, on a CPU-only laptop, mainly in Romanian. Independent research assisted by AI; without human peer review."
 keywords:
   - tool calling
   - local language models

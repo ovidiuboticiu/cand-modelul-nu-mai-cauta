@@ -23,3 +23,5 @@
 | 4.4 Accesul | importantă | Repozitoriul era privat la evaluare. | Raportul dă doar adresa, fără „publice”. |
 | 5 Literatura | importantă și minoră | Verificată în textele lucrărilor. | Acceptată. Adăugate When2Call și studiul lui Patil; precizate [1], [2], [3], [5], [6], [7], [8] și [9]. |
 | 6 Rezumatul | importantă | – | Rescris: spune cine a judecat invențiile, folosește cifre în locul verdictelor și marchează traducerile. |
+
+**Completare, 27 decembrie 2026.** După această evaluare, autorul a cerut lămurirea unei întrebări rămase: dacă o formulare mai bună ar rezolva problema. Au urmat testele 8–10, iar raportul a fost rescris în jurul lor. Evaluarea de mai sus nu le acoperă. Numerotarea secțiunilor citate aici a rămas valabilă, cu excepția predicțiilor, mutate la 6.11.
