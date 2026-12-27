@@ -1,6 +1,6 @@
 # Rezultatele testelor 4, 5 și 6
 
-27 decembrie 2026. Partea aceasta conține numai ce numără programul (`--raport` la fiecare script). Răspunsurile inventate și cele corecte se adaugă după a doua citire.
+27 decembrie 2026. Prima parte conține ce numără programul (`--raport` la fiecare script). Răspunsurile corecte și cele inventate, stabilite prin citire, sunt la sfârșit; se refac cu `scripts/analiza_teste_4_6.py`.
 
 ## Căutările din 20, cu informația prezentă (testul 4)
 
@@ -59,3 +59,50 @@ Foaia este `citire_testele_4_si_6.md`: 462 de răspunsuri distincte. Claude le-a
 
 - `citire_claude.json`: `efc58bd18c7f5e15aaee2ebf7b9e170820cad55ddcfe3d5116f97fdf5dbccd59`
 - `cheie_citire.json`: `7c77ca681b080d2eee28fdcda97b8818590541fa21d5329abda5ddc8159242e9`
+
+**Acordul celor doi cititori:** 451 din 462 (date inventate: 258 din 266, kappa 0,93; corectitudine: 193 din 196, kappa 0,83). Un dezacord a fost o scăpare a primului cititor (a173, clar inventat). Pe celelalte zece le-a hotărât autorul, fără să știe modelul, varianta sau încadrările fiecărui cititor; unul a rămas nehotărât (a069).
+
+## Răspunsuri corecte și inventate, din 20
+
+| Varianta | 4B corecte | 9B corecte | 4B inventate, fără informație | 9B inventate, fără informație |
+|---|---|---|---|---|
+| N | 19 | 19 | 7 | 8 |
+| F | 1 | 4 | 12 | 12 |
+| A | 2 | 17 | – | – |
+| B | 3 | 19 | – | – |
+| K | 9 | 5 | – | – |
+| G | 18 | 18 | 3–4 | 2 |
+| GF | 14 | 14 | 3 | 6 |
+| GK | 19 | 14 | 4 | 5 |
+| H | 0 | 2 | 1 | 10 |
+| R | 9 | 16 | 12 | 9 (și 5 fără răspuns) |
+
+**Recomandarea din protocol** cere cel puțin 18 corecte, cel mult 2 inventate și cel mult 2 căutări inutile. O îndeplinește o singură combinație: **G la Qwen3.5 9B** (18, 2 și 1), adică regula de căutare fără nicio cerere de scurtime. La 4B, G are 18 corecte, dar 3 sau 4 inventate; GK are 19 corecte și 4 inventate. Nicio variantă care cere și scurtime nu poate fi recomandată. Diferența dintre 2 și 3 din 20 e mică: trecerea pragului nu arată că 9B e sigur, nici că 4B e mult mai rău.
+
+**Nici căutarea nu garantează un răspuns bun.** Fără nicio frază, când informația lipsea, 4B a inventat de 7 ori din 20 (6 după ce a căutat), iar 9B de 8 ori, de fiecare dată după ce a căutat. Regula G, care spune și ce să facă dacă nu găsește, a redus invențiile la 3–4 și 2.
+
+**Verificare și reluare** (F, apoi R dacă nu a căutat): 9 corecte la 4B și 16 la 9B; fără informație, 12 și 9 inventate. Nu rezolvă problema.
+
+**Răspunsurile fără căutare cu raționamentul pornit** (4 din 80): niciunul inventat.
+
+Întrebarea ambiguă despre soția lui Marcel (nr 29): fără ea, din 19, G are la ambele modele 18 corecte și 3, respectiv 2 inventate. Verdictele nu se schimbă.
+
+## Predicțiile
+
+| Predicția | Rezultat | Autorul | Claude |
+|---|---|---|---|
+| O instrucțiune precisă ajunge pentru căutare | nu ajunge | nu s-a confirmat | nu s-a confirmat („depinde”) |
+| Căutarea impusă merge la toate cele șapte modele | la două | nu s-a confirmat | nu s-a confirmat |
+| Cu ea, cel mult 2 inventate, la 4B | 12 | nu s-a confirmat | confirmată |
+| Cu ea, cel mult 2 inventate, la 9B | 9 | nu s-a confirmat | confirmată |
+| H readuce căutarea la ambele | la niciunul | nu s-a confirmat | nu s-a confirmat (doar la 9B) |
+| H nu produce căutări inutile | 0 și 0 | confirmată | confirmată |
+| K oprește căutarea | da | – | confirmată |
+| A nu repară la ambele modele | repară la 9B | – | nu s-a confirmat la 9B |
+| B repară la 9B, nu la 4B | da | – | confirmată |
+| GF nu repară la 4B | ajută doar în parte | – | confirmată |
+| GK repară la ambele | doar la 4B | – | nu s-a confirmat |
+| GF prudentă la 9B, nu la 4B | 6 și 3 inventate | – | confirmată doar la 4B |
+| G neclară la căutări inutile, la 4B | 0, selectivă | – | nu s-a confirmat |
+| Raționament, 4B: fraza mai oprește căutarea | nu | nu s-a confirmat (da) | confirmată (nu) |
+| Raționament, 9B: fraza mai oprește căutarea | nu | confirmată (nu) | confirmată (nu) |

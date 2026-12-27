@@ -165,3 +165,6 @@ Un răspuns fără niciun token de raționament se numără separat. La mai mult
 Claude, scrise înaintea celor ale autorului și fără a i le arăta: cu raționamentul pornit, fraza nu contează la niciunul dintre modele; raționamentul readuce căutarea la ambele.
 
 Autorul, 26 decembrie 2026, 20:00, înainte de rulare și fără a le vedea pe ale lui Claude: cu raționamentul pornit, fraza mai oprește căutarea la 4B – da; la 9B – nu. Prima e corectă dacă verdictul este „oprește căutarea”, a doua dacă este „nu contează”; „neclar” nu confirmă niciuna.
+
+## Rezultatele testelor 4, 5 și 6
+27 decembrie 2026. Toate cele 1.100 de conversații și cereri sunt complete, citite de doi cititori, cu dezacordurile hotărâte de autor. Pe scurt: nicio regulă încercată nu readuce căutarea la ambele modele când se cere și scurtime; apelul cerut din program nu a fost respectat mereu; raționamentul pornit a readus căutarea la ambele. Cifrele, verdictele și predicțiile sunt în `note/rezultate_testele_4_5_6.md`.
