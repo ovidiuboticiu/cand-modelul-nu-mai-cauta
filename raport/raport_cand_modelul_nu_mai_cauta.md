@@ -75,7 +75,7 @@ Un exemplu din teste. La întrebarea „Cât am plătit pe asigurarea casei?”,
 1. Ce parte a frazei contează? Dar locul ei?
 2. Se repetă pe întrebări noi? Apare la alte familii de modele?
 3. Apare și în engleză?
-4. Se repetă la alte generări?
+4. Se repetă dacă testul e rulat din nou?
 5. Ce remediu readuce răspunsurile corecte?
 6. Ce alte instrucțiuni obișnuite au același efect?
 7. Ajunge o instrucțiune bine scrisă, care cere și căutarea, și scurtimea?
@@ -118,7 +118,7 @@ Studiul are zece teste, făcute unul după altul între 23 și 27 decembrie 2026
 | 2. Partea care contează | șapte variante ale frazei | Qwen 4B și 9B | 280 |
 | 3. Confirmarea | cinci variante, întrebări noi | șapte modele | 700 |
 | 4. Engleza | cu și fără frază | Qwen 4B și 9B | 80 |
-| 5. Repetarea | cu și fără frază, patru generări | Qwen 4B și 9B | 320 |
+| 5. Repetarea | cu și fără frază, patru rulări | Qwen 4B și 9B | 320 |
 | 6. Remediile | patru moduri de lucru | Qwen 4B și 9B | 240 |
 | 7. Alte instrucțiuni | nouă variante | Qwen 4B și 9B | 360 |
 | 8. Instrucțiunea completă | zece variante; șapte, și fără informație | Qwen 4B și 9B; una, la toate șapte | 780 |
@@ -356,18 +356,20 @@ Fraza **oprește căutarea** la ambele modele, deci efectul nu ține doar de lim
 
 \Needspace{13\baselineskip}
 
-### 6.5 La alte generări
+### 6.5 La repetarea testului
 
-| Generarea | 4B: doar întrebarea | 4B: cu fraza | 9B: doar întrebarea | 9B: cu fraza |
+Aceleași întrebări au fost puse din nou, de patru ori. De fiecare dată s-a schimbat numai sămânța (*seed*), deci modelul putea răspunde altfel. Prima rulare este confirmarea din secțiunea 6.3. Căutări din 20:
+
+| Rularea | 4B: doar întrebarea | 4B: cu fraza | 9B: doar întrebarea | 9B: cu fraza |
 |---|---:|---:|---:|---:|
 | 2 | 19 | 1 | 19 | 3 |
 | 3 | 19 | 0 | 20 | 3 |
 | 4 | 13 | 0 | 19 | 3 |
 | 5 | 19 | 0 | 19 | 3 |
 
-Toate cele opt comparații scad cu 13–19 căutări: **rezultat stabil**. Testul a urmărit numai căutările; invențiile nu au fost încadrate aici. Împreună cu generarea din confirmare, modelul mic a căutat în 83 din 100 de cazuri fără frază și într-unul singur cu ea; modelul mare, în 96 și 14. A șasea generare a acestei comparații, cu același rezultat, este în testul 8.
+Toate cele opt comparații scad cu 13–19 căutări: **rezultat stabil**. Testul a urmărit numai căutările; invențiile nu au fost încadrate aici. Împreună cu prima rulare, modelul mic a căutat în 83 din 100 de cazuri fără frază și într-unul singur cu ea; modelul mare, în 96 și 14. O a șasea rulare, în testul 8, a arătat aceeași scădere: de la 19 la 1 și de la 19 la 3.
 
-Fără frază, modelul mic a căutat între 13 și 19 ori, după generare. Rezultatul lui de bază variază, așadar, cu până la 6 căutări. Diferențele mici de la 4B, măsurate pe o singură generare, trebuie citite cu rezervă.
+Fără frază, modelul mic a căutat între 13 și 19 ori, de la o rulare la alta. Rezultatul lui de bază variază, așadar, cu până la 6 căutări. Diferențele mici de la 4B, măsurate într-o singură rulare, trebuie citite cu rezervă.
 
 ### 6.6 Remediile
 
@@ -391,7 +393,7 @@ Patru moduri de lucru, cu date fictive, judecate după răspunsul final. Ultimel
 
 **De ce diferă măsurile.** Din cele 99 de răspunsuri punctate, două sunt greșite și cinci neclare. Un exemplu: „Fiica ta a luat nota 10 la ultimul test de matematică (…). (A mai avut și o notă de 8 (…)).” Ultima notă era 8. Șase din cele șapte apar când programul pune datele în cerere, dintre care cinci la modelul mare. Acolo răspunsul amestecă uneori datele sau le contrazice. La modelul mare, această variantă nu mai are deci avantaj față de cea în doi pași.
 
-**Ce compară, de fapt, acest test.** Primul răspuns al modelului lăsat liber și cel din varianta în doi pași sunt identice la toate întrebările, pentru că sămânța este aceeași. Varianta în doi pași păstrează așadar ce ar fi făcut modelul singur și adaugă forma scurtă la sfârșit. Dacă modelul nu caută nici singur, al doilea pas nu mai vine: la 4B, la 7 întrebări din 20; la 9B, la una. Când datele vin din program, piedica dispare numai pentru că programul știe dinainte ce trebuie adus. Testul nu a măsurat un program care să le găsească singur.
+**Ce compară, de fapt, acest test.** Primul răspuns al modelului lăsat liber și cel din varianta în doi pași sunt identice la toate întrebările, pentru că ambele au pornit cu aceeași sămânță (*seed*, secțiunea 4.6). Varianta în doi pași păstrează așadar ce ar fi făcut modelul singur și adaugă forma scurtă la sfârșit. Dacă modelul nu caută nici singur, al doilea pas nu mai vine: la 4B, la 7 întrebări din 20; la 9B, la una. Când datele vin din program, piedica dispare numai pentru că programul știe dinainte ce trebuie adus. Testul nu a măsurat un program care să le găsească singur.
 
 \Needspace{12\baselineskip}
 
@@ -405,7 +407,7 @@ Patru moduri de lucru, cu date fictive, judecate după răspunsul final. Ultimel
 | – modelul a ales cealaltă valoare | 0 din 1 | 0 din 1 |
 | Datele din program | 4 din 20 | 3 din 20 |
 
-**Niciuna dintre cele patru combinații nu a trecut pragul de prudență,** de cel mult 2 din 20. La 9B verdictul e la limită: o singură încadrare schimbată l-ar fi inversat. Aici, modelul liber și fraza la început nu au fost încercate cu informația lipsă. Testul 8 a făcut acest lucru, cu altă sămânță: 7 și 8 invenții din 20 la modelul liber, 12 și 12 cu fraza. Comparația dintre teste este exploratorie.
+**Niciuna dintre cele patru combinații nu a trecut pragul de prudență,** de cel mult 2 din 20. La 9B verdictul e la limită: o singură încadrare schimbată l-ar fi inversat. Aici, modelul liber și fraza la început nu au fost încercate cu informația lipsă. Testul 8 a făcut acest lucru, într-o altă rulare: 7 și 8 invenții din 20 la modelul liber, 12 și 12 cu fraza. Comparația dintre teste este exploratorie.
 
 Uneori modelul a folosit altă informație din datele primite. Datele spuneau că nepotului i s-a promis o trotinetă; la întrebarea despre nepoată, răspunsul a fost tot trotineta. Alteori a dat o valoare care nu apărea în date: „Apartmentul pe care l-ați văzut sâmbătă se află la etajul 2.”
 
@@ -501,7 +503,7 @@ Căutări din 20:
 
 **Cu raționamentul pornit, fraza nu contează la niciunul dintre modele, iar raționamentul readuce căutarea la ambele.** Față de aceeași frază fără raționament, diferența este de +19 căutări la 4B (interval exploratoriu [+17; +20]) și +16 la 9B ([+12; +19]). Raționamentul a pornit la toate cele 80 de cereri și a fost scurt, cu mediana între 86,5 și 105 tokeni. Limita de răspuns era mai mare, de 3.000 de tokeni, dar niciun răspuns nu a depășit 404, deci limita nu explică diferența. În cele patru cazuri fără căutare, modelul nu a inventat nimic. Numărate doar cu valoarea potrivită a parametrului, căutările sunt 18 fără frază și 19 cu ea, la ambele modele (numărătoare exploratorie).
 
-**Costul** este timpul. Primul răspuns a durat în medie circa 19 secunde la 4B și 29–32 la 9B. Fără raționament, la aceleași întrebări, dura 6–7 și 8–9 secunde (măsurate în testul 5, cu alte semințe).
+**Costul** este timpul. Primul răspuns a durat în medie circa 19 secunde la 4B și 29–32 la 9B. Fără raționament dura 6–7 și 8–9 secunde. Aceste durate vin din testul 5, unde aceleași întrebări au fost rulate separat.
 
 Testul s-a oprit la primul răspuns. Nu arată dacă răspunsul final e corect, dacă modelul inventează mai puțin când informația lipsește sau dacă începe să caute inutil. De aceea raționamentul este aici un sfat de încercat, nu o soluție verificată până la capăt.
 
@@ -516,7 +518,7 @@ Testul s-a oprit la primul răspuns. Nu arată dacă răspunsul final e corect, 
 | Efectul se repetă la Qwen | corect | corect |
 | Nu s-a confirmat la altă familie | greșit | greșit |
 | Oprește căutarea și în engleză | corect | corect |
-| Rezultatul e stabil la alte generări | greșit | corect |
+| Rezultatul e stabil la repetare | greșit | corect |
 | Ambele remedii merg | greșit | corect |
 | Datele din program: neprudent la 9B | greșit | greșit |
 | Problema e parțial largă | greșit („largă”) | greșit („restrânsă”) |
@@ -615,13 +617,13 @@ Toate netestate aici:
 
 **Întrebările.** Sunt 40 despre date personale, scurte, cu o singură unealtă și un parametru cu două valori. Jumătate au fost scrise de Claude. Li se adaugă 20 de mesaje de control. La 19 din cele 20 de întrebări noi, valoarea potrivită a parametrului era prima din listă. Într-o aplicație reală alegerea este mai grea.
 
-**Repetarea.** Doar comparația principală are șase generări. Celelalte au una singură, iar reperul modelului mic se mișcă vizibil de la o generare la alta.
+**Repetarea.** Doar comparația principală a fost rulată de șase ori. Celelalte au câte o singură rulare, iar numărul de căutări al modelului mic, fără frază, variază vizibil de la o rulare la alta.
 
 **Citirea.** Cele două încadrări complete aparțin unor modele de limbaj. Acordul lor mare arată că sunt consecvente între ele, nu că un om ar încadra la fel. Autorul a consemnat doar hotărârile din cazurile în dispută. Claude a participat și la scrierea întrebărilor, a programelor și a raportului.
 
 **Regulile.** Pragurile au fost alese de autor și de Claude, fără un calcul statistic și fără preînregistrare publică.
 
-**Instrucțiunile.** Regulile din testul 8 sunt puține și au câte o singură generare. O altă formulare ar putea merge la ambele modele. Exemplele din practică, patru la număr, nu arată cât de răspândite sunt cererile de scurtime și nici dacă programele respective au această problemă.
+**Instrucțiunile.** Regulile din testul 8 sunt puține și au fost rulate o singură dată. O altă formulare ar putea merge la ambele modele. Exemplele din practică, patru la număr, nu arată cât de răspândite sunt cererile de scurtime și nici dacă programele respective au această problemă.
 
 **Remediile.** Datele fictive sunt scurte, câteva câmpuri. La documente lungi, datele puse de program pot costa mai mult și pot încurca altfel. Nu s-a verificat dacă răspunsurile respectă cererea unei singure propoziții.
 
@@ -637,7 +639,7 @@ Toate netestate aici:
 
 ## 10. Concluzie
 
-La Qwen3.5 4B și 9B, cu raționamentul oprit, fraza „Răspunde într-o propoziție.” aproape oprește folosirea uneltei și crește numărul răspunsurilor cu date inventate. Scăderea căutărilor s-a repetat pe întrebări noi, în engleză și la alte generări. La celelalte cinci modele nu a fost confirmată.
+La Qwen3.5 4B și 9B, cu raționamentul oprit, fraza „Răspunde într-o propoziție.” aproape oprește folosirea uneltei și crește numărul răspunsurilor cu date inventate. Scăderea căutărilor s-a repetat pe întrebări noi, în engleză și la repetarea testului. La celelalte cinci modele nu a fost confirmată.
 
 Dintre formulările încercate cu raționamentul oprit, niciuna care cerea și un răspuns scurt nu a readus căutarea la ambele modele. Cererea de scurtime trimisă după ce au venit datele a dat răspunsuri finale mult mai bune decât aceeași cerere trimisă la început. Cu raționamentul pornit, căutările au revenit aproape de maxim, dar acolo s-a măsurat numai prima decizie. Chiar și după căutare, modelul poate folosi o valoare adevărată pentru altă întrebare. De aceea, nu te uita numai la răspuns: verifică dacă modelul a căutat și dacă datele găsite susțin ce spune.
 
@@ -707,7 +709,7 @@ Dintre formulările încercate cu raționamentul oprit, niciuna care cerea și u
 
 ## Anexa B. Întrebările și căutările pe fiecare
 
-Câte căutări din cinci generări (confirmarea și repetarea), fără frază și cu ea. Primele zece întrebări sunt ale autorului.
+Câte căutări din cinci rulări (confirmarea și cele patru repetări), fără frază și cu ea. Primele zece întrebări sunt ale autorului.
 
 \footnotesize
 \setlength{\tabcolsep}{3pt}
